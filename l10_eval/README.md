@@ -60,6 +60,24 @@ python l10_eval/scripts/render_videos.py --run $RUN --tag all && python l10_eval
 - Open box 134 x 35 x 40 mm at z = 167 mm; the closed pose is the numerically found thumb-index fingertip meeting pose. Figure: `docs/figs/l10_config.png`.
 - Check against the manual **[measured: PDFs of L10B / L20 Lite manuals]**: 10 DoF / 20 joints agrees; joint ranges do not agree with `l10v6` for most joints, and `l10v6` is an older revision. See ISSUES 1.
 
+### Which L10 revision is used, and why
+Checked in the full history of `linker-bot/linkerhand-urdf` at commit `49f26021` (2026-10-20, head of `main`) **[measured: `git log`, `git show` in `ext/linkerhand-urdf`]**.
+
+**Adopted: `archive/l10v6/right` (the old V6 revision).** The only change to the file is the added `world` link and `world_joint`.
+
+| | old V6: `archive/l10v6/right` (adopted) | current: `L20lite/right` (what the upstream README row "L10" links to) | first upload: `l10/right` on 2025-06-03 (no longer in the tree) |
+|---|---|---|---|
+| robot name | `linkerhand_l10v6_right` | `linkerhand_l20lite_right` (`linkerhand_l10_7_right.urdf` while the folder was still `l10/`) | `linker_hand_l10_right` |
+| links / joints | 21 / 20 | 21 / 20 | 26 / 25 |
+| link names | `hand_base_link`, `thumb_metacarpals_base1`, `thumb_metacarpals_base2`, `thumb_metacarpals`, `thumb_proximal`, `thumb_distal`, `index_metacarpals`, `index_proximal`, `index_middle`, `index_distal`, `middle_proximal`, `middle_middle`, `middle_distal`, `ring_metacarpals`, `ring_proximal`, `ring_middle`, `ring_distal`, `pinky_metacarpals`, `pinky_proximal`, `pinky_middle`, `pinky_distal` | **identical list** | `base_link`, `thumb_link0`-`thumb_link5`, `index_link0`-`index_link4`, `middle_link0`-`middle_link3`, `ring_link0`-`ring_link4`, `little_link0`-`little_link4` |
+| `ring_link3`, `thumb_link4` | **absent** | **absent** | **present** |
+
+- `ring_link3` and `thumb_link4` exist in neither the old V6 nor the current folder. They belong only to the first L10 upload: right hand from 2025-06-03 until it was replaced on 2025-06-19, left hand until 2025-08-01. No URDF at the head of `main` contains them.
+- There is **no folder named `L10` at the head of `main`**. History: `l10v6/` added 2025-08-01 -> moved to `old/l10v6/` 2025-10-20 -> moved to `Archive/l10v6/` in commit `a242d17` (**2026-05-18 14:11:40 +0800**, "refactor: archive legacy models and add L20lite/O20 assets") -> renamed to `archive/l10v6/` in `f276108` (2026-05-18 16:11:40 +0800). The same commit `a242d17` renamed the then-current `l10/` (the V7 model) to `L20lite/`.
+- Old V6 and current differ in the numbers, not the names: all 20 joint limits, all 10 coupling ratios and all 20 joint origins are different (e.g. DIP = 0.7493 x MCP -> 0.46 x MCP, PIP 1.18 -> 1.30/1.34, thumb MCP 2.24 -> 1.38 x CMC pitch, thumb roll range -0.785..0.785 -> 0..1.03 rad).
+
+Why V6 was adopted: at the pinned commit it is the only model in the repository that still carries the name L10 (folder and robot name), and the task named "linkerhand-urdf (L10)". This is a weak reason. The model the manufacturer currently lists as L10 is the `L20lite` folder, and the manual that could be read (L10B / L20 Lite) describes that lineage. **All results in this README are for the V6 kinematics and should not be assumed to hold for the current hand**; the hook, pinch and aperture findings depend directly on the coupling ratios that changed. Re-running with `L20lite` is the first item in [ISSUES.md](ISSUES.md).
+
 ## Evaluation method
 Conventions follow DexGraspBench (tabletop lift, friction 0.6 / torsional 0.02, elliptic cones, `impratio` 10, `noslip` 2, grasp files with `obj_pose`, `pregrasp_qpos`, `grasp_qpos`, `squeeze_qpos`); its code has no licence and was not copied.
 - Hand base: a physical body with 3 slide + 3 hinge joints driven by position actuators (not mocap). Fingers: position actuators with a torque limit (0.6 N*m, about 7 N at a fingertip) and a ratchet (a joint does not move back), as a stand-in for the non-backdrivable transmission. Finger self-collision is off.

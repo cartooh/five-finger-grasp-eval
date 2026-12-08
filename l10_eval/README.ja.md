@@ -41,6 +41,24 @@ ext/            ダウンロード物 (git 管理外): 重み、RoboTwin の物�
 - 開いた箱は 134 x 35 x 40 mm、z = 167 mm。閉じ姿勢は親指と人差し指の指先が合う姿勢を数値的に求めた。図: `docs/figs/l10_config.png`。
 - 公式マニュアル (L10B / L20 Lite の PDF) との照合 **[実測]**: 10 自由度・20 関節は一致。関節範囲は多くの関節で一致せず、`l10v6` は旧版。課題 1 を参照。
 
+### どの版の L10 を使ったか、その理由
+`linker-bot/linkerhand-urdf` のコミット `49f26021` (2026-10-20、`main` の先頭) で全履歴を調べた **[実測: `ext/linkerhand-urdf` での `git log`、`git show`]**。
+
+**採用したのは `archive/l10v6/right` (旧版 V6)。** 変更点は `world` リンクと `world_joint` の追加だけ。
+
+| | 旧版 V6: `archive/l10v6/right` (採用) | 現行: `L20lite/right` (上流 README の「L10」行のリンク先) | 最初の登録: `l10/right`、2025-06-03 (今のツリーには無い) |
+|---|---|---|---|
+| robot 名 | `linkerhand_l10v6_right` | `linkerhand_l20lite_right` (フォルダが `l10/` だった間は `linkerhand_l10_7_right.urdf`) | `linker_hand_l10_right` |
+| リンク数 / 関節数 | 21 / 20 | 21 / 20 | 26 / 25 |
+| リンク名 | `hand_base_link`、`thumb_metacarpals_base1`、`thumb_metacarpals_base2`、`thumb_metacarpals`、`thumb_proximal`、`thumb_distal`、`index_metacarpals`、`index_proximal`、`index_middle`、`index_distal`、`middle_proximal`、`middle_middle`、`middle_distal`、`ring_metacarpals`、`ring_proximal`、`ring_middle`、`ring_distal`、`pinky_metacarpals`、`pinky_proximal`、`pinky_middle`、`pinky_distal` | **同じ一覧** | `base_link`、`thumb_link0`-`thumb_link5`、`index_link0`-`index_link4`、`middle_link0`-`middle_link3`、`ring_link0`-`ring_link4`、`little_link0`-`little_link4` |
+| `ring_link3`、`thumb_link4` | **無い** | **無い** | **ある** |
+
+- `ring_link3` と `thumb_link4` は旧版 V6 にも現行フォルダにも無い。あるのは最初に登録された L10 だけ (右手は 2025-06-03 から 2025-06-19 の差し替えまで、左手は 2025-08-01 まで)。`main` の先頭にこの名前を含む URDF は無い。
+- `main` の先頭に **`L10` という名前のフォルダは無い**。履歴: `l10v6/` を 2025-08-01 に追加 → 2025-10-20 に `old/l10v6/` へ移動 → コミット `a242d17` (**2026-05-18 14:11:40 +0800**、"refactor: archive legacy models and add L20lite/O20 assets") で `Archive/l10v6/` へ移動 → `f276108` (2026-05-18 16:11:40 +0800) で `archive/l10v6/` に改名。同じ `a242d17` で、当時の現行 `l10/` (V7) が `L20lite/` に改名された。
+- 旧版 V6 と現行は名前ではなく数値が違う。関節範囲 20 個、連動比 10 個、関節原点 20 個が全て異なる (例: DIP = 0.7493 x MCP → 0.46 x MCP、PIP 1.18 → 1.30/1.34、親指 MCP 2.24 → 1.38 x CMC pitch、親指 roll の範囲 -0.785..0.785 → 0..1.03 rad)。
+
+V6 を採用した理由: 固定したコミットの時点で、L10 という名前 (フォルダ名と robot 名) を持つモデルはこれだけで、課題の指定が「linkerhand-urdf (L10)」だったため。根拠としては弱い。メーカーが今 L10 として載せているのは `L20lite` フォルダで、読めたマニュアル (L10B / L20 Lite) もその系統を説明している。**この README の結果は全て V6 の運動学でのもので、現行ハンドでも成り立つとは言えない**。フック、つまみ、開き幅の結果は、値が変わった連動比に直接依存する。`L20lite` での再評価を [ISSUES.md](ISSUES.md) の最初の項目にしている。
+
 ## 評価方法
 規約は DexGraspBench に合わせた (机上の持ち上げ、摩擦 0.6 / ねじり 0.02、楕円摩擦錐、`impratio` 10、`noslip` 2、把持ファイルの項目名)。同リポジトリはライセンスが無いのでコードは写していない。
 - ハンドの土台は物理ボディ + 駆動関節 (直動 3 + 回転 3、位置制御)。mocap ではない。指は力制限つき (0.6 N*m、指先で約 7 N) の位置制御で、関節が戻らないラチェット (非可逆な伝達の代用) を付けた。指どうしの衝突は無効。
