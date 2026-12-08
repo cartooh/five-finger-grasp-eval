@@ -153,6 +153,31 @@ def hand_mesh_files(hand: HandModel, gripper_dir: str = GRIPPER_DIR) -> dict:
     return out
 
 
+_PAD_CACHE = {}
+
+
+def fingertip_pads(hand: HandModel, gripper_dir: str = GRIPPER_DIR) -> dict:
+    """{finger: (distal link name, pad point in the link frame, outward pad normal)}.
+
+    Every flexion joint rotates about +Y with the finger along +Z, so the palmar side of
+    a distal link is its +X side.  The pad point is taken on that side of the distal
+    mesh, in the upper 40 % of its length.
+    """
+    if gripper_dir in _PAD_CACHE:
+        return _PAD_CACHE[gripper_dir]
+    import trimesh
+
+    pads = {}
+    for f in FINGERS:
+        l = hand.links[f"{f}_distal"]
+        v = np.asarray(trimesh.load(os.path.join(gripper_dir, l["mesh"]), force="mesh").vertices)
+        top = v[v[:, 2] > np.quantile(v[:, 2], 0.6)]
+        pad = np.array([np.quantile(top[:, 0], 0.98), np.median(top[:, 1]), np.median(top[:, 2])])
+        pads[f] = (l["name"], pad, np.array([1.0, 0.0, 0.0]))
+    _PAD_CACHE[gripper_dir] = pads
+    return pads
+
+
 def hand_mjcf(hand: HandModel, p: HandParams, root_pos, root_quat) -> dict:
     """Return MJCF fragments: assets, body tree, equality, actuators.
 
@@ -169,6 +194,7 @@ def hand_mjcf(hand: HandModel, p: HandParams, root_pos, root_quat) -> dict:
     for j in hand.joints:
         by_parent.setdefault(j["parent"], []).append(j)
     fr = _fmt(p.friction)
+    pads = {link: (f, pt) for f, (link, pt, _) in fingertip_pads(hand).items()}
 
     def body_xml(link_name, joint, indent):
         l = hand.links[link_name]
@@ -196,6 +222,8 @@ def hand_mjcf(hand: HandModel, p: HandParams, root_pos, root_quat) -> dict:
                 f'contype="{BIT_HAND}" conaffinity="{BIT_OBJECT | BIT_TABLE}" friction="{fr}" '
                 f'condim="4" rgba="0.75 0.77 0.8 1"/>\n'
             )
+        if link_name in pads:
+            s += f'{pad}  <site name="pad_{pads[link_name][0]}" pos="{_fmt(pads[link_name][1])}" size="0.003" rgba="0 0.8 0 1"/>\n'
         for cj in by_parent.get(link_name, []):
             s += body_xml(cj["child"], cj, indent + 1)
         s += f"{pad}</body>\n"
