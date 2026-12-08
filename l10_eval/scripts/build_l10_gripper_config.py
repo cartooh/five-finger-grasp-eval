@@ -157,7 +157,41 @@ def main():
     ap.add_argument("--src-urdf", default=os.path.join(REPO_ROOT, SRC_URDF))
     ap.add_argument("--out-dir", default=os.path.join(REPO_ROOT, OUT_DIR))
     ap.add_argument("--figure", default=None, help="write a 3-view review figure (PNG)")
-    args = ap.parse_args()
+    ap.add_argument("--hand", default="l10v6", choices=["l10v6", "l20lite"],
+                    help="l10v6: archived V6 model (default). l20lite: the model the upstream README lists as L10 today")
+    args = a = ap.parse_args()
+    global OPEN, THUMB_PITCH_LIMIT, FINGER_PITCH_LIMIT
+    robot_name = "linkerhand_l10"
+    if a.hand == "l20lite":
+        robot_name = "linkerhand_l20lite"
+        if a.src_urdf == os.path.join(REPO_ROOT, SRC_URDF):
+            a.src_urdf = os.path.join(REPO_ROOT, "ext/linkerhand-urdf/L20lite/right/linkerhand_l20lite_right.urdf")
+        if a.out_dir == os.path.join(REPO_ROOT, OUT_DIR):
+            a.out_dir = os.path.join(REPO_ROOT, "assets/x_grippers/linkerhand_l20lite")
+        lim, mim = {}, {}
+        for j in ET.parse(a.src_urdf).getroot().findall("joint"):
+            if j.find("limit") is not None:
+                lim[j.get("name")] = (float(j.find("limit").get("lower")), float(j.find("limit").get("upper")))
+            if j.find("mimic") is not None:
+                mim[j.get("name")] = (j.find("mimic").get("joint"), float(j.find("mimic").get("multiplier")))
+
+        def flex_limit(joint):  # upper limit that also keeps the coupled joints inside their limits
+            return min([lim[joint][1]] + [lim[m][1] / k for m, (p_, k) in mim.items() if p_ == joint and k > 0])
+
+        THUMB_PITCH_LIMIT = flex_limit("thumb_cmc_pitch")
+        FINGER_PITCH_LIMIT = min(flex_limit(j) for j in FINGER_JOINTS)
+        # open pose: thumb yaw at its upper limit (thumb in front of the palm); thumb roll chosen as the
+        # value for which the closing thumb tip comes closest to the index/middle tips (same rule as for V6)
+        src0 = load(a.src_urdf)
+        best = None
+        for roll in np.linspace(lim["thumb_cmc_roll"][0], lim["thumb_cmc_roll"][1], 21):
+            OPEN = dict(OPEN, thumb_cmc_roll=float(roll), thumb_cmc_yaw=lim["thumb_cmc_yaw"][1])
+            d = find_close_pose(src0, canonical_frame(src0))[0]
+            if best is None or d < best[0]:
+                best = (d, float(roll))
+        OPEN = dict(OPEN, thumb_cmc_roll=round(best[1], 4), thumb_cmc_yaw=lim["thumb_cmc_yaw"][1])
+        print(f"l20lite open pose: thumb roll {best[1]:.3f} rad (tip distance at closing {best[0] * 1000:.1f} mm), "
+              f"flex limits thumb {THUMB_PITCH_LIMIT:.3f} fingers {FINGER_PITCH_LIMIT:.3f}")
 
     from gripper_config_wizard import compute_gripper_bbox, export_merged_mesh
 
@@ -176,7 +210,7 @@ def main():
     os.makedirs(args.out_dir, exist_ok=True)
     tree = ET.parse(args.src_urdf)
     root = tree.getroot()
-    root.set("name", "linkerhand_l10")
+    root.set("name", robot_name)
     world = ET.Element("link", {"name": "world"})
     joint = ET.Element("joint", {"name": "world_joint", "type": "fixed"})
     ET.SubElement(joint, "parent", {"link": "world"})

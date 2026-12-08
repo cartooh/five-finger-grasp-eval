@@ -1,0 +1,11 @@
+# Cells shown impossible by a computation (not by a failed search). hand: L20lite
+- object: mug
+  placement: upright
+  part: handle
+  type: through_4f
+  reason: "取っ手の穴に四指を通す握り込み: 四指の幅は 81 mm (指腹の間隔 65.6 mm + 指の太さ 16 mm)、穴は約 28 x 43 mm。入らない"
+- object: teapot
+  placement: upright
+  part: handle
+  type: through_4f
+  reason: "取っ手の穴に四指を通す握り込み: 四指の幅 81 mm に対し穴の高さは約 50 mm。入らない"

@@ -1,0 +1,26 @@
+[
+ {
+  "video": "stemfie_screw_long/stemfie_screw_long_seed1_full_diffusion-filter__all_rank000_no_contact.mp4",
+  "trial_file": "stemfie_screw_long_seed1_full_diffusion-filter__all_5cb45ba.json",
+  "object": "stemfie_screw_long",
+  "rank": 0,
+  "recorded_outcome": "no_contact",
+  "rendered_outcome": "no_contact",
+  "recorded_lift_dz_mm": null,
+  "rendered_lift_dz_mm": null,
+  "recorded_shake_ok": null,
+  "rendered_shake_ok": null
+ },
+ {
+  "video": "stemfie_washer/stemfie_washer_seed1_full_diffusion-filter__all_rank000_no_contact.mp4",
+  "trial_file": "stemfie_washer_seed1_full_diffusion-filter__all_5cb45ba.json",
+  "object": "stemfie_washer",
+  "rank": 0,
+  "recorded_outcome": "no_contact",
+  "rendered_outcome": "no_contact",
+  "recorded_lift_dz_mm": null,
+  "rendered_lift_dz_mm": null,
+  "recorded_shake_ok": null,
+  "rendered_shake_ok": null
+ }
+]

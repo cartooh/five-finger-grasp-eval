@@ -32,7 +32,7 @@ sys.path.insert(0, HERE)
 from l10eval import describe, hand as H, ik, objects, taxonomy  # noqa: E402
 from collect_evidence import DEFAULT_PLACEMENT  # noqa: E402
 
-HANDLE_TYPES = {"hook1", "hook2", "hook3p", "through_thumb"}
+HANDLE_TYPES = {"hook1", "hook2", "hook3p", "through_thumb", "through_thumb_top"}
 CLOSED = ("success", "dropped", "no_contact")
 
 
@@ -71,11 +71,12 @@ def main():
         for planner in a.planners:
             for f in sorted(glob.glob(os.path.join(run, "trials", f"*_{planner}__{a.tag}_*.json"))):
                 d = json.load(open(f))
-                oid = d["object"]
+                full_id = d["object"]  # "<object>" or "<object>@<placement>"
+                oid = full_id.split("@")[0]
                 stem = os.path.basename(f).split("__")[0]
                 g = np.load(os.path.join(run, "grasps", stem + ".npz"))
-                sc = np.load(os.path.join(run, "scenes", f"{oid}_seed{d['seed']}.npz"))
-                placement = str(sc["placement"]) if "placement" in sc.files else DEFAULT_PLACEMENT.get(oid, "default")
+                sc = np.load(os.path.join(run, "scenes", f"{full_id}_seed{d['seed']}.npz"))
+                placement = full_id.split("@")[1] if "@" in full_id else DEFAULT_PLACEMENT.get(oid, "default")
                 oR = describe._quat_to_mat(sc["obj_quat"])
                 ff = os.path.join(run, "grasps", stem.replace(f"_{planner}", f"_{planner}-filter") + ".npz")
                 keep = [int(i) for i in np.load(ff)["original_rank"]] if os.path.exists(ff) else None
@@ -126,7 +127,7 @@ def main():
         parts = [o["default_part"]] + [p["label"] for p in o.get("parts", [])]
         for p in parts:
             for t in taxonomy.TYPES[:-1]:
-                if t in HANDLE_TYPES and p != "handle":
+                if t in HANDLE_TYPES and not (p == "handle" and o.get("handle_hole")):
                     continue
                 if t == "rim_outside" and not (o.get("rim_diameter") and p in ("rim", "wall", "body")):
                     continue
@@ -169,7 +170,8 @@ def main():
             "poses_closed_total": tried,
             "approaches_ok": " ".join(f"{k}:{v}" for k, v in seen[key]["approach"].most_common()) if key in seen else "",
             "wrist_ok": " ".join(f"{k}:{v}" for k, v in seen[key]["wrist"].most_common(3)) if key in seen else "",
-            "example": example.get(key) or next((r["example"] for r in ev if r.get("example")), ""),
+            "example": (f"[画像](examples/{a.hand}__{oid}__{placement}__{part}__{typ}.jpg) " if any(r.get("example_pose") for r in ev) else "")
+            + (example.get(key) or next((r["example"] for r in ev if r.get("example")), "")),
         })
     with open(os.path.join(a.out, f"coverage_{a.hand}.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out_rows[0]))

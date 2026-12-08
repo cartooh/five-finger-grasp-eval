@@ -16,6 +16,7 @@ which parts, and from the finger posture (forward kinematics):
   hook3p         no thumb, >= 3 fingers
   finger_palm    no thumb, finger(s) press the object against the palm
   through_thumb  >= 1 finger passes through the handle opening and the thumb also holds
+  through_thumb_top  as above, with the thumb on the handle and above the finger(s) that pass through
   other          thumb only, palm only, nothing
 """
 from __future__ import annotations
@@ -23,10 +24,10 @@ from __future__ import annotations
 import numpy as np
 
 TYPES = ["power", "multi_tip", "tripod", "pinch_ti", "pinch_tm", "pinch_other", "lateral", "rim_outside",
-         "hook1", "hook2", "hook3p", "finger_palm", "through_thumb", "other"]
+         "hook1", "hook2", "hook3p", "finger_palm", "through_thumb", "through_thumb_top", "other"]
 TYPE_JA = {"power": "握り込み(掌+親指+3指以上)", "multi_tip": "4-5指つまみ(掌なし)", "tripod": "3指つまみ", "pinch_ti": "親指+人差し指",
            "pinch_tm": "親指+中指", "pinch_other": "親指+薬指/小指", "lateral": "横つまみ(親指腹と人差し指の側面)", "rim_outside": "縁を外から挟む",
-           "hook1": "引っ掛け(指1本)", "hook2": "引っ掛け(指2本)", "hook3p": "引っ掛け(3本以上)", "finger_palm": "指と掌で挟む(親指なし)", "through_thumb": "穴に指+親指で押さえる", "other": "その他"}
+           "hook1": "引っ掛け(指1本)", "hook2": "引っ掛け(指2本)", "hook3p": "引っ掛け(3本以上)", "finger_palm": "指と掌で挟む(親指なし)", "through_thumb": "穴に指+親指(胴や側面を押さえる)", "through_thumb_top": "穴に指+親指で取っ手を上から押さえる", "other": "その他"}
 
 
 def base_type(fingers: list) -> str:
@@ -74,6 +75,9 @@ def classify(fingers, contact_parts, joints, kin, obj_cfg: dict, T=None, obj_pos
                 if key in fk:
                     q = obj_R.T @ (fk[key][0] - obj_pos)
                     if all(hole[a][0] <= q[i] <= hole[a][1] for i, a in enumerate("xyz")):
+                        # thumb on the handle and higher than every finger that passes through: pressing from above
+                        if "handle" in contact_parts.get("thumb", {}) and fk["thumb"][0][2] > max(fk[h][0][2] for h in f - {"thumb"}) + 0.005:
+                            return "through_thumb_top"
                         return "through_thumb"
     rim = obj_cfg.get("rim_diameter")
     if rim and "thumb" in f and t in ("pinch_ti", "pinch_tm", "pinch_other", "tripod"):

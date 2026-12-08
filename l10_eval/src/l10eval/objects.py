@@ -210,6 +210,7 @@ def prepare(obj_id: str, cfg: dict | None = None, seed: int = 0, force: bool = F
 
 
 def load_prepared(obj_id: str, cfg: dict | None = None) -> dict:
+    obj_id = obj_id.split("@")[0]  # "<object>@<placement>" names a placement of the same object
     d = object_dir(obj_id, cfg)
     with open(os.path.join(d, "meta.json")) as f:
         meta = json.load(f)

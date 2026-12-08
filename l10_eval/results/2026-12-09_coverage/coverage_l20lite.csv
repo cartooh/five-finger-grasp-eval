@@ -1,0 +1,403 @@
+hand,object,placement,part,type,type_ja,verdict,missing_cause,reason,gen_diffusion_closed,gen_diffusion_share,gen_diffusion_total,gen_moe_closed,rank_conf_top1/10/100,rank_screen_top1/10/100,success_in_conf_top1/10/100,success_in_screen_top1/10/100,hold_generated,shake_ok,tilt_ok,aimed_part_ok,search_poses_tried,search_simulated,hold_search,search_sources,poses_closed_total,approaches_ok,wrist_ok,example
+l20lite,mug,upright,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,body,multi_tip,4-5指つまみ(掌なし),feasible,,,177,7%,2400,91,1/11/62,3/31/167,1/11/62,3/31/166,267/268 = 100% [98-100],99%,100%,99%,0,0,-,,268,top:119 side:102 oblique:46,palm sideways/thumb level:138 palm down/thumb level:129,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 7
+l20lite,mug,upright,body,tripod,3指つまみ,feasible,,,10,0%,2400,1,0/0/2,0/0/9,0/0/1,0/0/8,10/11 = 91% [62-98],100%,100%,100%,0,0,-,,11,side:7 top:2 oblique:1,palm sideways/thumb level:8 palm down/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 245
+l20lite,mug,upright,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,body,rim_outside,縁を外から挟む,feasible,,,10,0%,2400,6,0/0/3,0/0/10,0/0/3,0/0/8,13/16 = 81% [57-93],92%,100%,100%,0,0,-,,16,top:7 side:5 oblique:1,palm down/thumb level:7 palm sideways/thumb level:6,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 90
+l20lite,mug,upright,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,body,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,31,1%,2400,5,0/2/9,0/4/24,0/2/9,0/4/24,36/36 = 100% [90-100],100%,100%,100%,0,0,-,,36,top:28 side:5 oblique:3,palm down/thumb level:29 palm sideways/thumb level:7,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 55
+l20lite,mug,upright,body,other,その他,unconfirmed,search budget,,0,0%,2400,1,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,body+handle,multi_tip,4-5指つまみ(掌なし),feasible,,,46,2%,2400,14,0/2/14,1/6/42,0/2/14,1/6/38,55/60 = 92% [82-96],100%,96%,100%,0,0,-,,60,top:35 oblique:11 side:9,palm down/thumb level:40 palm sideways/thumb level:15,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 34
+l20lite,mug,upright,body+handle,tripod,3指つまみ,feasible,,,10,0%,2400,6,0/0/2,0/0/9,0/0/2,0/0/7,13/16 = 81% [57-93],100%,77%,100%,0,0,-,,16,top:12 oblique:1,palm down/thumb level:12 palm down/thumb down:1,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 80
+l20lite,mug,upright,body+handle,pinch_ti,親指+人差し指,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,mug,upright,body+handle,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,17,1%,2400,2,0/0/5,0/1/15,0/0/5,0/1/15,19/19 = 100% [83-100],100%,84%,100%,0,0,-,,19,top:13 side:5 oblique:1,palm down/thumb level:11 palm sideways/thumb level:8,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 298
+l20lite,mug,upright,body+handle,through_thumb_top,穴に指+親指で取っ手を上から押さえる,feasible,,,1,0%,2400,1,0/0/1,0/0/0,0/0/1,0/0/0,2/2 = 100% [34-100],100%,50%,100%,0,0,-,,2,top:2,palm down/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 77
+l20lite,mug,upright,body+handle+rim,multi_tip,4-5指つまみ(掌なし),feasible,,,8,0%,2400,0,0/0/1,0/0/6,0/0/1,0/0/5,6/8 = 75% [41-93],100%,100%,100%,0,0,-,,8,side:4 top:2,palm sideways/thumb level:4 palm down/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 235
+l20lite,mug,upright,body+handle+rim,tripod,3指つまみ,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,mug,upright,body+handle+rim,finger_palm,指と掌で挟む(親指なし),feasible,ranking,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/1,1/1 = 100% [21-100],100%,0%,100%,0,0,-,,1,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 261
+l20lite,mug,upright,body+handle+rim,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,3,0%,2400,0,0/0/1,0/0/2,0/0/1,0/0/1,2/3 = 67% [21-94],100%,100%,100%,0,0,-,,3,top:2,palm down/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 262
+l20lite,mug,upright,body+handle+rim,through_thumb_top,穴に指+親指で取っ手を上から押さえる,feasible,,,0,0%,2400,1,0/0/0,0/0/0,0/0/0,0/0/0,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/mug_seed0_single_moe_topandside__all_0c1d453.json rank 46
+l20lite,mug,upright,body+rim,multi_tip,4-5指つまみ(掌なし),feasible,,,126,5%,2400,16,0/2/35,2/11/116,0/2/31,2/10/107,132/142 = 93% [88-96],94%,100%,100%,0,0,-,,142,top:71 oblique:38 side:23,palm down/thumb level:68 palm sideways/thumb level:57 palm sideways/thumb up:5,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 33
+l20lite,mug,upright,body+rim,tripod,3指つまみ,feasible,,,9,0%,2400,0,0/0/1,0/0/9,0/0/1,0/0/6,6/9 = 67% [35-88],83%,100%,100%,0,0,-,,9,side:5 oblique:1,palm sideways/thumb level:4 palm sideways/thumb down:1 palm down/thumb level:1,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 365
+l20lite,mug,upright,body+rim,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,body+rim,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,body+rim,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,mug,upright,body+rim,rim_outside,縁を外から挟む,feasible,,,43,2%,2400,4,0/0/10,0/3/36,0/0/10,0/3/32,43/47 = 91% [80-97],86%,95%,100%,0,0,-,,47,side:26 top:9 oblique:8,palm sideways/thumb level:29 palm down/thumb level:9 palm sideways/thumb down:3,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 174
+l20lite,mug,upright,body+rim,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,body+rim,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,14,1%,2400,2,0/0/3,0/0/10,0/0/3,0/0/10,16/16 = 100% [81-100],100%,100%,100%,0,0,-,,16,top:9 oblique:5 side:2,palm down/thumb level:8 palm sideways/thumb level:8,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 79
+l20lite,mug,upright,handle,power,握り込み(掌+親指+3指以上),feasible,,,5,0%,2400,7,0/0/1,0/0/4,0/0/1,0/0/4,12/12 = 100% [76-100],100%,8%,42%,0,0,-,,12,top:7 oblique:3 side:2,palm down/thumb level:7 palm sideways/thumb level:5,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 88
+l20lite,mug,upright,handle,multi_tip,4-5指つまみ(掌なし),feasible,,,19,1%,2400,3,0/0/4,0/1/17,0/0/4,0/1/17,22/22 = 100% [85-100],100%,82%,36%,0,0,-,,22,top:15 side:4 oblique:3,palm down/thumb level:16 palm sideways/thumb level:5 palm down/thumb down:1,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 218
+l20lite,mug,upright,handle,tripod,3指つまみ,feasible,,,25,1%,2400,2,0/0/5,0/1/24,0/0/5,0/1/23,26/27 = 96% [82-99],92%,62%,50%,0,0,-,,27,top:10 side:9 oblique:7,palm sideways/thumb level:15 palm down/thumb level:11,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 53
+l20lite,mug,upright,handle,pinch_ti,親指+人差し指,feasible,ranking,,2,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/2,2/2 = 100% [34-100],50%,100%,0%,0,0,-,,2,side:2,palm sideways/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 257
+l20lite,mug,upright,handle,pinch_tm,親指+中指,feasible,,,0,0%,2400,1,0/0/0,0/0/0,0/0/0,0/0/0,1/1 = 100% [21-100],0%,100%,100%,0,0,-,,1,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/mug_seed0_single_moe_topandside__all_0c1d453.json rank 87
+l20lite,mug,upright,handle,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle,hook1,引っ掛け(指1本),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle,hook2,引っ掛け(指2本),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,4,0%,2400,1,0/0/1,0/0/3,0/0/0,0/0/2,4/5 = 80% [38-96],100%,75%,25%,0,0,-,,5,top:3 side:1,palm sideways/thumb level:2 palm down/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 238
+l20lite,mug,upright,handle,through_thumb_top,穴に指+親指で取っ手を上から押さえる,feasible,,,2,0%,2400,2,0/0/0,0/0/1,0/0/0,0/0/1,4/4 = 100% [51-100],100%,25%,25%,0,0,-,,4,top:2 side:1 oblique:1,palm sideways/thumb level:2 palm down/thumb level:2,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 169
+l20lite,mug,upright,handle,other,その他,unconfirmed,search budget,,3,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/0,0/3 = 0% [0-56],-,-,-,0,0,-,,3,,,
+l20lite,mug,upright,handle,through_4f,through_4f,impossible,mechanism,取っ手の穴に四指を通す握り込み: 四指の幅は 81 mm (指腹の間隔 65.6 mm + 指の太さ 16 mm)、穴は約 28 x 43 mm。入らない,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,handle+rim,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,9,0%,2400,0,0/0/0,0/0/7,0/0/0,0/0/1,1/9 = 11% [2-44],100%,100%,0%,0,0,-,,9,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 348
+l20lite,mug,upright,handle+rim,tripod,3指つまみ,feasible,ranking,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/1,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,oblique:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/mug_seed1_single_diffusion__all_0c1d453.json rank 310
+l20lite,mug,upright,handle+rim,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,handle+rim,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,ranking,,5,0%,2400,0,0/0/0,0/0/3,0/0/0,0/0/1,1/5 = 20% [4-62],0%,100%,100%,0,0,-,,5,oblique:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/mug_seed2_full_diffusion__all_0c1d453.json rank 328
+l20lite,mug,upright,rim,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,rim,multi_tip,4-5指つまみ(掌なし),feasible,,,8,0%,2400,0,0/0/2,0/0/6,0/0/2,0/0/3,4/8 = 50% [22-78],100%,100%,0%,0,0,-,,8,top:2 oblique:2,palm down/thumb level:4,2026-12-09_l20lite/trials/mug_seed2_full_diffusion__all_0c1d453.json rank 87
+l20lite,mug,upright,rim,tripod,3指つまみ,feasible,ranking,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/1,1/1 = 100% [21-100],100%,100%,0%,0,0,-,,1,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 347
+l20lite,mug,upright,rim,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,rim,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,rim,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,rim,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,rim,rim_outside,縁を外から挟む,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,rim,hook1,引っ掛け(指1本),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,rim,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,mug,upright,rim,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,mug,upright,rim,other,その他,unconfirmed,search budget,,3,0%,2400,0,0/0/0,0/0/3,0/0/0,0/0/0,0/3 = 0% [0-56],-,-,-,0,0,-,,3,,,
+l20lite,bottle,standing,body,power,握り込み(掌+親指+3指以上),feasible,,,4,0%,2400,0,0/0/1,0/0/1,0/0/1,0/0/1,4/4 = 100% [51-100],75%,100%,75%,0,0,-,,4,side:4,palm sideways/thumb level:4,2026-12-09_l20lite/trials/bottle_seed1_full_diffusion__all_0c1d453.json rank 144
+l20lite,bottle,standing,body,multi_tip,4-5指つまみ(掌なし),feasible,,,1035,43%,2400,532,6/59/483,6/60/575,6/59/482,6/60/575,1516/1567 = 97% [96-98],98%,100%,96%,0,0,-,,1567,side:1370 oblique:94 top:39 below:13,palm sideways/thumb level:1391 palm down/thumb level:53 palm sideways/thumb down:34,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 0
+l20lite,bottle,standing,body,tripod,3指つまみ,feasible,ranking,,7,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,1/7 = 14% [3-51],100%,100%,100%,0,0,-,,7,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/bottle_seed0_single_diffusion__all_0c1d453.json rank 387
+l20lite,bottle,standing,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,body,other,その他,unconfirmed,search budget,,23,1%,2400,3,0/0/1,0/0/1,0/0/0,0/0/0,0/26 = 0% [0-13],-,-,-,0,0,-,,26,,,
+l20lite,bottle,standing,body+cap,power,握り込み(掌+親指+3指以上),feasible,ranking,,12,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,9/12 = 75% [47-91],33%,100%,78%,0,0,-,,12,side:8 oblique:1,palm sideways/thumb level:8 palm sideways/thumb down:1,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 190
+l20lite,bottle,standing,body+cap,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,50,2%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,17/50 = 34% [22-48],71%,100%,65%,0,0,-,,50,oblique:8 side:8 top:1,palm sideways/thumb level:11 palm down/thumb down:2 palm sideways/thumb up:2,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 274
+l20lite,bottle,standing,body+cap,tripod,3指つまみ,feasible,ranking,,19,1%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,1/19 = 5% [1-25],0%,100%,0%,0,0,-,,19,oblique:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/bottle_seed1_full_diffusion__all_0c1d453.json rank 260
+l20lite,bottle,standing,body+cap,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,bottle,standing,body+cap+neck,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,17,1%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,10/17 = 59% [36-78],100%,100%,100%,0,0,-,,17,side:7 oblique:3,palm sideways/thumb up:5 palm down/thumb level:3 palm sideways/thumb level:1,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 165
+l20lite,bottle,standing,body+cap+neck,tripod,3指つまみ,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,bottle,standing,body+neck,multi_tip,4-5指つまみ(掌なし),feasible,,,18,1%,2400,0,0/0/1,0/0/2,0/0/1,0/0/1,9/18 = 50% [29-71],67%,100%,67%,0,0,-,,18,side:7 oblique:2,palm sideways/thumb level:9,2026-12-09_l20lite/trials/bottle_seed1_full_diffusion__all_0c1d453.json rank 257
+l20lite,bottle,standing,body+neck,tripod,3指つまみ,unconfirmed,search budget,,4,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/4 = 0% [0-49],-,-,-,0,0,-,,4,,,
+l20lite,bottle,standing,cap,power,握り込み(掌+親指+3指以上),feasible,ranking,,30,1%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,27/30 = 90% [74-97],85%,100%,7%,0,0,-,,30,side:24 oblique:3,palm sideways/thumb level:25 palm sideways/thumb down:2,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 152
+l20lite,bottle,standing,cap,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,24,1%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,20/24 = 83% [64-93],70%,95%,75%,0,0,-,,24,top:11 side:6 oblique:3,palm down/thumb level:11 palm sideways/thumb level:8 palm sideways/thumb up:1,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 270
+l20lite,bottle,standing,cap,tripod,3指つまみ,feasible,,,92,4%,2400,0,0/0/1,0/0/1,0/0/1,0/0/1,86/92 = 93% [86-97],50%,100%,57%,0,0,-,,92,top:44 side:39 oblique:3,palm sideways/thumb level:39 palm down/thumb level:38 palm sideways/thumb down:8,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 193
+l20lite,bottle,standing,cap,pinch_ti,親指+人差し指,unconfirmed,search budget,,3,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/3 = 0% [0-56],-,-,-,0,0,-,,3,,,
+l20lite,bottle,standing,cap,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,cap,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,cap,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,cap,hook1,引っ掛け(指1本),unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,bottle,standing,cap,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,cap,other,その他,unconfirmed,search budget,,7,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/7 = 0% [0-35],-,-,-,0,0,-,,7,,,
+l20lite,bottle,standing,cap+neck,power,握り込み(掌+親指+3指以上),feasible,ranking,,5,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,5/5 = 100% [57-100],100%,100%,100%,0,0,-,,5,side:5,palm sideways/thumb level:3 palm sideways/thumb down:2,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 285
+l20lite,bottle,standing,cap+neck,multi_tip,4-5指つまみ(掌なし),feasible,,,18,1%,2400,0,0/0/2,0/0/3,0/0/2,0/0/3,16/18 = 89% [67-97],81%,100%,88%,0,0,-,,18,side:15 oblique:1,palm sideways/thumb level:16,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 252
+l20lite,bottle,standing,cap+neck,tripod,3指つまみ,feasible,ranking,,11,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,6/11 = 55% [28-79],100%,100%,100%,0,0,-,,11,side:5 top:1,palm sideways/thumb level:5 palm down/thumb level:1,2026-12-09_l20lite/trials/bottle_seed0_full_diffusion__all_0c1d453.json rank 256
+l20lite,bottle,standing,cap+neck,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,bottle,standing,neck,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,bottle,standing,neck,other,その他,unconfirmed,search budget,,10,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/10 = 0% [0-28],-,-,-,0,0,-,,10,,,
+l20lite,pillbottle,standing,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,body,multi_tip,4-5指つまみ(掌なし),feasible,,,648,27%,2400,0,3/40/286,5/51/368,3/40/286,5/51/368,641/648 = 99% [98-99],100%,100%,74%,0,0,-,,648,side:508 top:77 oblique:56,palm sideways/thumb level:524 palm down/thumb level:83 palm sideways/thumb down:25,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 0
+l20lite,pillbottle,standing,body,tripod,3指つまみ,feasible,ranking,,11,0%,2400,0,0/0/1,0/0/5,0/0/0,0/0/2,5/11 = 45% [21-72],60%,100%,20%,0,0,-,,11,top:5,palm down/thumb level:4 palm down/thumb down:1,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 157
+l20lite,pillbottle,standing,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,5,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/0,0/5 = 0% [0-43],-,-,-,0,0,-,,5,,,
+l20lite,pillbottle,standing,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,body,other,その他,unconfirmed,search budget,,4,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/4 = 0% [0-49],-,-,-,0,0,-,,4,,,
+l20lite,pillbottle,standing,body+cap,power,握り込み(掌+親指+3指以上),feasible,ranking,,8,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,6/8 = 75% [41-93],100%,100%,100%,0,0,-,,8,oblique:5 side:1,palm sideways/thumb level:6,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 371
+l20lite,pillbottle,standing,body+cap,multi_tip,4-5指つまみ(掌なし),feasible,,,242,10%,2400,0,1/5/55,1/6/114,1/5/55,1/6/112,232/242 = 96% [93-98],100%,100%,100%,0,0,-,,242,side:109 top:82 oblique:41,palm sideways/thumb level:123 palm down/thumb level:88 palm sideways/thumb down:9,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 1
+l20lite,pillbottle,standing,body+cap,tripod,3指つまみ,feasible,,,34,1%,2400,0,0/0/2,0/0/12,0/0/2,0/0/9,18/34 = 53% [37-69],56%,94%,100%,0,0,-,,34,top:9 side:7 oblique:2,palm sideways/thumb level:9 palm down/thumb level:8 palm sideways/thumb down:1,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 187
+l20lite,pillbottle,standing,body+cap,pinch_ti,親指+人差し指,unconfirmed,search budget,,4,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/4 = 0% [0-49],-,-,-,0,0,-,,4,,,
+l20lite,pillbottle,standing,cap,power,握り込み(掌+親指+3指以上),feasible,ranking,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,1/1 = 100% [21-100],0%,100%,100%,0,0,-,,1,oblique:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 289
+l20lite,pillbottle,standing,cap,multi_tip,4-5指つまみ(掌なし),feasible,,,96,4%,2400,0,0/0/18,0/1/48,0/0/18,0/1/48,93/96 = 97% [91-99],98%,100%,100%,0,0,-,,96,top:54 side:26 oblique:13,palm down/thumb level:55 palm sideways/thumb level:30 palm sideways/thumb up:5,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 104
+l20lite,pillbottle,standing,cap,tripod,3指つまみ,feasible,,,33,1%,2400,0,0/0/6,0/0/15,0/0/6,0/0/15,33/33 = 100% [90-100],97%,100%,100%,0,0,-,,33,top:17 side:16,palm down/thumb level:17 palm sideways/thumb level:11 palm down/thumb down:3,2026-12-09_l20lite/trials/pillbottle_seed0_full_diffusion__all_0c1d453.json rank 121
+l20lite,pillbottle,standing,cap,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,pillbottle,standing,cap,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,cap,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,cap,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,pillbottle,standing,cap,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,pillbottle,standing,cap,other,その他,unconfirmed,search budget,,33,1%,2400,0,0/0/3,0/0/13,0/0/0,0/0/0,0/33 = 0% [0-10],-,-,-,0,0,-,,33,,,
+l20lite,can,standing,body,power,握り込み(掌+親指+3指以上),feasible,,,66,3%,2400,59,0/4/32,1/11/45,0/4/32,1/11/45,125/125 = 100% [97-100],100%,100%,100%,0,0,-,,125,side:119 oblique:6,palm sideways/thumb level:122 palm sideways/thumb up:3,2026-12-09_l20lite/trials/can_seed0_full_diffusion__all_0c1d453.json rank 1
+l20lite,can,standing,body,multi_tip,4-5指つまみ(掌なし),feasible,,,462,19%,2400,202,2/15/189,5/40/356,2/15/188,5/40/353,660/664 = 99% [98-100],99%,100%,84%,0,0,-,,664,side:332 top:238 oblique:90,palm sideways/thumb level:387 palm down/thumb level:253 palm sideways/thumb up:8,2026-12-09_l20lite/trials/can_seed0_full_diffusion__all_0c1d453.json rank 0
+l20lite,can,standing,body,tripod,3指つまみ,feasible,,,107,4%,2400,42,0/0/36,0/4/82,0/0/29,0/3/68,116/149 = 78% [71-84],96%,99%,69%,0,0,-,,149,top:91 side:22 oblique:3,palm down/thumb level:90 palm sideways/thumb level:21 palm sideways/thumb down:3,2026-12-09_l20lite/trials/can_seed0_full_diffusion__all_0c1d453.json rank 44
+l20lite,can,standing,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,11,0%,2400,2,0/0/5,0/0/9,0/0/0,0/0/0,0/13 = 0% [0-23],-,-,-,0,0,-,,13,,,
+l20lite,can,standing,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,body,other,その他,unconfirmed,search budget,,20,1%,2400,1,0/0/8,0/1/18,0/0/0,0/0/0,0/21 = 0% [0-15],-,-,-,0,0,-,,21,,,
+l20lite,can,standing,body+top,power,握り込み(掌+親指+3指以上),feasible,,,50,2%,2400,8,0/2/18,0/3/32,0/2/18,0/3/31,54/58 = 93% [84-97],98%,100%,100%,0,0,-,,58,side:47 oblique:7,palm sideways/thumb level:49 palm sideways/thumb down:3 palm down/thumb down:2,2026-12-09_l20lite/trials/can_seed0_full_diffusion__all_0c1d453.json rank 25
+l20lite,can,standing,body+top,multi_tip,4-5指つまみ(掌なし),feasible,,,37,2%,2400,3,0/0/10,0/0/19,0/0/6,0/0/8,22/40 = 55% [40-69],95%,91%,100%,0,0,-,,40,side:10 top:9 oblique:3,palm sideways/thumb level:9 palm down/thumb level:8 palm sideways/thumb down:4,2026-12-09_l20lite/trials/can_seed0_single_diffusion__all_0c1d453.json rank 86
+l20lite,can,standing,body+top,tripod,3指つまみ,feasible,,,64,3%,2400,1,0/0/17,0/0/28,0/0/6,0/0/13,33/65 = 51% [39-63],52%,97%,100%,0,0,-,,65,side:23 oblique:7 top:3,palm sideways/thumb level:20 palm sideways/thumb down:6 palm down/thumb level:4,2026-12-09_l20lite/trials/can_seed0_full_diffusion__all_0c1d453.json rank 237
+l20lite,can,standing,body+top,pinch_ti,親指+人差し指,unconfirmed,search budget,,8,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/0,0/8 = 0% [0-32],-,-,-,0,0,-,,8,,,
+l20lite,can,standing,top,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,top,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,can,standing,top,tripod,3指つまみ,feasible,ranking,,3,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,1/3 = 33% [6-79],0%,100%,0%,0,0,-,,3,side:1,palm down/thumb down:1,2026-12-09_l20lite/trials/can_seed2_single_diffusion__all_0c1d453.json rank 341
+l20lite,can,standing,top,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,top,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,top,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,top,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,top,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,can,standing,top,other,その他,unconfirmed,search budget,,16,1%,2400,0,0/0/0,0/0/5,0/0/0,0/0/0,0/16 = 0% [0-19],-,-,-,0,0,-,,16,,,
+l20lite,flat_cup,upright,bottom,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,bottom,other,その他,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,flat_cup,upright,bottom+rim,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,flat_cup,upright,bottom+rim+wall,pinch_ti,親指+人差し指,feasible,ranking,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,top:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/flat_cup_seed2_single_diffusion__all_0c1d453.json rank 290
+l20lite,flat_cup,upright,bottom+wall,tripod,3指つまみ,feasible,ranking,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/1,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,top:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/flat_cup_seed2_full_diffusion__all_0c1d453.json rank 321
+l20lite,flat_cup,upright,rim,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,multi_tip,4-5指つまみ(掌なし),feasible,,,37,2%,2400,20,0/1/4,1/12/19,0/1/4,1/12/17,48/57 = 84% [73-91],100%,100%,0%,0,0,-,,57,top:40 oblique:6 side:2,palm down/thumb level:40 palm sideways/thumb level:8,2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 171
+l20lite,flat_cup,upright,rim,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,rim_outside,縁を外から挟む,feasible,ranking,,9,0%,2400,0,0/0/0,0/2/8,0/0/0,0/1/1,1/9 = 11% [2-44],100%,100%,0%,0,0,-,,9,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/flat_cup_seed1_single_diffusion__all_0c1d453.json rank 122
+l20lite,flat_cup,upright,rim,hook2,引っ掛け(指2本),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,flat_cup,upright,rim,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,3,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/3 = 0% [0-56],-,-,-,0,0,-,,3,,,
+l20lite,flat_cup,upright,rim,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,rim,other,その他,unconfirmed,search budget,,8,0%,2400,0,0/0/0,0/1/6,0/0/0,0/0/0,0/8 = 0% [0-32],-,-,-,0,0,-,,8,,,
+l20lite,flat_cup,upright,rim+wall,multi_tip,4-5指つまみ(掌なし),feasible,,,57,2%,2400,36,1/2/6,5/26/45,1/2/6,5/26/42,86/93 = 92% [85-96],100%,99%,33%,0,0,-,,93,top:76 oblique:9 side:1,palm down/thumb level:78 palm sideways/thumb level:8,2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 160
+l20lite,flat_cup,upright,rim+wall,rim_outside,縁を外から挟む,feasible,,,32,1%,2400,9,0/0/1,0/13/26,0/0/1,0/12/21,36/41 = 88% [74-95],94%,94%,36%,0,0,-,,41,side:30 oblique:4 top:2,palm sideways/thumb level:31 palm down/thumb level:5,2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 197
+l20lite,flat_cup,upright,wall,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,wall,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,3,0%,2400,0,0/0/0,0/2/2,0/0/0,0/2/2,3/3 = 100% [44-100],100%,100%,0%,0,0,-,,3,oblique:2 side:1,palm sideways/thumb level:3,2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 164
+l20lite,flat_cup,upright,wall,tripod,3指つまみ,feasible,ranking,,2,0%,2400,0,0/0/0,0/1/2,0/0/0,0/1/2,2/2 = 100% [34-100],100%,100%,100%,0,0,-,,2,top:1 oblique:1,palm sideways/thumb level:1 palm down/thumb level:1,2026-12-09_l20lite/trials/flat_cup_seed1_single_diffusion__all_0c1d453.json rank 149
+l20lite,flat_cup,upright,wall,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,wall,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,wall,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,wall,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,wall,rim_outside,縁を外から挟む,feasible,,,4,0%,2400,0,0/0/1,0/1/4,0/0/1,0/1/4,4/4 = 100% [51-100],100%,100%,75%,0,0,-,,4,side:3 top:1,palm sideways/thumb level:4,2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 324
+l20lite,flat_cup,upright,wall,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,flat_cup,upright,wall,other,その他,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/1/2,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,17,1%,2400,0,0/0/3,0/0/3,0/0/0,0/0/0,0/17 = 0% [0-18],-,-,-,0,0,-,,17,,,
+l20lite,teapot,upright,body,tripod,3指つまみ,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,body,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,body,through_thumb,穴に指+親指(胴や側面を押さえる),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,body,other,その他,unconfirmed,search budget,,16,1%,2400,0,0/0/2,0/0/4,0/0/0,0/0/0,0/16 = 0% [0-19],-,-,-,0,0,-,,16,,,
+l20lite,teapot,upright,body+handle,power,握り込み(掌+親指+3指以上),feasible,,,4,0%,2400,0,0/0/2,0/0/3,0/0/2,0/0/3,4/4 = 100% [51-100],100%,75%,100%,0,0,-,,4,top:3 side:1,palm down/thumb level:2 palm sideways/thumb level:2,2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 65
+l20lite,teapot,upright,body+handle,multi_tip,4-5指つまみ(掌なし),feasible,,,39,2%,2400,0,0/0/12,0/0/17,0/0/12,0/0/16,29/39 = 74% [59-85],100%,62%,100%,0,0,-,,39,side:14 top:8 oblique:7,palm sideways/thumb level:17 palm down/thumb level:6 palm down/thumb down:4,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 66
+l20lite,teapot,upright,body+handle,tripod,3指つまみ,unconfirmed,search budget,,3,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/3 = 0% [0-56],-,-,-,0,0,-,,3,,,
+l20lite,teapot,upright,body+handle,pinch_other,親指+薬指/小指,unconfirmed,search budget,,4,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/4 = 0% [0-49],-,-,-,0,0,-,,4,,,
+l20lite,teapot,upright,body+handle,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,10,0%,2400,0,0/0/4,0/1/4,0/0/4,0/1/4,7/10 = 70% [40-89],100%,57%,86%,0,0,-,,10,side:4 top:2 oblique:1,palm sideways/thumb level:4 palm down/thumb level:2 palm down/thumb down:1,2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 19
+l20lite,teapot,upright,body+handle,through_thumb_top,穴に指+親指で取っ手を上から押さえる,feasible,,,3,0%,2400,0,0/0/1,0/0/2,0/0/1,0/0/2,2/3 = 67% [21-94],100%,50%,50%,0,0,-,,3,oblique:1 top:1,palm down/thumb level:2,2026-12-09_l20lite/trials/teapot_seed0_single_diffusion__all_0c1d453.json rank 52
+l20lite,teapot,upright,body+handle+lid,power,握り込み(掌+親指+3指以上),feasible,,,1,0%,2400,0,0/0/1,0/0/1,0/0/1,0/0/1,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/teapot_seed2_single_diffusion__all_0c1d453.json rank 72
+l20lite,teapot,upright,body+handle+lid,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,7,0%,2400,0,0/0/1,0/0/2,0/0/0,0/0/0,2/7 = 29% [8-64],100%,100%,100%,0,0,-,,7,oblique:1 side:1,palm sideways/thumb level:1 palm sideways/thumb up:1,2026-12-09_l20lite/trials/teapot_seed0_single_diffusion__all_0c1d453.json rank 165
+l20lite,teapot,upright,body+handle+lid,tripod,3指つまみ,feasible,,,3,0%,2400,0,0/0/1,0/0/2,0/0/1,0/0/1,1/3 = 33% [6-79],100%,0%,100%,0,0,-,,3,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/teapot_seed1_single_diffusion__all_0c1d453.json rank 98
+l20lite,teapot,upright,body+handle+lid,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,body+handle+lid,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,3,0%,2400,0,0/0/1,0/0/2,0/0/1,0/0/2,2/3 = 67% [21-94],100%,100%,100%,0,0,-,,3,side:2,palm sideways/thumb level:1 palm down/thumb down:1,2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 93
+l20lite,teapot,upright,body+lid,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,27,1%,2400,0,0/1/12,0/1/15,0/0/0,0/0/0,0/27 = 0% [0-12],-,-,-,0,0,-,,27,,,
+l20lite,teapot,upright,body+lid,tripod,3指つまみ,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,body+lid,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,3,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/3 = 0% [0-56],-,-,-,0,0,-,,3,,,
+l20lite,teapot,upright,body+lid+spout,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,12,0%,2400,0,0/2/11,0/2/12,0/0/0,0/0/0,0/12 = 0% [0-24],-,-,-,0,0,-,,12,,,
+l20lite,teapot,upright,body+lid+spout,tripod,3指つまみ,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,body+lid+spout,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,body+spout,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/1,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,body+spout,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,62,3%,2400,0,0/5/38,1/5/46,0/0/0,0/0/0,0/62 = 0% [0-6],-,-,-,0,0,-,,62,,,
+l20lite,teapot,upright,body+spout,tripod,3指つまみ,unconfirmed,search budget,,30,1%,2400,0,0/2/18,0/2/20,0/0/0,0/0/0,0/30 = 0% [0-11],-,-,-,0,0,-,,30,,,
+l20lite,teapot,upright,body+spout,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,body+spout,hook2,引っ掛け(指2本),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,body+spout,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,2,0%,2400,0,0/1/1,0/0/0,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,handle,power,握り込み(掌+親指+3指以上),feasible,,,60,2%,2400,0,0/0/16,0/1/22,0/0/16,0/1/22,60/60 = 100% [94-100],95%,40%,67%,0,0,-,,60,side:36 oblique:12 top:11 below:1,palm sideways/thumb level:35 palm down/thumb level:12 palm down/thumb down:9,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 39
+l20lite,teapot,upright,handle,multi_tip,4-5指つまみ(掌なし),feasible,,,76,3%,2400,0,0/1/30,1/3/46,0/1/27,1/3/42,71/76 = 93% [86-97],99%,51%,77%,0,0,-,,76,side:28 top:22 oblique:21,palm sideways/thumb level:38 palm down/thumb level:18 palm down/thumb down:7,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 19
+l20lite,teapot,upright,handle,tripod,3指つまみ,feasible,,,24,1%,2400,0,0/0/11,0/2/15,0/0/9,0/1/12,18/24 = 75% [55-88],94%,17%,61%,0,0,-,,24,oblique:7 side:5 top:4 below:2,palm down/thumb down:5 palm sideways/thumb up:4 palm sideways/thumb level:4,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 28
+l20lite,teapot,upright,handle,pinch_ti,親指+人差し指,feasible,ranking,,6,0%,2400,0,0/0/1,0/0/3,0/0/0,0/0/2,4/6 = 67% [30-90],75%,0%,0%,0,0,-,,6,side:2 oblique:1 top:1,palm sideways/thumb level:1 palm sideways/thumb up:1 palm down/thumb down:1,2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 131
+l20lite,teapot,upright,handle,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,handle,pinch_other,親指+薬指/小指,unconfirmed,search budget,,2,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,handle,lateral,横つまみ(親指腹と人差し指の側面),feasible,,,2,0%,2400,0,0/0/2,0/0/2,0/0/1,0/0/1,1/2 = 50% [9-91],100%,0%,0%,0,0,-,,2,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 84
+l20lite,teapot,upright,handle,hook1,引っ掛け(指1本),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,handle,hook2,引っ掛け(指2本),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,handle,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,handle,finger_palm,指と掌で挟む(親指なし),feasible,ranking,,2,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,1/2 = 50% [9-91],100%,100%,100%,0,0,-,,2,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/teapot_seed2_single_diffusion__all_0c1d453.json rank 115
+l20lite,teapot,upright,handle,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,24,1%,2400,0,0/2/7,0/2/8,0/2/5,0/2/6,22/24 = 92% [74-98],95%,50%,68%,0,0,-,,24,side:9 top:6 oblique:6 below:1,palm sideways/thumb level:10 palm down/thumb level:5 palm down/thumb down:3,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 107
+l20lite,teapot,upright,handle,through_thumb_top,穴に指+親指で取っ手を上から押さえる,feasible,,,5,0%,2400,0,0/0/1,0/0/1,0/0/1,0/0/1,3/5 = 60% [23-88],100%,0%,33%,0,0,-,,5,oblique:1 side:1 top:1,palm sideways/thumb level:1 palm up/thumb up:1 palm down/thumb level:1,2026-12-09_l20lite/trials/teapot_seed1_single_diffusion__all_0c1d453.json rank 162
+l20lite,teapot,upright,handle,other,その他,unconfirmed,search budget,,14,1%,2400,0,0/0/3,0/0/4,0/0/0,0/0/0,0/14 = 0% [0-22],-,-,-,0,0,-,,14,,,
+l20lite,teapot,upright,handle,through_4f,through_4f,impossible,mechanism,取っ手の穴に四指を通す握り込み: 四指の幅 81 mm に対し穴の高さは約 50 mm。入らない,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,handle+lid,power,握り込み(掌+親指+3指以上),feasible,,,21,1%,2400,0,0/0/8,0/0/11,0/0/8,0/0/11,21/21 = 100% [85-100],100%,43%,62%,0,0,-,,21,top:12 oblique:6 side:3,palm down/thumb level:11 palm down/thumb down:6 palm sideways/thumb level:4,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 155
+l20lite,teapot,upright,handle+lid,multi_tip,4-5指つまみ(掌なし),feasible,,,28,1%,2400,0,0/0/10,0/0/14,0/0/9,0/0/13,23/28 = 82% [64-92],91%,43%,61%,0,0,-,,28,top:13 side:5 oblique:5,palm down/thumb level:8 palm down/thumb down:7 palm sideways/thumb level:5,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 44
+l20lite,teapot,upright,handle+lid,tripod,3指つまみ,feasible,,,33,1%,2400,0,0/0/14,0/3/18,0/0/8,0/2/10,20/33 = 61% [44-75],95%,10%,65%,0,0,-,,33,top:10 oblique:7 side:3,palm sideways/thumb level:8 palm sideways/thumb up:4 palm down/thumb level:4,2026-12-09_l20lite/trials/teapot_seed0_single_diffusion__all_0c1d453.json rank 230
+l20lite,teapot,upright,handle+lid,through_thumb,穴に指+親指(胴や側面を押さえる),feasible,,,8,0%,2400,0,0/1/4,0/1/4,0/1/3,0/1/3,5/8 = 62% [31-86],80%,60%,80%,0,0,-,,8,side:3 top:2,palm down/thumb level:2 palm sideways/thumb down:1 palm down/thumb down:1,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 42
+l20lite,teapot,upright,handle+lid,through_thumb_top,穴に指+親指で取っ手を上から押さえる,feasible,ranking,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/teapot_seed2_single_diffusion__all_0c1d453.json rank 110
+l20lite,teapot,upright,lid,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,lid,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,6,0%,2400,0,0/1/3,0/1/3,0/0/0,0/0/0,0/6 = 0% [0-39],-,-,-,0,0,-,,6,,,
+l20lite,teapot,upright,lid,tripod,3指つまみ,unconfirmed,search budget,,7,0%,2400,0,0/0/3,0/0/3,0/0/0,0/0/0,0/7 = 0% [0-35],-,-,-,0,0,-,,7,,,
+l20lite,teapot,upright,lid,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,lid,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,lid,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,lid,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,lid,hook2,引っ掛け(指2本),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,lid,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,lid,other,その他,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,lid+spout,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,20,1%,2400,0,0/2/12,0/1/13,0/0/0,0/0/0,0/20 = 0% [0-16],-,-,-,0,0,-,,20,,,
+l20lite,teapot,upright,lid+spout,tripod,3指つまみ,unconfirmed,search budget,,12,0%,2400,0,0/1/8,0/1/7,0/0/0,0/0/0,0/12 = 0% [0-24],-,-,-,0,0,-,,12,,,
+l20lite,teapot,upright,lid+spout,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,lid+spout,hook3p,引っ掛け(3本以上),unconfirmed,search budget,,1,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,lid+spout,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,1,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,spout,power,握り込み(掌+親指+3指以上),feasible,,,16,1%,2400,0,0/1/8,0/1/10,0/1/5,0/1/6,11/16 = 69% [44-86],64%,82%,82%,0,0,-,,16,side:10 below:1,palm down/thumb down:6 palm sideways/thumb level:2 palm up/thumb up:1,2026-12-09_l20lite/trials/teapot_seed1_single_diffusion__all_0c1d453.json rank 8
+l20lite,teapot,upright,spout,multi_tip,4-5指つまみ(掌なし),feasible,,,84,4%,2400,0,0/5/48,0/8/63,0/2/5,0/2/6,8/84 = 10% [5-18],50%,75%,88%,0,0,-,,84,side:6 oblique:2,palm sideways/thumb up:4 palm sideways/thumb down:1 palm up/thumb up:1,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 82
+l20lite,teapot,upright,spout,tripod,3指つまみ,feasible,,,134,6%,2400,0,3/8/89,3/14/105,1/3/14,1/5/15,25/134 = 19% [13-26],28%,80%,92%,0,0,-,,134,side:17 oblique:3 top:3 below:2,palm down/thumb down:8 palm sideways/thumb level:8 palm sideways/thumb down:3,2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 3
+l20lite,teapot,upright,spout,pinch_ti,親指+人差し指,unconfirmed,search budget,,33,1%,2400,0,0/1/19,0/1/26,0/0/0,0/0/0,0/33 = 0% [0-10],-,-,-,0,0,-,,33,,,
+l20lite,teapot,upright,spout,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/1,0/0/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,teapot,upright,spout,pinch_other,親指+薬指/小指,unconfirmed,search budget,,2,0%,2400,0,0/0/2,0/0/2,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,teapot,upright,spout,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,teapot,upright,spout,hook1,引っ掛け(指1本),unconfirmed,search budget,,7,0%,2400,0,0/0/7,0/1/7,0/0/0,0/0/0,0/7 = 0% [0-35],-,-,-,0,0,-,,7,,,
+l20lite,teapot,upright,spout,finger_palm,指と掌で挟む(親指なし),feasible,,,11,0%,2400,0,0/1/10,0/2/10,0/0/1,0/0/1,1/11 = 9% [2-38],0%,100%,100%,0,0,-,,11,side:1,palm up/thumb up:1,2026-12-09_l20lite/trials/teapot_seed1_single_diffusion__all_0c1d453.json rank 67
+l20lite,teapot,upright,spout,other,その他,unconfirmed,search budget,,38,2%,2400,0,0/5/30,1/6/34,0/0/0,0/0/0,0/38 = 0% [0-9],-,-,-,0,0,-,,38,,,
+l20lite,stemfie_screw_short,lying,head,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,head,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_short,lying,shaft,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,head,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_screw_long,lying,shaft,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_nut,flat,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_washer,flat,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,end,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,stemfie_beam,lying,middle,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,nist_peg_round,lying,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_round,lying,body,other,その他,unconfirmed,search budget,,1,0%,2400,8,0/0/1,1/1/1,0/0/0,0/0/0,0/9 = 0% [0-30],-,-,-,0,0,-,,9,,,
+l20lite,nist_peg_square,lying,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_peg_square,lying,body,other,その他,unconfirmed,search budget,,1,0%,2400,0,0/0/0,1/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,nist_bolt_m16,standing,head,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,head,other,その他,unconfirmed,search budget,,20,1%,2400,0,0/0/0,0/1/20,0/0/0,0/0/0,0/20 = 0% [0-16],-,-,-,0,0,-,,20,,,
+l20lite,nist_bolt_m16,standing,head+shaft,tripod,3指つまみ,feasible,,,12,0%,2400,6,1/1/6,1/7/12,1/1/6,1/7/12,18/18 = 100% [82-100],94%,100%,100%,0,0,-,,18,side:18,palm sideways/thumb level:18,2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 0
+l20lite,nist_bolt_m16,standing,head+shaft,pinch_ti,親指+人差し指,unconfirmed,search budget,,4,0%,2400,0,0/0/0,0/1/4,0/0/0,0/0/0,0/4 = 0% [0-49],-,-,-,0,0,-,,4,,,
+l20lite,nist_bolt_m16,standing,head+shaft,pinch_tm,親指+中指,unconfirmed,search budget,,2,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/0,0/2 = 0% [0-66],-,-,-,0,0,-,,2,,,
+l20lite,nist_bolt_m16,standing,shaft,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,shaft,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,shaft,tripod,3指つまみ,feasible,,,44,2%,2400,11,0/0/14,1/10/44,0/0/14,1/10/44,55/55 = 100% [93-100],100%,89%,89%,0,0,-,,55,side:49 oblique:3 top:3,palm sideways/thumb level:51 palm down/thumb level:4,2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 26
+l20lite,nist_bolt_m16,standing,shaft,pinch_ti,親指+人差し指,feasible,,,31,1%,2400,6,0/0/6,0/6/31,0/0/5,0/5/22,27/37 = 73% [57-85],100%,70%,74%,0,0,-,,37,side:20 oblique:4 top:3,palm sideways/thumb level:21 palm down/thumb level:3 palm sideways/thumb down:3,2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 207
+l20lite,nist_bolt_m16,standing,shaft,pinch_tm,親指+中指,feasible,ranking,,18,1%,2400,2,0/0/2,1/2/18,0/0/0,0/0/9,9/20 = 45% [26-66],100%,100%,100%,0,0,-,,20,top:8 oblique:1,palm down/thumb level:9,2026-12-09_l20lite/trials/nist_bolt_m16_seed0_single_diffusion__all_0c1d453.json rank 184
+l20lite,nist_bolt_m16,standing,shaft,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_bolt_m16,standing,shaft,lateral,横つまみ(親指腹と人差し指の側面),feasible,ranking,,2,0%,2400,0,0/0/0,0/0/2,0/0/0,0/0/2,2/2 = 100% [34-100],100%,100%,100%,0,0,-,,2,top:2,palm down/thumb level:2,2026-12-09_l20lite/trials/nist_bolt_m16_seed2_full_diffusion__all_0c1d453.json rank 339
+l20lite,nist_bolt_m16,standing,shaft,hook1,引っ掛け(指1本),unconfirmed,search budget,,16,1%,2400,4,0/0/1,0/1/16,0/0/0,0/0/0,0/20 = 0% [0-16],-,-,-,0,0,-,,20,,,
+l20lite,nist_bolt_m16,standing,shaft,finger_palm,指と掌で挟む(親指なし),feasible,,,8,0%,2400,2,0/0/2,1/2/8,0/0/2,1/2/7,9/10 = 90% [60-98],78%,89%,100%,0,0,-,,10,side:9,palm sideways/thumb level:9,2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 168
+l20lite,nist_bolt_m16,standing,shaft,other,その他,unconfirmed,search budget,,227,9%,2400,37,0/0/49,1/29/227,0/0/0,0/0/0,0/264 = 0% [0-1],-,-,-,0,0,-,,264,,,
+l20lite,nist_nut_m16,flat,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,pinch_ti,親指+人差し指,feasible,,,1,0%,2400,0,0/0/1,0/1/1,0/0/1,0/1/1,1/1 = 100% [21-100],0%,100%,100%,0,0,-,,1,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/nist_nut_m16_seed2_single_diffusion__all_0c1d453.json rank 72
+l20lite,nist_nut_m16,flat,body,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_nut_m16,flat,body,other,その他,unconfirmed,search budget,,5,0%,2400,11,1/1/3,1/5/5,0/0/0,0/0/0,0/16 = 0% [0-19],-,-,-,0,0,-,,16,,,
+l20lite,nist_gear_medium,flat,body,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_gear_medium,flat,body,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_gear_medium,flat,body,tripod,3指つまみ,feasible,ranking,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/1/1,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/nist_gear_medium_seed2_single_diffusion__all_0c1d453.json rank 339
+l20lite,nist_gear_medium,flat,body,pinch_ti,親指+人差し指,feasible,ranking,,3,0%,2400,0,0/0/0,0/3/3,0/0/0,0/2/2,2/3 = 67% [21-94],100%,100%,100%,0,0,-,,3,side:2,palm sideways/thumb level:2,2026-12-09_l20lite/trials/nist_gear_medium_seed0_single_diffusion__all_0c1d453.json rank 358
+l20lite,nist_gear_medium,flat,body,pinch_tm,親指+中指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,nist_gear_medium,flat,body,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_gear_medium,flat,body,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_gear_medium,flat,body,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,nist_gear_medium,flat,body,other,その他,unconfirmed,search budget,,35,1%,2400,0,0/0/0,3/35/35,0/0/0,0/0/0,0/35 = 0% [0-10],-,-,-,0,0,-,,35,,,
+l20lite,screwdriver,lying,handle,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,handle,multi_tip,4-5指つまみ(掌なし),feasible,ranking,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/1/1,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,top:1,palm down/thumb level:1,2026-12-09_l20lite/trials/screwdriver_seed0_single_diffusion__all_0c1d453.json rank 274
+l20lite,screwdriver,lying,handle,tripod,3指つまみ,feasible,ranking,,2,0%,2400,0,0/0/0,0/2/2,0/0/0,0/2/2,2/2 = 100% [34-100],100%,100%,100%,0,0,-,,2,top:1 oblique:1,palm down/thumb level:1 palm sideways/thumb level:1,2026-12-09_l20lite/trials/screwdriver_seed2_full_diffusion__all_0c1d453.json rank 392
+l20lite,screwdriver,lying,handle,pinch_ti,親指+人差し指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,handle,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,handle,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,handle,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,handle,hook1,引っ掛け(指1本),unconfirmed,search budget,,1,0%,2400,0,0/0/0,1/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,screwdriver,lying,handle,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,handle,other,その他,unconfirmed,search budget,,16,1%,2400,0,0/0/1,4/16/16,0/0/0,0/0/0,0/16 = 0% [0-19],-,-,-,0,0,-,,16,,,
+l20lite,screwdriver,lying,handle+shaft,pinch_ti,親指+人差し指,unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,screwdriver,lying,shaft,power,握り込み(掌+親指+3指以上),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,multi_tip,4-5指つまみ(掌なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,tripod,3指つまみ,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,pinch_ti,親指+人差し指,feasible,ranking,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/1/1,1/1 = 100% [21-100],100%,100%,100%,0,0,-,,1,side:1,palm sideways/thumb level:1,2026-12-09_l20lite/trials/screwdriver_seed2_full_diffusion__all_0c1d453.json rank 395
+l20lite,screwdriver,lying,shaft,pinch_tm,親指+中指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,pinch_other,親指+薬指/小指,unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,lateral,横つまみ(親指腹と人差し指の側面),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,hook2,引っ掛け(指2本),unconfirmed,search budget,,1,0%,2400,0,0/0/0,0/1/1,0/0/0,0/0/0,0/1 = 0% [0-79],-,-,-,0,0,-,,1,,,
+l20lite,screwdriver,lying,shaft,finger_palm,指と掌で挟む(親指なし),unconfirmed,search budget,,0,0%,2400,0,0/0/0,0/0/0,0/0/0,0/0/0,-,-,-,-,0,0,-,,0,,,
+l20lite,screwdriver,lying,shaft,other,その他,unconfirmed,search budget,,5,0%,2400,0,0/0/0,0/5/5,0/0/0,0/0/0,0/5 = 0% [0-43],-,-,-,0,0,-,,5,,,

@@ -23,9 +23,13 @@ def main():
     ap.add_argument("--objects", nargs="*", default=None)
     ap.add_argument("--seeds", nargs="*", type=int, default=[0])
     ap.add_argument("--figure", default=None)
+    ap.add_argument("--extra-placements", action="store_true", help="make scenes for the non-default placements of configs/placements.yaml")
     a = ap.parse_args()
     cfg = objects.load_config()
     ids = a.objects or list(cfg)
+    if a.extra_placements:  # "<object>@<placement>" for every non-default placement
+        pl = scene.load_placements()
+        ids = [f"{o}@{n}" for o in (a.objects or list(pl)) for n in list(pl.get(o, {}))[1:]]
     os.makedirs(a.out, exist_ok=True)
     sp = scene.SimParams()
     rows = []
@@ -34,11 +38,14 @@ def main():
         for seed in a.seeds:
             rng = np.random.default_rng([seed, abs(hash(oid)) % 10**6] if False else seed * 1000 + ids.index(oid))
             yaw = float(rng.uniform(-np.pi, np.pi))
-            pos, quat = scene.settle_object(obj, sp, yaw=yaw)
+            pos, quat, stable, pname = scene.settle_placement(obj, sp, oid, oid.split("@")[1] if "@" in oid else None, yaw=yaw)
+            if not stable:
+                print(f"{oid}: placement does not rest stably, skipped")
+                continue
             full = pointcloud.full_cloud(obj, pos, quat, seed=seed)
             single, cam = pointcloud.single_view_cloud(obj, pos, quat, sp, return_camera=True)
             np.savez_compressed(
-                os.path.join(a.out, f"{oid}_seed{seed}.npz"), object=oid, seed=seed, yaw=yaw,
+                os.path.join(a.out, f"{oid}_seed{seed}.npz"), object=oid, seed=seed, yaw=yaw, placement=pname,
                 obj_pos=pos, obj_quat=quat, pc_full=full, pc_single=single, camera=json.dumps(cam),
             )
             rows.append((oid, seed, yaw, len(full), len(single)))

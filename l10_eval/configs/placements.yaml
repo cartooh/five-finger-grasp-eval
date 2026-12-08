@@ -1,0 +1,21 @@
+# How each object is put on the table.  The first entry is the default placement used
+# in the main runs.  rot: extrinsic x-y-z Euler angles [deg] applied to the canonical
+# object (z up, resting on z = 0).  A placement that does not stay within 60 deg of the
+# requested orientation while settling is reported as unstable and skipped.
+bottle: {standing: [0, 0, 0], lying: [0, 90, 0]}
+can: {standing: [0, 0, 0], lying: [0, 90, 0]}
+pillbottle: {standing: [0, 0, 0], lying: [0, 90, 0]}
+mug: {upright: [0, 0, 0], upside_down: [180, 0, 0], lying: [90, 0, 0]}
+flat_cup: {upright: [0, 0, 0], upside_down: [180, 0, 0]}
+teapot: {upright: [0, 0, 0]}
+stemfie_screw_short: {lying: [0, 0, 0], standing: [0, -90, 0]}
+stemfie_screw_long: {lying: [0, 0, 0], standing: [0, -90, 0]}
+stemfie_nut: {flat: [0, 0, 0]}
+stemfie_washer: {flat: [0, 0, 0]}
+stemfie_beam: {lying: [0, 0, 0]}
+nist_peg_round: {lying: [0, 0, 0]}
+nist_peg_square: {lying: [0, 0, 0]}
+nist_bolt_m16: {standing: [0, 0, 0], lying: [0, 90, 0]}
+nist_nut_m16: {flat: [0, 0, 0]}
+nist_gear_medium: {flat: [0, 0, 0]}
+screwdriver: {lying: [0, 0, 0], standing: [0, -90, 0]}

@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+import os
+
 import mujoco
 import numpy as np
 
@@ -110,3 +112,29 @@ def settle_object(obj: dict, sp: SimParams, yaw: float = 0.0, xy=(0.0, 0.0), sec
     for _ in range(int(seconds / sp.timestep)):
         mujoco.mj_step(m, d)
     return d.qpos[:3].copy(), d.qpos[3:7].copy()
+
+
+PLACEMENTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "configs", "placements.yaml")
+
+
+def load_placements() -> dict:
+    import yaml
+
+    with open(PLACEMENTS) as f:
+        return yaml.safe_load(f)
+
+
+def settle_placement(obj: dict, sp: SimParams, obj_id: str, placement: str | None = None, yaw: float = 0.0):
+    """Rest pose (pos, quat, stable) of ``obj_id`` in the named placement (default: the first one)."""
+    from scipy.spatial.transform import Rotation
+
+    pl = load_placements()[obj_id.split("@")[0]]
+    name = placement or next(iter(pl))
+    R = Rotation.from_euler("z", yaw) * Rotation.from_euler("xyz", pl[name], degrees=True)
+    z = -float((obj["points"] @ R.as_matrix().T)[:, 2].min()) + 0.001
+    q0 = R.as_quat()[[3, 0, 1, 2]]
+    pos, quat = settle_object(obj, sp, quat=q0, z=z, seconds=1.0)
+    dq = Rotation.from_quat(np.asarray(quat)[[1, 2, 3, 0]]) * R.inv()
+    # rotation about the vertical is allowed (rolling of round parts is not a change of placement class)
+    tilt = np.degrees(np.arccos(np.clip((dq.as_matrix() @ np.array([0, 0, 1.0]))[2], -1, 1)))
+    return pos, quat, bool(tilt < 60.0), name
