@@ -59,6 +59,7 @@ class TrialParams:
     close_targets: dict | None = None  # optional {actuated joint: target}; default = joint limit
     open_cfg: dict | None = None  # optional override of the open pose (actuated joints)
     flex_joints: tuple = FLEX_JOINTS  # joints that close; others stay at open pose
+    approach_dir: tuple | None = None  # world direction of the pre-grasp -> grasp motion (default: grasp +Z)
 
 
 def mat_to_quat(R):
@@ -166,11 +167,29 @@ class GraspSim:
             res[other][lab] = res[other].get(lab, 0.0) + fn
         return res
 
+    def static_penetration(self, T_grasp, actuated_cfg: dict, obj_pos, obj_quat, offset=(0, 0, 0)) -> dict:
+        """Penetration depths [m] with the hand placed kinematically (no dynamics)."""
+        m, d = self.m, self.d
+        T = np.asarray(T_grasp, dtype=float)
+        m.jnt_range[:] = self._jnt_range0
+        m.body_pos[self.mount_id] = T[:3, 3]
+        m.body_quat[self.root_id] = mat_to_quat(T[:3, :3])
+        mujoco.mj_resetData(m, d)
+        d.qpos[self.obj_qadr : self.obj_qadr + 3] = obj_pos
+        d.qpos[self.obj_qadr + 3 : self.obj_qadr + 7] = obj_quat
+        for k, v in self.hand.full_joint_cfg(actuated_cfg).items():
+            d.qpos[self.jq[k]] = v
+        for i in range(3):
+            d.qpos[self.base_qadr[i]] = offset[i]
+        mujoco.mj_forward(m, d)
+        return self.penetrations()
+
     # ------------------------------------------------------------------ trial
     def run(self, T_grasp, obj_pos, obj_quat, tp: TrialParams, recorder=None) -> dict:
         m, d, hand = self.m, self.d, self.hand
         T = np.asarray(T_grasp, dtype=float)
-        a = T[:3, 2] / np.linalg.norm(T[:3, 2])
+        a = np.asarray(tp.approach_dir, dtype=float) if tp.approach_dir is not None else T[:3, 2]
+        a = a / np.linalg.norm(a)
         p_pre = T[:3, 3] - tp.pregrasp_dist * a
         m.body_pos[self.mount_id] = p_pre
         m.body_quat[self.root_id] = mat_to_quat(T[:3, :3])

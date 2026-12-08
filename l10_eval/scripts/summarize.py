@@ -49,16 +49,17 @@ def main_part(t):
     return acc.most_common(1)[0][0] if acc else None
 
 
-def load(run, tag, planner):
+def load(run, tag, planner, top_k=100):
     out = collections.defaultdict(list)  # (object, condition) -> list of trial lists (one per seed)
     for f in sorted(glob.glob(os.path.join(run, "trials", f"*_{planner}__{tag}_*.json"))):
         d = json.load(open(f))
         if d["planner"] != planner or d["tag"] != tag:
             continue
-        for t in d["trials"]:
+        trials = d["trials"][:top_k]
+        for t in trials:
             t["seed"] = d["seed"]
             t["main_part"] = main_part(t)
-        out[(d["object"], d["condition"])].append(d["trials"])
+        out[(d["object"], d["condition"])].append(trials)
     return out
 
 
@@ -71,8 +72,10 @@ def main():
     ap.add_argument("--run", required=True)
     ap.add_argument("--tag", default="base")
     ap.add_argument("--planner", default="diffusion")
+    ap.add_argument("--top-k", type=int, default=100, help="use only the k most confident candidates of each file")
+    ap.add_argument("--quiet", action="store_true")
     a = ap.parse_args()
-    data = load(a.run, a.tag, a.planner)
+    data = load(a.run, a.tag, a.planner, a.top_k)
     if not data:
         raise SystemExit("no trial files found")
     objs = list(dict.fromkeys(k[0] for k in data))
@@ -92,6 +95,7 @@ def main():
                 "top1": f"{sum(s[0]['success'] for s in seeds)}/{len(seeds)}",
                 "top10": rate(sum(t["success"] for s in seeds for t in s[:10]), sum(len(s[:10]) for s in seeds)),
                 "top100": rate(len(succ), len(allt)),
+                "n_per_seed": round(len(allt) / len(seeds), 1),
                 "shake_ok": rate(sum(bool(t.get("shake_ok")) for t in succ), len(succ)),
                 "tilt_ok": rate(sum(bool(t.get("tilt_ok")) for t in succ), len(succ)),
                 "part_match": rate(sum(t["main_part"] == t["aimed_part"] for t in succ), len(succ)),
@@ -157,7 +161,8 @@ def main():
             if s_ == 0 and ap_ != "below":
                 reason = "never generated" if g == 0 else ("generated, all collide" if fe == 0 else "generated, none holds")
                 f.write(f"| {o} | {p} | {ap_} | {g} | {fe} | {reason} |\n")
-    print(open(stem + ".md").read()[:6000])
+    if not a.quiet:
+        print(open(stem + ".md").read()[:6000])
 
 
 if __name__ == "__main__":

@@ -72,6 +72,10 @@ def main():
     ap.add_argument("--friction", type=float, default=None)
     ap.add_argument("--grasp-torque", type=float, default=None)
     ap.add_argument("--mass-scale", type=float, default=None)
+    ap.add_argument("--fingers", default=None,
+                    help="comma list of fingers that close (others stay open), e.g. thumb,index for a pinch")
+    ap.add_argument("--close-mode", default=None, choices=["force_limit", "contact_stop"])
+    ap.add_argument("--seeds", nargs="*", type=int, default=None)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 2))
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
@@ -83,6 +87,11 @@ def main():
         sim_kwargs["mass_scale"] = a.mass_scale
     if a.grasp_torque is not None:
         trial_kwargs["grasp_torque"] = a.grasp_torque
+    if a.fingers:
+        fl = a.fingers.split(",")
+        trial_kwargs["flex_joints"] = tuple(j for j in trial.FLEX_JOINTS if any(j.startswith(f) for f in fl))
+    if a.close_mode:
+        trial_kwargs["close_mode"] = a.close_mode
     commit = git_commit()
     out_dir = os.path.join(a.run, "trials")
     os.makedirs(out_dir, exist_ok=True)
@@ -96,6 +105,8 @@ def main():
     files = sorted(glob.glob(os.path.join(a.grasps_dir or os.path.join(a.run, "grasps"), "*.npz")))
     if a.only:
         files = [f for f in files if a.only in os.path.basename(f)]
+    if a.seeds is not None:
+        files = [f for f in files if any(f"_seed{k}_" in os.path.basename(f) for k in a.seeds)]
     t0 = time.time()
     with mp.Pool(a.workers, initializer=_init, initargs=(dict(sim_kwargs), dict(trial_kwargs))) as pool:
         for path in files:
