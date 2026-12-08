@@ -348,6 +348,7 @@ class GraspSim:
         res["tilt_deg"] = round(quat_angle_deg(q_g, q_l), 1)
         res["tilt_ok"] = bool(res["tilt_deg"] < tp.tilt_limit_deg)
         res["fingers_holding"] = [k for k, v in forces.items() if v > 0.05]
+        res["holding_parts"] = {k: {l: round(f, 2) for l, f in v.items()} for k, v in self.contact_parts().items()}
         if not (dz >= tp.success_height and held):
             res["outcome"] = "dropped"
             res["detail"] = "slipped during lift" if max_dz > 0.02 else "not lifted"

@@ -17,6 +17,9 @@ objects:
     redistribute: false
     mass: 0.30
     align_handle: true
+    # handle_hole: box (canonical frame, m) inside the handle opening; rim_diameter: outer diameter at the rim
+    handle_hole: {x: [0.036, 0.060], y: [-0.012, 0.012], z: [0.018, 0.058]}
+    rim_diameter: 0.078
     default_part: body
     parts:
       - {label: handle, expr: "(x > 0) & (r > R_BODY * 1.08)"}
@@ -51,6 +54,7 @@ objects:
       - {label: top, expr: "h > 0.93"}
   flat_cup:
     category: daily
+    rim_diameter: 0.089
     gso: {name: BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup}
     fetch: fetch_gso_objects.py
     redistribute: true
@@ -62,6 +66,7 @@ objects:
       - {label: bottom, expr: "(h < 0.25) & (r < R_BODY * 0.8)"}
   teapot:
     category: daily
+    handle_hole: {x: [0.085, 0.113], y: [-0.009, 0.009], z: [0.055, 0.105]}
     gso: {name: Threshold_Porcelain_Teapot_White}
     fetch: fetch_gso_objects.py
     redistribute: true

@@ -23,7 +23,9 @@ from dataclasses import dataclass, field
 import numpy as np
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
-GRIPPER_DIR = os.path.join(REPO_ROOT, "assets", "x_grippers", "linkerhand_l10")
+# hand model: assets/x_grippers/<name>; choose with the environment variable L10EVAL_GRIPPER
+GRIPPER_NAME = os.environ.get("L10EVAL_GRIPPER", "linkerhand_l10")
+GRIPPER_DIR = os.path.join(REPO_ROOT, "assets", "x_grippers", GRIPPER_NAME)
 
 # Collision bits
 BIT_HAND, BIT_OBJECT, BIT_TABLE = 1, 2, 4
