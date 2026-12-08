@@ -1,0 +1,211 @@
+{
+ "params": {
+  "run": "l10_eval/results/2026-12-09_placements-v6",
+  "planner": "diffusion",
+  "table_tol": 0.005,
+  "inside_margin": 0.003,
+  "max_inside": 5,
+  "max_retreat": 0.03,
+  "cloud_points": 1500
+ },
+ "stats": [
+  {
+   "object": "bottle@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 367,
+   "rejected_points": 88,
+   "kept": 31,
+   "retreated": 0
+  },
+  {
+   "object": "bottle@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 335,
+   "rejected_points": 82,
+   "kept": 61,
+   "retreated": 34
+  },
+  {
+   "object": "can@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 365,
+   "rejected_points": 47,
+   "kept": 30,
+   "retreated": 0
+  },
+  {
+   "object": "can@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 338,
+   "rejected_points": 43,
+   "kept": 58,
+   "retreated": 34
+  },
+  {
+   "object": "flat_cup@upside_down",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 350,
+   "rejected_points": 82,
+   "kept": 38,
+   "retreated": 0
+  },
+  {
+   "object": "flat_cup@upside_down",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 336,
+   "rejected_points": 80,
+   "kept": 52,
+   "retreated": 23
+  },
+  {
+   "object": "mug@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 337,
+   "rejected_points": 97,
+   "kept": 55,
+   "retreated": 0
+  },
+  {
+   "object": "mug@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 317,
+   "rejected_points": 88,
+   "kept": 75,
+   "retreated": 27
+  },
+  {
+   "object": "mug@upside_down",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 289,
+   "rejected_points": 90,
+   "kept": 94,
+   "retreated": 0
+  },
+  {
+   "object": "mug@upside_down",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 282,
+   "rejected_points": 86,
+   "kept": 101,
+   "retreated": 8
+  },
+  {
+   "object": "nist_bolt_m16@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 383,
+   "rejected_points": 0,
+   "kept": 17,
+   "retreated": 0
+  },
+  {
+   "object": "nist_bolt_m16@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 361,
+   "rejected_points": 0,
+   "kept": 39,
+   "retreated": 28
+  },
+  {
+   "object": "pillbottle@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 355,
+   "rejected_points": 94,
+   "kept": 36,
+   "retreated": 0
+  },
+  {
+   "object": "pillbottle@lying",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 333,
+   "rejected_points": 91,
+   "kept": 58,
+   "retreated": 26
+  },
+  {
+   "object": "screwdriver@standing",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 192,
+   "rejected_points": 40,
+   "kept": 190,
+   "retreated": 0
+  },
+  {
+   "object": "screwdriver@standing",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 191,
+   "rejected_points": 40,
+   "kept": 191,
+   "retreated": 3
+  },
+  {
+   "object": "stemfie_screw_short@standing",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 391,
+   "rejected_points": 0,
+   "kept": 9,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_screw_short@standing",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 360,
+   "rejected_points": 0,
+   "kept": 40,
+   "retreated": 36
+  }
+ ]
+}
