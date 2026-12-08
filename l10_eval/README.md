@@ -162,6 +162,8 @@ python l10_eval/scripts/place_fingers.py --json '{"object":"flat_cup","contacts"
 
 Examples (full cloud, top-1): can 1/3 -> 3/3, mug 0/3 -> 3/3, flat cup 0/3 -> 2/3, M16 bolt 1/3 -> 3/3. For the lowest parts fewer than 100 candidates survive (peg: 5 per scene), so "top-100" there is over fewer trials. Dropped grasps become the main failure (mug 24%, flat cup 46%, teapot 51%).
 
+Ranking rules compared offline on the same simulated candidates (`scripts/rerank_offline.py`, `results/2026-12-09_base/rerank_all.md`, `rerank_robotwin.md`) **[measured]**: on the four RoboTwin objects (bottle, can, mug, pill bottle; 24 scenes) screening gives top-1 22/24, top-10 95%, top-100 84% (confidence only: 15/24, 56%, 53%). Adding a bonus for approaching from above (`confidence + w x downward component`) brings bottle-top grasps into the top-100 only at w = 1.0 (133 candidates, 59 successes over 6 scenes) and costs top-1 there (bottle 6/6 -> 4/6; all objects 34/102 -> 24/102) while grasp types rise 173 -> 193. The weights were tried on the same data they are reported on.
+
 ### 7. Robustness (`results/2026-12-09_base/compare_robustness.md`; screened candidates, seed 0, top-50) **[measured]**
 
 | setting | top-1 | top-10 | top-50 |
