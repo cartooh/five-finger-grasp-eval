@@ -104,6 +104,7 @@ def main():
                         c["success"] += 1
                         c["shake"] += bool(t.get("shake_ok"))
                         c["tilt"] += bool(t.get("tilt_ok"))
+                        c["strict"] += bool(t.get("shake_ok")) and bool(t.get("tilt_ok"))
                         c["part_ok"] += t["aimed_part"] in part.split("+")
                         for nm, lim in (("1", 1), ("10", 10), ("100", 100)):
                             c["s_conf" + nm] += i < lim
@@ -141,13 +142,17 @@ def main():
         d_ = cell[key].get("diffusion", collections.Counter()) if key in cell else collections.Counter()
         m_ = cell[key].get("moe_topandside", collections.Counter()) if key in cell else collections.Counter()
         ev = evid.get(key, [])
-        e_try, e_sim, e_suc = (sum(r[k] for r in ev) for k in ("n_tried", "n_sim", "n_success"))
+        direct = [r for r in ev if "by-product" not in r["source"]]  # poses aimed at this cell: these give a rate
+        e_try, e_sim, e_suc = (sum(r[k] for r in direct) for k in ("n_tried", "n_sim", "n_success"))
+        byp = sum(r["n_success"] for r in ev if "by-product" in r["source"])  # successes of this type found while aiming at another cell
+        e_strict = sum(r.get("n_strict", 0) for r in ev)
         ng = n_gen.get((oid, placement, "diffusion"), 0)
         gen_suc = d_["success"] + m_["success"]
         if key in imp:
             verdict, cause = "impossible", "mechanism"
-        elif gen_suc or e_suc:
-            verdict = "feasible"
+        elif gen_suc or e_suc or byp:
+            # "feasible": lifted, survived the shake and stayed within 30 deg; "lift_only": lifted but never both
+            verdict = "feasible" if (d_["strict"] + m_["strict"] + e_strict) else "lift_only"
             cause = "" if (d_["s_conf100"] or m_["s_conf100"]) else ("ranking" if gen_suc else "generation")
         else:
             verdict, cause = "unconfirmed", "search budget"
@@ -166,6 +171,7 @@ def main():
             "shake_ok": pct(d_["shake"] + m_["shake"], gen_suc), "tilt_ok": pct(d_["tilt"] + m_["tilt"], gen_suc),
             "aimed_part_ok": pct(d_["part_ok"] + m_["part_ok"], gen_suc),
             "search_poses_tried": e_try, "search_simulated": e_sim, "hold_search": ci(e_suc, e_sim),
+            "search_shake_and_tilt_ok": e_strict, "byproduct_successes": byp,
             "search_sources": "; ".join(sorted({r["source"] for r in ev})),
             "poses_closed_total": tried,
             "approaches_ok": " ".join(f"{k}:{v}" for k, v in seen[key]["approach"].most_common()) if key in seen else "",
@@ -188,25 +194,28 @@ def main():
         w.writeheader()
         w.writerows(grows)
 
-    V = {"feasible": "成立", "unconfirmed": "未確認", "impossible": "不可能"}
+    V = {"feasible": "成立", "lift_only": "持ち上げのみ", "unconfirmed": "未確認", "impossible": "不可能"}
     C = {"": "", "ranking": "順位", "generation": "生成", "mechanism": "手の機構", "search budget": "探索不足"}
     L = [f"# 網羅表 / Coverage table: hand `{a.hand}`\n",
-         "判定: **成立** = 持ち上げ成功が 1 本以上 (生成候補または探索)。**未確認** = 試した姿勢で成功 0 (試行数を併記)。**不可能** = 計算で示せたもの (理由を併記)。",
+         "判定: **成立** = 持ち上げ・揺すり・傾き 30° 未満をすべて満たし、狙った型と部位で保持した例が 1 本以上 (生成候補または探索)。**持ち上げのみ** = 持ち上がるが、揺すりで落ちるか 30° 以上傾く例しかない。**未確認** = 試した姿勢で成功 0 (試行数を併記)。**不可能** = 計算で示せたもの (理由を併記)。",
          "成功率は「閉じるところまで進んだ姿勢」に対する割合で、[ ] は Wilson の 95% 信頼区間。順位の 3 つ組は 上位1/10/100 本に入った成功数 (全シーン合計)。",
          "把持の型は閉じた後の接触から判定するので、机や物体に衝突した候補は型の数に入らない (接近方向ごとの生成数は `generation_%s.csv`)。\n" % a.hand]
     cnt = collections.Counter(r["verdict"] for r in out_rows)
-    L.append(f"セル数 {len(out_rows)}: 成立 {cnt['feasible']}、未確認 {cnt['unconfirmed']}、不可能 {cnt['impossible']}。"
-             f" 成立のうち上位100(確信度)に成功が入らないもの: 順位が原因 {sum(r['missing_cause'] == 'ranking' for r in out_rows)}、生成が原因 {sum(r['missing_cause'] == 'generation' for r in out_rows)}。\n")
+    L.append(f"セル数 {len(out_rows)}: 成立 {cnt['feasible']}、持ち上げのみ {cnt['lift_only']}、未確認 {cnt['unconfirmed']}、不可能 {cnt['impossible']}。"
+             f" 成立・持ち上げのみのうち上位100(確信度)に成功が入らないもの: 順位が原因 {sum(r['missing_cause'] == 'ranking' for r in out_rows)}、生成が原因 {sum(r['missing_cause'] == 'generation' for r in out_rows)}。\n")
     cur = None
     for r in out_rows:
         if (r["object"], r["placement"]) != cur:
             cur = (r["object"], r["placement"])
             L += [f"\n## {r['object']} ({r['placement']})\n",
-                  "| 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 | 成功した接近・手首 | 理由・代表例 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
         L.append(f"| {r['part']} | {r['type_ja']} | **{V[r['verdict']]}** | {C[r['missing_cause']]} | {r['gen_diffusion_closed']} ({r['gen_diffusion_share']}) | {r['hold_generated']} | "
                  f"{r['shake_ok']}/{r['tilt_ok']}/{r['aimed_part_ok']} | {r['success_in_conf_top1/10/100']} → {r['success_in_screen_top1/10/100']} | "
-                 f"{r['search_poses_tried']}/{r['search_simulated']}/{r['hold_search']} | {r['approaches_ok']} {('; ' + r['wrist_ok']) if r['wrist_ok'] else ''} | {r['reason'] or r['example']} |")
+                 f"{r['search_poses_tried']}/{r['search_simulated']}/{r['hold_search']} (+{r['byproduct_successes']}; {r['search_shake_and_tilt_ok']}) | {r['approaches_ok']} {('; ' + r['wrist_ok']) if r['wrist_ok'] else ''} | {r['reason'] or r['example']} |")
     miss = [r for r in out_rows if r["verdict"] != "feasible" or r["missing_cause"]]
+    lo = [r for r in out_rows if r["verdict"] == "lift_only"]
+    L += ["\n## 持ち上げのみ (揺すりで落ちる、または 30° 以上傾く)\n", "| 物体 (置き方) | 部位 | 型 | 生成候補の保持率 | 探索の保持率 |", "|---|---|---|---|---|"]
+    L += [f"| {r['object']} ({r['placement']}) | {r['part']} | {r['type_ja']} | {r['hold_generated']} | {r['hold_search']} (+{r['byproduct_successes']}) |" for r in lo]
     L += ["\n## 足りない持ち方の一覧 (原因別)\n", "| 原因 | 物体 (置き方) | 部位 | 型 | 根拠 |", "|---|---|---|---|---|"]
     for cause in ("mechanism", "ranking", "generation", "search budget"):
         for r in miss:

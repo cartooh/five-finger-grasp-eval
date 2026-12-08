@@ -232,7 +232,7 @@ def run_cell(job):
     obj, sim, pos, quat, Ro = c["obj"], c["sim"], c["pos"], c["quat"], c["Ro"]
     ocfg = _S["cfg"][oid]
     rec = dict(object=oid, placement=placement, part=part, type=typ, source="pose search", n_tried=0, n_static_ok=0, n_sim=0,
-               n_lift=0, n_success=0, n_shake=0, n_tilt_ok=0, example="", example_pose=None, outcomes={})
+               n_lift=0, n_success=0, n_shake=0, n_tilt_ok=0, n_strict=0, example="", example_pose=None, outcomes={})
     by = collections.Counter()
     if not c["stable"]:
         rec["note"] = "placement not stable"
@@ -278,11 +278,14 @@ def run_cell(job):
             rec["n_success"] += 1
             rec["n_shake"] += int(bool(r.get("shake_ok")))
             rec["n_tilt_ok"] += int(bool(r.get("tilt_ok")))
-            if rec["example_pose"] is None or (r.get("shake_ok") and not rec["example_pose"]["shake_ok"]):
+            strict = bool(r.get("shake_ok")) and bool(r.get("tilt_ok"))  # held through the shake with the object tilted < 30 deg
+            rec["n_strict"] += int(strict)
+            if rec["example_pose"] is None or (strict and not rec["example_pose"].get("strict")) or (r.get("shake_ok") and not rec["example_pose"]["shake_ok"] and not rec["example_pose"].get("strict")):
                 rec["example_pose"] = dict(T=np.round(T, 5).tolist(), open_cfg=q, flex=list(flex), hook=hook, approach=[float(x) for x in v],
-                                           shake_ok=bool(r.get("shake_ok")), approach_class=describe.approach_class(float(T[2, 2])))
+                                           shake_ok=bool(r.get("shake_ok")), strict=strict, approach_class=describe.approach_class(float(T[2, 2])))
         else:
-            by[(rpart or part, real)] += 1
+            for fld, ok in (("n_success", True), ("n_shake", r.get("shake_ok")), ("n_tilt_ok", r.get("tilt_ok")), ("n_strict", r.get("shake_ok") and r.get("tilt_ok"))):
+                by[(rpart or part, real, fld)] += int(bool(ok))
     return rec, dict(by)
 
 
@@ -342,17 +345,17 @@ def main():
     pl = scene.load_placements()
     jobs = [c + (a.seed * 100003 + i,) for i, c in enumerate(cells(cfg, a.objects or list(pl), pl)) if not a.types or c[3] in a.types]
     os.makedirs(a.out, exist_ok=True)
-    recs, by = [], collections.Counter()
+    recs, by = [], {}
     with mp.Pool(a.workers, initializer=_init, initargs=(a.hand,)) as pool:
         for k, (rec, b) in enumerate(pool.imap_unordered(run_cell, jobs, chunksize=1)):
             recs.append(rec)
-            for (part, typ), n in b.items():
-                by[(rec["object"], rec["placement"], part, typ)] += n
+            for (part, typ, fld), n in b.items():
+                by.setdefault((rec["object"], rec["placement"], part, typ), collections.Counter())[fld] += n
             print(f"[{k + 1}/{len(jobs)}] {rec['object']}@{rec['placement']} {rec['part']} {rec['type']}: tried {rec['n_tried']} static-ok {rec['n_static_ok']} "
                   f"sim {rec['n_sim']} lift {rec['n_lift']} conform {rec['n_success']}", flush=True)
     for (o, p, part, typ), n in by.items():
         recs.append(dict(object=o, placement=p, part=part, type=typ, source="pose search (by-product of other cells)", n_tried=0, n_static_ok=0,
-                         n_sim=0, n_lift=n, n_success=n, n_shake=0, n_tilt_ok=0, example="", example_pose=None))
+                         n_sim=0, n_lift=n["n_success"], n_success=n["n_success"], n_shake=n["n_shake"], n_tilt_ok=n["n_tilt_ok"], n_strict=n["n_strict"], example="", example_pose=None))
     recs.sort(key=lambda r: (r["object"], r["placement"], r["part"], r["type"], r["source"]))
     json.dump(recs, open(os.path.join(a.out, f"search_{a.hand}.json"), "w"), indent=0)
     json.dump({"N_SAMPLE": N_SAMPLE, "N_SIM": N_SIM, "seed": a.seed, "gripper": H.GRIPPER_NAME, "cells": len(jobs)}, open(os.path.join(a.out, f"search_{a.hand}_params.json"), "w"))

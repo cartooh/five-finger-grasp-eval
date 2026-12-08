@@ -4,11 +4,13 @@
 Unlike the pad pinch (assembly_grasps.py), the contact is at the very ends of the two distal
 links.  Steps:
   1. sample thumb/index joints (coupled joints follow); keep settings where the two tip
-     points are 12-35 mm apart (pre-open for a part up to about 11 mm wide);
+     points are 6-35 mm apart;
   2. for each, find the direction in which both tips are closest to the outline of the
      whole hand ("tip recess": how far the hand reaches beyond the tips in that direction);
      keep the settings with the smallest recess;
-  3. put that direction straight down, the tips 1 mm above the table on either side of the
+  3. per object and grasp point, use the settings whose tip gap is 2-8 mm wider than the part
+     there (short closing travel: the tips move on arcs and leave the table while closing);
+  4. put that direction straight down, the tips 1 mm above the table on either side of the
      part, pinch line across the part's axis, and simulate with only thumb and index closing.
 
     L10EVAL_GRIPPER=<gripper> python l10_eval/scripts/tip_pinch_search.py --hand v6 --out <dir> [--video]
@@ -50,7 +52,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--objects", nargs="*", default=["stemfie_screw_short", "stemfie_screw_long", "stemfie_nut", "stemfie_washer", "nist_nut_m16", "nist_peg_round"])
     ap.add_argument("--samples", type=int, default=150000)
-    ap.add_argument("--keep", type=int, default=30)
+    ap.add_argument("--keep", type=int, default=20)
+    ap.add_argument("--evaluate", type=int, default=1200)
     ap.add_argument("--video", action="store_true")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -70,10 +73,10 @@ def main():
             q[f + "_mcp_pitch"] = min(1.3, flex_hi(hand, f + "_mcp_pitch"))  # unused fingers folded
         t = tips(kin, pads, tl, q)
         d = float(np.linalg.norm(t["index"] - t["thumb"]))
-        if 0.012 <= d <= 0.035:
+        if 0.006 <= d <= 0.035:
             cands.append((q, t, d))
     rows = []
-    for q, t, d in cands[:600]:
+    for q, t, d in cands[: a.evaluate]:
         g = geomfilter.OpenHandGeometry(hand, q, n_dirs=48)
         sup = (g.all_vertices @ dirs.T).max(axis=0)
         rec = np.maximum(sup - t["thumb"] @ dirs.T, sup - t["index"] @ dirs.T)
@@ -82,7 +85,7 @@ def main():
         k = int(np.argmin(rec))
         rows.append((float(rec[k]), q, t, dirs[k], d))
     rows.sort(key=lambda r: r[0])
-    summary = {"hand": a.hand, "gripper": H.GRIPPER_NAME, "samples": a.samples, "tips_12_35mm_apart": len(cands), "evaluated": len(rows),
+    summary = {"hand": a.hand, "gripper": H.GRIPPER_NAME, "samples": a.samples, "tips_6_35mm_apart": len(cands), "evaluated": len(rows),
                "tip_recess_mm_min": round(rows[0][0] * 1000, 1) if rows else None,
                "tip_recess_mm_10th_best": round(rows[min(9, len(rows) - 1)][0] * 1000, 1) if rows else None, "objects": {}}
     sp = scene.SimParams()
@@ -96,17 +99,20 @@ def main():
         c = collections.Counter()
         best = None
         xs = np.quantile(P[:, 0], [0.25, 0.5, 0.75]) if np.ptp(P[:, 0]) > 0.02 else [float(np.median(P[:, 0]))]
-        for rec, q, t, down, d in rows[: a.keep]:
-            u = (t["index"] - t["thumb"]) / d
-            mid = 0.5 * (t["thumb"] + t["index"])
-            for x in xs:
+        for x in xs:
+            width = float(np.ptp(P[np.abs(P[:, 0] - x) < 0.002][:, 1]))
+            sel = [r for r in rows if width + 0.002 <= r[4] <= width + 0.008][: a.keep]
+            c["settings_gap_matched"] += len(sel)
+            for rec, q, t, down, d in sel:
+                u = (t["index"] - t["thumb"]) / d
+                mid = 0.5 * (t["thumb"] + t["index"])
                 for sgn in (1, -1):
-                    for lift_mm in (1.0, 2.5):
+                    for lift_mm in (0.5, 1.5):
                         # rotation: down -> world -z, then pinch line -> across the part (object y axis in the world)
                         R = rot_align(down, np.array([0, 0, -1.0]), 0.0)
                         uw = R @ u
                         yw = sgn * (Ro @ np.array([0, 1.0, 0]))
-                        ang = np.arctan2(np.cross(uw[:2], yw[:2]), uw[:2] @ yw[:2])
+                        ang = np.arctan2(uw[0] * yw[1] - uw[1] * yw[0], uw[:2] @ yw[:2])
                         R = trimesh.transformations.rotation_matrix(float(ang), [0, 0, 1])[:3, :3] @ R
                         T = np.eye(4)
                         T[:3, :3] = R

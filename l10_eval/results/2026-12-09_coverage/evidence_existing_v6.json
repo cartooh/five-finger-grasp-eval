@@ -10,7 +10,8 @@
   "n_sim": 1,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "bottle",
@@ -23,7 +24,8 @@
   "n_sim": 1,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "bottle",
@@ -36,7 +38,8 @@
   "n_sim": 0,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "flat_cup",
@@ -49,7 +52,8 @@
   "n_sim": 0,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "flat_cup",
@@ -62,7 +66,8 @@
   "n_sim": 0,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "flat_cup",
@@ -75,7 +80,8 @@
   "n_sim": 2,
   "n_success": 2,
   "n_shake": 2,
-  "n_tilt_ok": 2
+  "n_tilt_ok": 2,
+  "n_strict": 2
  },
  {
   "object": "mug",
@@ -88,7 +94,8 @@
   "n_sim": 5,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "mug",
@@ -101,7 +108,8 @@
   "n_sim": 0,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "mug",
@@ -114,7 +122,8 @@
   "n_sim": 0,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "teapot",
@@ -127,7 +136,8 @@
   "n_sim": 0,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "stemfie_screw_short",
@@ -140,7 +150,8 @@
   "n_sim": 48,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "stemfie_screw_short",
@@ -153,7 +164,8 @@
   "n_sim": 48,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "stemfie_screw_long",
@@ -166,7 +178,8 @@
   "n_sim": 48,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "stemfie_screw_long",
@@ -179,7 +192,8 @@
   "n_sim": 144,
   "n_success": 0,
   "n_shake": 0,
-  "n_tilt_ok": 0
+  "n_tilt_ok": 0,
+  "n_strict": 0
  },
  {
   "object": "nist_bolt_m16",
@@ -192,7 +206,8 @@
   "n_sim": 86,
   "n_success": 9,
   "n_shake": 8,
-  "n_tilt_ok": 9
+  "n_tilt_ok": 9,
+  "n_strict": 8
  },
  {
   "object": "screwdriver",
@@ -205,7 +220,8 @@
   "n_sim": 60,
   "n_success": 56,
   "n_shake": 56,
-  "n_tilt_ok": 56
+  "n_tilt_ok": 56,
+  "n_strict": 56
  },
  {
   "object": "screwdriver",
@@ -218,6 +234,7 @@
   "n_sim": 20,
   "n_success": 20,
   "n_shake": 20,
-  "n_tilt_ok": 20
+  "n_tilt_ok": 20,
+  "n_strict": 20
  }
 ]

@@ -58,6 +58,7 @@ def main():
                         agg[key]["n_success"] += 1
                         agg[key]["n_shake"] += int(bool(s.get("shake_ok")))
                         agg[key]["n_tilt_ok"] += int(bool(s.get("tilt_ok")))
+                        agg[key]["n_strict"] += int(bool(s.get("shake_ok")) and bool(s.get("tilt_ok")))
                         ex.setdefault(key, f"targeted/{name}: {vname}")
     f = os.path.join(a.run, "assembly", "pinch_search.json")
     if os.path.exists(f):
@@ -73,6 +74,7 @@ def main():
                 agg[key]["n_success"] += 1
                 agg[key]["n_shake"] += int(bool(r.get("shake_ok")))
                 agg[key]["n_tilt_ok"] += int((r.get("tilt_deg") or 0) < 30)
+                agg[key]["n_strict"] += int(bool(r.get("shake_ok")) and (r.get("tilt_deg") or 0) < 30)
                 ex.setdefault(key, "assembly/pinch_search.json")
     f = os.path.join(a.run, "assembly", "screwdriver_twist.json")
     if os.path.exists(f):
@@ -86,9 +88,10 @@ def main():
             if r["outcome"] == "success":
                 agg[key]["n_success"] += 1
                 agg[key]["n_shake"] += int(bool(r.get("shake_ok")))
-                agg[key]["n_tilt_ok"] += 1
+                agg[key]["n_tilt_ok"] += 1  # tilt not recorded in the twist test
+                agg[key]["n_strict"] += int(bool(r.get("shake_ok")))
                 ex.setdefault(key, "assembly/screwdriver_twist.json")
-    out = [dict(object=k[0], placement=k[1], part=k[2], type=k[3], source=k[4], example=ex.get(k, ""), **{n: int(v[n]) for n in ("n_tried", "n_sim", "n_success", "n_shake", "n_tilt_ok")}) for k, v in agg.items()]
+    out = [dict(object=k[0], placement=k[1], part=k[2], type=k[3], source=k[4], example=ex.get(k, ""), **{n: int(v[n]) for n in ("n_tried", "n_sim", "n_success", "n_shake", "n_tilt_ok", "n_strict")}) for k, v in agg.items()]
     json.dump(out, open(a.out, "w"), indent=1)
     print(len(out), "records;", sum(r["n_tried"] for r in out), "poses;", sum(r["n_success"] for r in out), "type-conform successes")
 
