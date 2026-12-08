@@ -1,0 +1,35 @@
+{
+ "id": "nist_bolt_m16",
+ "category": "assembly",
+ "mass": 0.095,
+ "extents": [
+  0.024,
+  0.024,
+  0.041
+ ],
+ "r_body": 0.008,
+ "n_hulls": 2,
+ "hull_volumes": [
+  7.2175763249999735e-06,
+  5.012205781249981e-06
+ ],
+ "source": {
+  "primitive": {
+   "kind": "bolt",
+   "head_diameter": 0.024,
+   "head_height": 0.016,
+   "shank_diameter": 0.016,
+   "shank_length": 0.025
+  }
+ },
+ "license": "self-made (ISO 4762 M16 dimensions; size from NIST Assembly Task Board 1)",
+ "redistribute": true,
+ "part_names": [
+  "shaft",
+  "head"
+ ],
+ "part_fraction": {
+  "shaft": 0.564,
+  "head": 0.436
+ }
+}

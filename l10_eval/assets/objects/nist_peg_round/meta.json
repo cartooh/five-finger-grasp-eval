@@ -1,0 +1,30 @@
+{
+ "id": "nist_peg_round",
+ "category": "assembly",
+ "mass": 0.079,
+ "extents": [
+  0.05,
+  0.016,
+  0.016
+ ],
+ "r_body": 0.01578,
+ "n_hulls": 1,
+ "hull_volumes": [
+  1.0024411562499964e-05
+ ],
+ "source": {
+  "primitive": {
+   "kind": "peg_round",
+   "diameter": 0.016,
+   "length": 0.05
+  }
+ },
+ "license": "self-made (dimensions from NIST Assembly Task Board 1)",
+ "redistribute": true,
+ "part_names": [
+  "body"
+ ],
+ "part_fraction": {
+  "body": 1.0
+ }
+}

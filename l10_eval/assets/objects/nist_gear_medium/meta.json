@@ -1,0 +1,32 @@
+{
+ "id": "nist_gear_medium",
+ "category": "assembly",
+ "mass": 0.19,
+ "extents": [
+  0.0425,
+  0.0425,
+  0.02
+ ],
+ "r_body": 0.01875,
+ "n_hulls": 1,
+ "hull_volumes": [
+  2.76803689727837e-05
+ ],
+ "source": {
+  "primitive": {
+   "kind": "gear",
+   "teeth": 40,
+   "module": 0.001,
+   "thickness": 0.02,
+   "bore": 0.01
+  }
+ },
+ "license": "self-made (40 teeth, module 1, as on NIST Assembly Task Board 1; tooth shape simplified)",
+ "redistribute": true,
+ "part_names": [
+  "body"
+ ],
+ "part_fraction": {
+  "body": 1.0
+ }
+}

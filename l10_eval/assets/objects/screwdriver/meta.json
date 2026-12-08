@@ -1,0 +1,35 @@
+{
+ "id": "screwdriver",
+ "category": "assembly",
+ "mass": 0.09,
+ "extents": [
+  0.2,
+  0.03,
+  0.03
+ ],
+ "r_body": 0.03513,
+ "n_hulls": 2,
+ "hull_volumes": [
+  7.048414379882786e-05,
+  2.8193657519531154e-06
+ ],
+ "source": {
+  "primitive": {
+   "kind": "screwdriver",
+   "handle_diameter": 0.03,
+   "handle_length": 0.1,
+   "shaft_diameter": 0.006,
+   "shaft_length": 0.1
+  }
+ },
+ "license": "self-made",
+ "redistribute": true,
+ "part_names": [
+  "handle",
+  "shaft"
+ ],
+ "part_fraction": {
+  "handle": 0.8521,
+  "shaft": 0.1479
+ }
+}

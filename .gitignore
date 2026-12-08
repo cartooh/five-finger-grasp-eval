@@ -44,3 +44,6 @@ end2end/runs/
 
 # Generated native model artifacts
 /cpp_runtime/artifacts/
+
+# Simulation environment for l10_eval
+.venv-sim/

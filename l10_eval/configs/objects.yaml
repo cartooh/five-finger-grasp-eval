@@ -1,0 +1,180 @@
+# Object set for the L10 grasp evaluation.
+#
+# Canonical object frame after preparation: metres, +Z up, resting on z = 0,
+# main axis on x = y = 0, and (when the object has one) the handle towards +X.
+#
+# ``parts`` rules are evaluated in order on surface points; the first rule whose
+# expression is true gives the label, otherwise ``default_part``.  Variables:
+# x, y, z [m], r = sqrt(x^2+y^2), theta = atan2(y, x) [rad], h = z / height.
+#
+# ``redistribute: false`` objects are written to ext/l10_objects/ (git-ignored)
+# and must be fetched with the script named in ``fetch``.
+objects:
+  mug:
+    category: daily
+    robotwin: {folder: 039_mug, variant: 3}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.30
+    align_handle: true
+    default_part: body
+    parts:
+      - {label: handle, expr: "(x > 0) & (r > R_BODY * 1.08)"}
+      - {label: rim, expr: "h > 0.9"}
+  bottle:
+    category: daily
+    robotwin: {folder: 001_bottle, variant: 0}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.50
+    default_part: body
+    parts:
+      - {label: cap, expr: "h > 0.88"}
+      - {label: neck, expr: "(h > 0.72) & (r < R_BODY * 0.8)"}
+  pillbottle:
+    category: daily
+    robotwin: {folder: 080_pillbottle, variant: 1}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.15
+    default_part: body
+    parts:
+      - {label: cap, expr: "h > 0.80"}
+  can:
+    category: daily
+    robotwin: {folder: 071_can, variant: 0}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.25
+    default_part: body
+    parts:
+      - {label: top, expr: "h > 0.93"}
+  flat_cup:
+    category: daily
+    gso: {name: BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup}
+    fetch: fetch_gso_objects.py
+    redistribute: true
+    license: CC-BY-4.0
+    mass: 0.12
+    default_part: wall
+    parts:
+      - {label: rim, expr: "h > 0.85"}
+      - {label: bottom, expr: "(h < 0.25) & (r < R_BODY * 0.8)"}
+  teapot:
+    category: daily
+    gso: {name: Threshold_Porcelain_Teapot_White}
+    fetch: fetch_gso_objects.py
+    redistribute: true
+    license: CC-BY-4.0
+    mass: 0.60
+    align_handle: true
+    default_part: body
+    parts:
+      - {label: handle, expr: "(x > 0) & (r > R_BODY * 1.08)"}
+      - {label: spout, expr: "(x < 0) & (r > R_BODY * 1.08)"}
+      - {label: lid, expr: "h > 0.80"}
+  # ---- assembly parts -------------------------------------------------------
+  stemfie_screw_short:
+    category: assembly
+    stemfie: {id: screw_short, axis: y, head_at: min}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.002
+    pose: lying
+    default_part: shaft
+    parts:
+      - {label: head, expr: "x < 0.0"}
+  stemfie_screw_long:
+    category: assembly
+    stemfie: {id: screw_long, axis: y, head_at: min}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.004
+    pose: lying
+    default_part: shaft
+    parts:
+      - {label: head, expr: "x < 0.0"}
+  stemfie_nut:
+    category: assembly
+    stemfie: {id: nut}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.001
+    default_part: body
+    parts: []
+  stemfie_washer:
+    category: assembly
+    stemfie: {id: washer}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.001
+    default_part: body
+    parts: []
+  stemfie_beam:
+    category: assembly
+    stemfie: {id: beam_1x5, center: true}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.008
+    default_part: middle
+    parts:
+      - {label: end, expr: "abs(x) > 0.019"}
+  nist_peg_round:
+    category: assembly
+    primitive: {kind: peg_round, diameter: 0.016, length: 0.050}
+    redistribute: true
+    license: self-made (dimensions from NIST Assembly Task Board 1)
+    mass: 0.079
+    pose: lying
+    default_part: body
+    parts: []
+  nist_peg_square:
+    category: assembly
+    primitive: {kind: peg_square, width: 0.016, height: 0.010, length: 0.050}
+    redistribute: true
+    license: self-made (dimensions from NIST Assembly Task Board 1)
+    mass: 0.063
+    pose: lying
+    default_part: body
+    parts: []
+  nist_bolt_m16:
+    category: assembly
+    primitive: {kind: bolt, head_diameter: 0.024, head_height: 0.016, shank_diameter: 0.016, shank_length: 0.025}
+    redistribute: true
+    license: self-made (ISO 4762 M16 dimensions; size from NIST Assembly Task Board 1)
+    mass: 0.095
+    pose: head_down
+    default_part: shaft
+    parts:
+      - {label: head, expr: "z < 0.016"}
+  nist_nut_m16:
+    category: assembly
+    primitive: {kind: hex_nut, across_flats: 0.024, thickness: 0.013, bore: 0.016}
+    redistribute: true
+    license: self-made (ISO 4032 M16 dimensions; size from NIST Assembly Task Board 1)
+    mass: 0.033
+    default_part: body
+    parts: []
+  nist_gear_medium:
+    category: assembly
+    primitive: {kind: gear, teeth: 40, module: 0.001, thickness: 0.020, bore: 0.010}
+    redistribute: true
+    license: self-made (40 teeth, module 1, as on NIST Assembly Task Board 1; tooth shape simplified)
+    mass: 0.19
+    default_part: body
+    parts: []
+  screwdriver:
+    category: assembly
+    primitive: {kind: screwdriver, handle_diameter: 0.030, handle_length: 0.100, shaft_diameter: 0.006, shaft_length: 0.100}
+    redistribute: true
+    license: self-made
+    mass: 0.090
+    pose: lying
+    default_part: handle
+    parts:
+      - {label: shaft, expr: "x > 0.05"}

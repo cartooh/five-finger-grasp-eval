@@ -1,0 +1,31 @@
+{
+ "id": "nist_peg_square",
+ "category": "assembly",
+ "mass": 0.063,
+ "extents": [
+  0.05,
+  0.016,
+  0.01
+ ],
+ "r_body": 0.01544,
+ "n_hulls": 1,
+ "hull_volumes": [
+  8.000000000000001e-06
+ ],
+ "source": {
+  "primitive": {
+   "kind": "peg_square",
+   "width": 0.016,
+   "height": 0.01,
+   "length": 0.05
+  }
+ },
+ "license": "self-made (dimensions from NIST Assembly Task Board 1)",
+ "redistribute": true,
+ "part_names": [
+  "body"
+ ],
+ "part_fraction": {
+  "body": 1.0
+ }
+}
