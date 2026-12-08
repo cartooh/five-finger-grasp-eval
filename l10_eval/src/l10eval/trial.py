@@ -65,6 +65,11 @@ class TrialParams:
     torque_time: float = 4.0  # s
     torque_slip_deg: float = 15.0
     approach_dir: tuple | None = None  # world direction of the pre-grasp -> grasp motion (default: grasp +Z)
+    # Non-standard option (off by default): while closing, the wrist is lowered until the hand
+    # presses on the table with about this force [N] (a force-controlled wrist following the table).
+    press_force: float = 0.0
+    press_speed: float = 0.02  # m/s
+    press_depth: float = 0.008  # m, largest downward travel
 
 
 def mat_to_quat(R):
@@ -288,11 +293,20 @@ class GraspSim:
             for j in tp.flex_joints:
                 m.actuator_forcerange[self.jact[j]] = [-tp.grasp_torque, tp.grasp_torque]
             ratchet["on"] = True
+            pressed, base_grasp = 0.0, base_target.copy()
             for k in range(n):
                 s_ = min(1.0, (k + 1) * dt / tp.close_time)
                 for j in tp.flex_joints:
                     targets[j] = open_cfg[j] + s_ * (goal[j] - open_cfg[j])
+                if tp.press_force > 0 and k % 4 == 0:
+                    ft = sum(fn for ka, kb, _, fn, _ in self.contacts() if "table" in (ka, kb) and "object" not in (ka, kb))
+                    if ft < tp.press_force and pressed < tp.press_depth:
+                        pressed += 4 * dt * tp.press_speed
+                    elif ft > 2 * tp.press_force:
+                        pressed -= 4 * dt * tp.press_speed
+                    base_target = base_grasp + np.array([0, 0, -pressed])
                 step("close")
+            res["pressed_mm"] = round(pressed * 1000, 2)
         else:
             stopped = {j: False for j in tp.flex_joints}
             lost = {j: 0.0 for j in tp.flex_joints}

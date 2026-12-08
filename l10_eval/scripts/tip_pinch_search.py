@@ -55,6 +55,7 @@ def main():
     ap.add_argument("--keep", type=int, default=20)
     ap.add_argument("--evaluate", type=int, default=1200)
     ap.add_argument("--video", action="store_true")
+    ap.add_argument("--press", type=float, default=0.0, help="non-standard: wrist follows the table with this force [N] while closing")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     hand = H.load_hand()
@@ -85,7 +86,7 @@ def main():
         k = int(np.argmin(rec))
         rows.append((float(rec[k]), q, t, dirs[k], d))
     rows.sort(key=lambda r: r[0])
-    summary = {"hand": a.hand, "gripper": H.GRIPPER_NAME, "samples": a.samples, "tips_6_35mm_apart": len(cands), "evaluated": len(rows),
+    summary = {"hand": a.hand, "gripper": H.GRIPPER_NAME, "samples": a.samples, "press_force_N": a.press, "tips_6_35mm_apart": len(cands), "evaluated": len(rows),
                "tip_recess_mm_min": round(rows[0][0] * 1000, 1) if rows else None,
                "tip_recess_mm_10th_best": round(rows[min(9, len(rows) - 1)][0] * 1000, 1) if rows else None, "objects": {}}
     sp = scene.SimParams()
@@ -124,7 +125,7 @@ def main():
                         if pen["table"] > 0.005 or pen["object"] > 0.003:
                             c["static_collision"] += 1
                             continue
-                        tp = trial.TrialParams(open_cfg=q, flex_joints=("thumb_cmc_pitch", "index_mcp_pitch"), approach_dir=(0, 0, -1.0), pregrasp_dist=0.05)
+                        tp = trial.TrialParams(open_cfg=q, flex_joints=("thumb_cmc_pitch", "index_mcp_pitch"), approach_dir=(0, 0, -1.0), pregrasp_dist=0.05, press_force=a.press)
                         r = sim.run(T, pos, quat, tp)
                         c["simulated"] += 1
                         c[r["outcome"]] += 1
@@ -143,11 +144,11 @@ def main():
                 from l10eval import render
 
                 rec_ = render.Recorder(sim.m, lookat=(float(pos[0]), float(pos[1]), 0.04), distance=0.38, azimuth=115, elevation=-12)
-                tp = trial.TrialParams(open_cfg=best[1], flex_joints=("thumb_cmc_pitch", "index_mcp_pitch"), approach_dir=(0, 0, -1.0), pregrasp_dist=0.05)
+                tp = trial.TrialParams(open_cfg=best[1], flex_joints=("thumb_cmc_pitch", "index_mcp_pitch"), approach_dir=(0, 0, -1.0), pregrasp_dist=0.05, press_force=a.press)
                 rr = sim.run(best[0], pos, quat, tp, rec_)
-                rec_.save(os.path.join(a.out, f"tip_pinch_{a.hand}_{oid}_{rr['outcome']}.mp4"), caption_fn=lambda ph: f"{oid} tip pinch (thumb+index) -> {rr['outcome']} | {ph}")
+                rec_.save(os.path.join(a.out, f"tip_pinch_{a.hand}{'_press' if a.press else ''}_{oid}_{rr['outcome']}.mp4"), caption_fn=lambda ph: f"{oid} tip pinch (thumb+index) -> {rr['outcome']} | {ph}")
                 rec_.close()
-    json.dump(summary, open(os.path.join(a.out, f"tip_pinch_{a.hand}.json"), "w"), indent=1)
+    json.dump(summary, open(os.path.join(a.out, f"tip_pinch_{a.hand}{'_press' if a.press else ''}.json"), "w"), indent=1)
     print({k: v for k, v in summary.items() if k != "objects"})
 
 
