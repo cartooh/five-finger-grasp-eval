@@ -9,9 +9,13 @@ written from scratch):
    -> ``object_collision``.  No physics is run for those.
 2. The hand starts ``pregrasp_dist`` behind the grasp pose along the approach axis
    and is driven there by its base actuators (the base is a physical body).
-3. Fingers close along open -> joint limit.  A finger stops when it touches the
-   object (normal force > ``stop_force``) and then holds its position with a small
-   preload (``grasp_torque``); actuator torque is limited (``HandParams.finger_torque``).
+3. Fingers close along open -> joint limit.  Two closing modes:
+   ``force_limit`` (default): every finger actuator is torque-limited to
+   ``grasp_torque`` and keeps pressing; a ratchet on the actuated joints (their lower
+   joint limit follows the joint) models the non-backdrivable transmission, so the
+   four fingers cannot push the thumb open.
+   ``contact_stop``: a finger stops when it touches the object (normal force >
+   ``stop_force``) and holds that position with a preload of ``grasp_torque``.
 4. No finger touching the object -> ``no_contact``.
 5. Lift by ``lift_height`` and hold.  Success = object rose >= ``success_height`` and
    is still touched by the hand.  Otherwise ``dropped``.
@@ -38,8 +42,10 @@ class TrialParams:
     approach_time: float = 1.0
     close_time: float = 1.2
     squeeze_time: float = 0.4
-    stop_force: float = 0.3  # N, finger stops closing above this contact force
-    grasp_torque: float = 0.6  # N*m preload after a finger stops (about 7 N at the thumb tip)
+    close_mode: str = "force_limit"  # or "contact_stop"
+    ratchet_backlash: float = 0.01  # rad a closed joint may give way before the ratchet holds
+    stop_force: float = 0.3  # N, contact_stop mode: finger stops closing above this contact force
+    grasp_torque: float = 0.6  # N*m closing torque per finger actuator (about 7 N at the thumb tip)
     lift_height: float = 0.15
     lift_time: float = 1.5
     hold_time: float = 1.0
@@ -100,6 +106,9 @@ class GraspSim:
                 self.geom_kind[g] = "table"
         self.part_tree = cKDTree(obj["points"])
         self.cfrc = np.zeros(6)
+        self.jid = {j: nid(J, j) for j in hand.actuated}
+        self._jnt_range0 = m.jnt_range.copy()
+        self._act_forcerange0 = m.actuator_forcerange.copy()
 
     # ------------------------------------------------------------------ helpers
     def obj_pose(self):
@@ -171,6 +180,8 @@ class GraspSim:
         q_open = hand.full_joint_cfg(open_cfg)
 
         def reset(base_offset):
+            m.jnt_range[:] = self._jnt_range0
+            m.actuator_forcerange[:] = self._act_forcerange0
             mujoco.mj_resetData(m, d)
             d.qpos[self.obj_qadr : self.obj_qadr + 3] = obj_pos
             d.qpos[self.obj_qadr + 3 : self.obj_qadr + 7] = obj_quat
@@ -204,7 +215,13 @@ class GraspSim:
         base_target = np.zeros(3)
         targets = {j: open_cfg[j] for j in hand.actuated}
 
+        ratchet = {"on": False}
+
         def step(phase):
+            if ratchet["on"]:
+                for j in tp.flex_joints:
+                    jid = self.jid[j]
+                    m.jnt_range[jid, 0] = max(m.jnt_range[jid, 0], min(d.qpos[self.jq[j]] - tp.ratchet_backlash, m.jnt_range[jid, 1] - 1e-4))
             for i in range(3):
                 d.ctrl[self.base_act[i]] = base_target[i]
             for j, v in targets.items():
@@ -242,28 +259,38 @@ class GraspSim:
         goal = {j: self.hand.limits[j][1] for j in tp.flex_joints}
         if tp.close_targets:
             goal.update({j: v for j, v in tp.close_targets.items() if j in goal})
-        stopped = {j: False for j in tp.flex_joints}
-        lost = {j: 0.0 for j in tp.flex_joints}
-        prog = {j: 0.0 for j in tp.flex_joints}
         n = int((tp.close_time + tp.squeeze_time) / dt)
-        for k in range(n):
-            forces = self.finger_object_forces()
+        if tp.close_mode == "force_limit":
             for j in tp.flex_joints:
-                f = forces[hand.finger_of(j)]
-                qj = d.qpos[self.jq[j]]
-                if not stopped[j]:
-                    prog[j] = min(1.0, prog[j] + dt / tp.close_time)
-                    targets[j] = open_cfg[j] + prog[j] * (goal[j] - open_cfg[j])
-                    if f > tp.stop_force:
-                        stopped[j] = True
-                        targets[j] = float(np.clip(qj + tp.grasp_torque / kp, *self.hand.limits[j]))
-                        lost[j] = 0.0
-                else:
-                    lost[j] = 0.0 if f > 0 else lost[j] + dt
-                    if lost[j] > 0.1 and prog[j] < 1.0:  # contact lost: resume closing from here
-                        stopped[j] = False
-                        prog[j] = float(np.clip((qj - open_cfg[j]) / max(goal[j] - open_cfg[j], 1e-6), 0, 1))
-            step("close")
+                m.actuator_forcerange[self.jact[j]] = [-tp.grasp_torque, tp.grasp_torque]
+            ratchet["on"] = True
+            for k in range(n):
+                s_ = min(1.0, (k + 1) * dt / tp.close_time)
+                for j in tp.flex_joints:
+                    targets[j] = open_cfg[j] + s_ * (goal[j] - open_cfg[j])
+                step("close")
+        else:
+            stopped = {j: False for j in tp.flex_joints}
+            lost = {j: 0.0 for j in tp.flex_joints}
+            prog = {j: 0.0 for j in tp.flex_joints}
+            for k in range(n):
+                forces = self.finger_object_forces()
+                for j in tp.flex_joints:
+                    f = forces[hand.finger_of(j)]
+                    qj = d.qpos[self.jq[j]]
+                    if not stopped[j]:
+                        prog[j] = min(1.0, prog[j] + dt / tp.close_time)
+                        targets[j] = open_cfg[j] + prog[j] * (goal[j] - open_cfg[j])
+                        if f > tp.stop_force:
+                            stopped[j] = True
+                            targets[j] = float(np.clip(qj + tp.grasp_torque / kp, *self.hand.limits[j]))
+                            lost[j] = 0.0
+                    else:
+                        lost[j] = 0.0 if f > 0 else lost[j] + dt
+                        if lost[j] > 0.1 and prog[j] < 1.0:  # contact lost: resume closing from here
+                            stopped[j] = False
+                            prog[j] = float(np.clip((qj - open_cfg[j]) / max(goal[j] - open_cfg[j], 1e-6), 0, 1))
+                step("close")
 
         forces = self.finger_object_forces()
         touching = [k for k, v in forces.items() if v > 0.05]
