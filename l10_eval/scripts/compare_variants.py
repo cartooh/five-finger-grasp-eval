@@ -28,7 +28,7 @@ def main():
     data = [load(a.run, t, p, a.top_k) for t, p in variants]
     keys = list(dict.fromkeys(k for d in data for k in d))
     lines = [f"# {a.title}\n", f"top-{a.top_k} candidates per scene, seeds pooled. Cells: " + " / ".join(names) + ".\n",
-             "| object | condition | candidates per scene | top-1 (successes/seeds) | top-10 | top-100 | grasp types | table collision | dropped |",
+             "| object | condition | candidates per scene | top-1 (successes/seeds) | top-10 | top-k | grasp types | table collision | dropped |",
              "|---|---|---|---|---|---|---|---|---|"]
     tot = [collections.Counter() for _ in variants]
     for k in keys:
@@ -59,7 +59,7 @@ def main():
             tot[i]["objects_with_success"] += int(len(succ) > 0)
         lines.append(f"| {k[0]} | {k[1]} | " + " | ".join(" / ".join(cells[c]) for c in ("n", "top1", "top10", "top100", "types", "table", "dropped")) + " |")
     lines.append("\n## Totals over all objects and conditions\n")
-    lines.append("| variant | top-1 | top-10 | top-100 | simulated candidates | object-conditions with >= 1 success |")
+    lines.append("| variant | top-1 | top-10 | top-k | simulated candidates | object-conditions with >= 1 success |")
     lines.append("|---|---|---|---|---|---|")
     for n, t in zip(names, tot):
         lines.append(f"| {n} | {t['top1']}/{t['scenes']} ({rate(t['top1'], t['scenes'])}) | {rate(t['t10'], t['n10'])} | "

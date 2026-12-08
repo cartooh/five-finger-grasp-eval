@@ -1,0 +1,65 @@
+{
+ "sim": {
+  "timestep": 0.002,
+  "friction": 1.0,
+  "torsional": 0.02,
+  "impratio": 10.0,
+  "noslip_iterations": 2,
+  "mass_scale": 1.0,
+  "hand": {
+   "finger_kp": 20.0,
+   "finger_kv": 0.6,
+   "finger_torque": 1.5,
+   "joint_damping": 0.05,
+   "joint_armature": 0.002,
+   "joint_frictionloss": 0.01,
+   "base_kp_lin": 20000.0,
+   "base_kv_lin": 600.0,
+   "base_kp_rot": 600.0,
+   "base_kv_rot": 20.0,
+   "friction": [
+    0.6,
+    0.02,
+    0.0001
+   ]
+  }
+ },
+ "trial": {
+  "pregrasp_dist": 0.1,
+  "approach_time": 1.0,
+  "close_time": 1.2,
+  "squeeze_time": 0.4,
+  "close_mode": "force_limit",
+  "ratchet_backlash": 0.01,
+  "stop_force": 0.3,
+  "grasp_torque": 0.6,
+  "lift_height": 0.15,
+  "lift_time": 1.5,
+  "hold_time": 1.0,
+  "success_height": 0.1,
+  "shake_amp": 0.01,
+  "shake_freq": 3.0,
+  "shake_cycles": 2,
+  "tilt_limit_deg": 30.0,
+  "table_pen_tol": 0.005,
+  "object_pen_tol": 0.01,
+  "close_targets": null,
+  "open_cfg": null,
+  "flex_joints": [
+   "thumb_cmc_pitch",
+   "index_mcp_pitch",
+   "middle_mcp_pitch",
+   "ring_mcp_pitch",
+   "pinky_mcp_pitch"
+  ],
+  "hook": false,
+  "torque_axis": null,
+  "torque_max": 1.0,
+  "torque_time": 4.0,
+  "torque_slip_deg": 15.0,
+  "approach_dir": null
+ },
+ "top_k": 50,
+ "tag": "friction1.0",
+ "commit": "99b4231"
+}

@@ -1,10 +1,10 @@
 {
- "samples": 40000,
- "opposed_poses": 2,
- "evaluated_per_rest": 2,
+ "samples": 600000,
+ "opposed_poses": 12,
+ "evaluated_per_rest": 12,
  "open": {
   "min_recess_mm": 11.4,
-  "median_recess_mm": 11.75,
+  "median_recess_mm": 15.5,
   "best": {
    "rest": "open",
    "gap_mm": 10.8,
@@ -20,7 +20,7 @@
  },
  "curled": {
   "min_recess_mm": 11.4,
-  "median_recess_mm": 11.75,
+  "median_recess_mm": 15.5,
   "best": {
    "rest": "curled",
    "gap_mm": 10.8,

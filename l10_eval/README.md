@@ -1,0 +1,164 @@
+# LinkerHand L10 on GraspGenX: MuJoCo 4 grasp evaluation
+
+[日本語版](README.ja.md) · [Open issues](ISSUES.md) · [Licences](LICENSES.md) · [Upstream PR draft](docs/UPSTREAM_PR_DRAFT.md)
+
+## Purpose
+Add the five-finger LinkerHand L10 to GraspGenX, evaluate the generated grasps in MuJoCo 4 (hand only, object on a table), find which grasps are missing and why, and improve the result without a simulator in the loop. Only public code, models, data and papers are used.
+
+Every statement below is marked **[measured]** (value produced by a command in this repository, file given) or **[guess]** (interpretation, not proven).
+
+## Environment
+Two environments, coupled only through files (`.npz` grasps in, `.json` trials out):
+
+| env | Python | contents | why |
+|---|---|---|---|
+| `.venv` | 3.11 | GraspGenX (`uv sync --python 3.11 --extra visualization --extra training`) | GraspGenX runs on 3.11 with CUDA **[measured]**; `--extra training` is needed because `demo_object_mesh.py` imports `h5py` |
+| `.venv-sim` | 3.12 | `pip install -r l10_eval/requirements-sim.txt` (mujoco 4.1.0, numpy, scipy, trimesh, coacd, ...) | MuJoCo 4 needs Python >= 3.11; kept apart so that GraspGenX pins are untouched |
+
+MuJoCo 4 points: assets are passed through `MjVfs` (`scene.py`); no `solmix`, no `mjContact.H`; `scene.py` asserts `mujoco >= 4.0.1`.
+
+## Folder layout
+```
+assets/x_grippers/linkerhand_l10/   L10 gripper config for GraspGenX (URDF, meshes, config.json)
+l10_eval/
+  configs/      objects.yaml (objects, parts, licences), targeted_grasps.yaml
+  scripts/      fetch_* (downloads), build_l10_gripper_config.py, prepare_objects.py, make_scenes.py,
+                generate_grasps.py (.venv), run_eval.py, summarize.py, compare_variants.py,
+                analyze_table.py, make_filtered_grasps.py, run_targeted.py, place_fingers.py,
+                assembly_grasps.py, pinch_exposure.py, render_videos.py, check_videos.py
+  src/l10eval/  hand.py scene.py trial.py objects.py pointcloud.py describe.py geomfilter.py ik.py render.py
+  assets/objects/  redistributable object meshes (Git LFS)
+  results/<date>_<condition>/  scenes/ grasps/ trials/ + tables; trial files are named
+                <object>_seed<k>_<cloud>_<planner>__<tag>_<commit>.json
+  docs/         figures, sample_videos/ (a few samples only), UPSTREAM_PR_DRAFT.md
+ext/            downloads (git-ignored): weights, RoboTwin objects, source URDF
+```
+Videos are **not** committed (except six samples); `render_videos.py` regenerates them and `check_videos.py` verifies that every video shows the outcome recorded in `trials/`.
+
+## Reproduction
+```bash
+bash l10_eval/scripts/fetch_linkerhand_urdf.sh
+python l10_eval/scripts/build_l10_gripper_config.py --figure              # .venv
+python l10_eval/scripts/fetch_robotwin_objects.py && python l10_eval/scripts/fetch_gso_objects.py && python l10_eval/scripts/fetch_stemfie_parts.py
+python l10_eval/scripts/prepare_objects.py                                 # .venv-sim from here unless noted
+RUN=l10_eval/results/<date>_base
+python l10_eval/scripts/make_scenes.py --out $RUN/scenes --seeds 0 1 2
+python l10_eval/scripts/generate_grasps.py --scenes $RUN/scenes --out $RUN/grasps --num-grasps 400   # .venv
+python l10_eval/scripts/run_eval.py --run $RUN --tag all --top-k 400
+python l10_eval/scripts/summarize.py --run $RUN --tag all
+python l10_eval/scripts/analyze_table.py --run $RUN --tag all
+python l10_eval/scripts/make_filtered_grasps.py --run $RUN && python l10_eval/scripts/run_eval.py --run $RUN --tag all --top-k 100 --only filter
+python l10_eval/scripts/compare_variants.py --run $RUN --planners diffusion diffusion-filter diffusion-retreat-filter --out $RUN/compare_filter.md
+python l10_eval/scripts/run_targeted.py --run $RUN --planners diffusion moe_topandside --videos
+python l10_eval/scripts/assembly_grasps.py --out $RUN/assembly --videos
+python l10_eval/scripts/render_videos.py --run $RUN --tag all && python l10_eval/scripts/check_videos.py --run $RUN --tag all
+```
+
+## L10 gripper config
+- Source: `linker-bot/linkerhand-urdf`, `archive/l10v6/right` (Apache-2.0). 20 joints, 10 actuated, 10 coupled (PIP = 1.18 x MCP, DIP = 0.7493 x MCP; thumb MCP = 2.24 x, IP = 2.38 x CMC pitch) **[measured: URDF]**.
+- `type: revolute_3f`, `symmetric: false`: every five-finger hand in `gripper_descriptions` (inspire_hand, surge_hand, sharpa_wave, wuji_hand) is configured this way, with a tilted `world` joint so that the thumb-finger gap opens along +Z **[measured: their config.json]**. `parallel_2f`/`revolute_2f` would describe a symmetric two-jaw closing, which the L10 does not have.
+- Open box 134 x 35 x 40 mm at z = 167 mm; the closed pose is the numerically found thumb-index fingertip meeting pose. Figure: `docs/figs/l10_config.png`.
+- Check against the manual **[measured: PDFs of L10B / L20 Lite manuals]**: 10 DoF / 20 joints agrees; joint ranges do not agree with `l10v6` for most joints, and `l10v6` is an older revision. See ISSUES 1.
+
+## Evaluation method
+Conventions follow DexGraspBench (tabletop lift, friction 0.6 / torsional 0.02, elliptic cones, `impratio` 10, `noslip` 2, grasp files with `obj_pose`, `pregrasp_qpos`, `grasp_qpos`, `squeeze_qpos`); its code has no licence and was not copied.
+- Hand base: a physical body with 3 slide + 3 hinge joints driven by position actuators (not mocap). Fingers: position actuators with a torque limit (0.6 N*m, about 7 N at a fingertip) and a ratchet (a joint does not move back), as a stand-in for the non-backdrivable transmission. Finger self-collision is off.
+- Sequence: static check of the open hand at the grasp pose -> approach from 10 cm -> close -> lift 15 cm -> hold -> shake (10 mm, 3 Hz, three axes).
+- **Success** = object raised >= 10 cm and still in contact. Recorded separately: survives the shake, tilt < 30 deg, contact on the part the grasp aimed at.
+- **Failures**: `table_collision`, `object_collision` (open hand deeper than 5 mm / 10 mm, or blocked on approach), `no_contact`, `dropped`.
+- Conditions: full point cloud and single depth view; top-1 / top-10 / top-100 by discriminator confidence; 3 seeds (object yaw and camera).
+- An evaluator fault was found and fixed by rendering one trial: with contact-stop closing the grip force fell to about 1.3 N when the object shifted; with torque-limited closing the per-finger force stays at 6-8 N (can, seed 0: 19 -> 39 successes of 100) **[measured]**.
+
+### What the numbers mean
+- **top-1** is what a robot that executes the best-ranked grasp gets: the target there is 100%.
+- **top-10 / top-100** are yield: how much of the candidate list is usable. A low value is not a failure by itself if the top of the list is good, but it shows how much the ranking can be trusted.
+- **grasp types** counts distinct (part, approach, finger group) among successes: diversity, reported separately from top-1.
+
+## Results (run `results/2026-12-09_base`, 17 objects x 3 seeds x 2 clouds)
+All tables: `results/2026-12-09_base/summary_all_diffusion.md`. Excerpt, full cloud **[measured]**:
+
+| object | top-1 | top-10 | top-100 | grasp types | table collision | dropped |
+|---|---|---|---|---|---|---|
+| bottle | 3/3 | 100% | 84% | 1 | 10% | 0% |
+| pill bottle | 3/3 | 77% | 64% | 3 | 30% | 0% |
+| can | 1/3 | 33% | 38% | 7 | 56% | 3% |
+| teapot | 1/3 | 23% | 28% | 18 | 22% | 38% |
+| mug | 0/3 | 3% | 18% | 12 | 78% | 3% |
+| NIST M16 bolt | 1/3 | 3% | 5% | 4 | 93% | 0% |
+| flat cup | 0/3 | 0% | 0% | 0 | 100% | 0% |
+| pegs, nut, gear, STEMFIE parts, screwdriver (lying) | 0/3 | 0% | 0% | 0 | 97-100% | 0% |
+
+Over everything: top-1 17/102, top-100 14%. Single view against full cloud differs by 0-11 points per object in either direction (can 49% vs 38%, teapot 15% vs 28%); with 3 seeds no direction can be claimed.
+
+### 1. Why candidates sink into the table (`results/2026-12-09_base/analysis_table.md`, `figs/table_collision_*.png`)
+- **[measured]** 17-28% of all candidates approach from below the horizontal for every object, including ones lying flat. The generator sees only the object points; nothing tells it where the table is.
+- **[measured]** For objects lower than about 45 mm, 83-100% of candidates put the open hand more than 5 mm into the table (median depth 65-91 mm); the lowest link is the palm (`hand_base_link`) in every row. The grasp frame origin is the hand base, 167 mm behind the grasp centre, and the hand is 190 mm wide, so a side approach at the height of a low object cannot clear the table.
+- **[measured]** In 73-100% of those cases the points inside the open box reach down to the table (z < 2 mm): the grasp is built around the bottom of the object.
+- **[measured]** The geometric test agrees with the simulator's static check on 99.9% of 17,200 candidates.
+
+### 2. Grasp variation and missing grasps (`results/2026-12-09_base/summary_all_diffusion.md`, sections "Grasp variation", "Missing grasp types")
+Per object, part and approach the table lists generated / collision-free / successful candidates, fingers used, palm direction and wrist roll. Not found among the top-100: bottle from the top, flat cup wall/rim from the top, mug handle from the side, and every grasp of the low assembly parts.
+
+### 3. Missing grasps: generated or not, and whose fault (`results/2026-12-09_base/targeted/targeted.md`)
+Counts are over all 1,200 diffusion candidates per object (full cloud) **[measured]**:
+
+| grip | generated (pose match) | collision-free | success | direct finger placement (IK + lift) | conclusion |
+|---|---|---|---|---|---|
+| bottle, cap from above | 61 | 61 | 22 | thumb+index reachable but drops (0.5 kg on a 37 mm cap) | generated but ranked low (none in the top-100): **ranking**, not the hand |
+| flat cup, across the rim from outside | 147 | 60 | 34 | thumb+index and thumb+middle both lift | hand can do it (open pad distance 165 mm vs 89 mm cup); candidates exist but 59% are in the table: **no table knowledge** |
+| flat cup, wall pinched inside/outside | (same poses) | | 11 with pinch fingers | IK solutions exist but the hand is 7-14 mm inside cup or table | **[guess]** hand geometry (thumb about 23 mm thick, coupled flexion) |
+| mug handle, hook without thumb | 47 | 28 | 0 with hook fingers | pose reachable (48/48 IK), never holds through the lift | the evaluation closes all fingers, so a hook can only appear by accident (0 cases); placed directly, the hook does not hold. Not proven impossible |
+| mug handle, fingers through + thumb | 47 | 28 | 19 | table or object collision in all 3 placements | four fingers need 75 mm (pitch 20 mm, width 17 mm), the hole is about 28 x 43 mm: a full power grasp **cannot fit** **[measured]**; one finger fits |
+
+Alternative generator (GraspMoE, OBB candidates "top and side", top-100 only): totals 16/102 top-1, 16% top-100, against 17/102 and 14%. It gives no bottle-top and one flat-cup-top candidate in its top-100 (`results/2026-12-09_base/compare_planners.md`) **[measured]**.
+
+L10 config ablation (sweep volume changed, 400 candidates x 3 seeds, bottle / flat cup / mug; `results/2026-12-09_sweep-*`) **[measured]**:
+
+| sweep volume | bottle-top candidates / successes | flat-cup rim candidates / successes | success of all 400 (bottle / flat cup / mug) |
+|---|---|---|---|
+| as configured (134 mm wide, z 167 mm) | 61 / 22 | 147 / 34 | 49% / 4% / 18% |
+| narrow (100 mm) | 75 / 32 | 204 / 33 | 52% / 3% / 20% |
+| wide (165 mm) | 71 / 30 | 132 / 33 | 49% / 4% / 19% |
+| shallow (z 120 mm) | 22 / 10 | 83 / 0 | 12% / 0% / 7% |
+
+Width matters little; the depth of the grasp centre matters a lot. The configured value is not the cause of the missing grasps.
+
+### 4. Targeted finger placement (`scripts/place_fingers.py`)
+Input: surface points and the finger for each. Output: IK result (hand pose + actuated joints, coupled joints follow; the collision-free solution is chosen among 48 starts), static penetration, approach direction, lift outcome, optional video.
+```bash
+python l10_eval/scripts/place_fingers.py --json '{"object":"flat_cup","contacts":[{"finger":"thumb","point":[0.0425,0,0.03]},{"finger":"index","point":[-0.0425,0,0.03]}]}' --video out.mp4
+```
+
+### 5. Assembly parts (`results/2026-12-09_base/assembly/assembly.md`)
+- **Screw, thumb+index pinch [measured]**: STEMFIE screws lying on the table (5 mm high): 0 successes in 1,152 poses; when the fingertips just touch the table the pinch line is still 24 mm above it. M16 bolt standing (41 mm): 11 successes of 192 poses, 10 survive the shake.
+- **Screwdriver [measured]**: lying on the table, 0 of the top-100 generated grasps lift it (14% of the candidates left after the screening of section 6). Standing on its handle: power grasp 56/60 collision-free poses succeed; torque about the axis held up to a median 0.64 N*m (max 0.81); thumb+index pinch 0.14 N*m (max 0.21). The pinch value matches 2 x 7 N x 0.6 x 15 mm = 0.13 N*m; the power-grasp value depends on the ratchet model (ISSUES 4).
+
+### 6. Improvement: over-generate, screen geometrically, then rank (`results/2026-12-09_base/compare_filter.md`)
+400 candidates per scene; drop those whose open hand reaches > 5 mm below the table plane or encloses observed points; evaluate the top-100 of the rest. No simulator is used for the screening. **[measured]**
+
+| variant | top-1 | top-10 | top-100 | object-conditions with a success |
+|---|---|---|---|---|
+| diffusion | 17/102 (17%) | 14% | 14% | 13/34 |
+| + screening | 34/102 (33%) | 48% | 61% | 18/34 |
+| + retreat along the approach axis (<= 30 mm), then screening | 34/102 (33%) | 31% | 40% | 20/34 |
+
+Examples (full cloud, top-1): can 1/3 -> 3/3, mug 0/3 -> 3/3, flat cup 0/3 -> 2/3, M16 bolt 1/3 -> 3/3. For the lowest parts fewer than 100 candidates survive (peg: 5 per scene), so "top-100" there is over fewer trials. Dropped grasps become the main failure (mug 24%, flat cup 46%, teapot 51%).
+
+### 7. Robustness (`results/2026-12-09_base/compare_robustness.md`; screened candidates, seed 0, top-50) **[measured]**
+
+| setting | top-1 | top-10 | top-50 |
+|---|---|---|---|
+| default (friction 0.6, 0.6 N*m, mass x1) | 10/34 | 50% | 57% |
+| friction 0.3 / 1.0 | 9/34 / 12/34 | 42% / 56% | 46% / 64% |
+| grasp torque 0.3 / 1.2 N*m | 10/34 / 9/34 | 46% / 51% | 51% / 59% |
+| mass x0.5 / x2 | 10/34 / 10/34 | 52% / 48% | 60% / 52% |
+
+Friction has the largest effect (flat cup top-50: 16% / 52% / 76%).
+
+## Limits
+- No arm: reachability and collisions of the arm on the way are not checked.
+- Simulation only; nothing was validated on hardware.
+- The L10 config (frame, sweep volume, closed pose) is self-made and uses an older URDF revision.
+- 3 seeds; 100 (or 400) candidates per scene; robustness on 1 seed and 50 candidates.
+- Simplifications: no finger self-collision, convex-hull link shapes, convex decomposition of objects (<= 48 hulls), rigid contacts, guessed fingertip force, ratchet closing.
+- Substitutes: no teapot in RoboTwin 2.0 (Google Scanned Objects used, also for the flat cup); NIST parts and the screwdriver are primitive shapes; object masses are assumed values.

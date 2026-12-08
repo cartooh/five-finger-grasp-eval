@@ -39,6 +39,8 @@ GraspGenX is a cross-embodiment grasp generation framework that produces high-qu
 
 
 
+> **This fork** adds the LinkerHand L10 five-finger hand and a MuJoCo 4 grasp evaluation: see [`l10_eval/README.md`](l10_eval/README.md) ([日本語](l10_eval/README.ja.md)).
+
 ## Contents
 
 1. [Installation](#installation)

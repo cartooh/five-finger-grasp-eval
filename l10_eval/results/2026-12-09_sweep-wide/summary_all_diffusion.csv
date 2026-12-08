@@ -1,0 +1,4 @@
+object,condition,seeds,n,top1,top10,top100,n_per_seed,shake_ok,tilt_ok,part_match,grasp_types,table_collision,object_collision,no_contact,dropped,n_success
+bottle,full,3,1200,3/3,100%,49%,400.0,95%,100%,84%,13,33%,10%,2%,7%,584
+flat_cup,full,3,1200,0/3,0%,4%,400.0,93%,98%,4%,11,90%,2%,0%,4%,46
+mug,full,3,1200,0/3,3%,19%,400.0,95%,95%,67%,22,73%,3%,0%,5%,224
