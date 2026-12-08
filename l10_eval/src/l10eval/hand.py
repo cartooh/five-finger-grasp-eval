@@ -174,6 +174,11 @@ def fingertip_pads(hand: HandModel, gripper_dir: str = GRIPPER_DIR) -> dict:
         top = v[v[:, 2] > np.quantile(v[:, 2], 0.6)]
         pad = np.array([np.quantile(top[:, 0], 0.98), np.median(top[:, 1]), np.median(top[:, 2])])
         pads[f] = (l["name"], pad, np.array([1.0, 0.0, 0.0]))
+        lm = hand.links.get(f"{f}_middle")  # palmar mid-point of the middle phalanx (hook contacts); the thumb has none
+        if lm is not None and lm["mesh"]:
+            v = np.asarray(trimesh.load(os.path.join(gripper_dir, lm["mesh"]), force="mesh").vertices)
+            mid = v[np.abs(v[:, 2] - np.median(v[:, 2])) < 0.25 * np.ptp(v[:, 2])]
+            pads[f + "_mid"] = (lm["name"], np.array([np.quantile(mid[:, 0], 0.98), np.median(mid[:, 1]), np.median(mid[:, 2])]), np.array([1.0, 0.0, 0.0]))
     _PAD_CACHE[gripper_dir] = pads
     return pads
 

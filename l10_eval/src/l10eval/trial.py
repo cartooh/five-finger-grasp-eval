@@ -59,6 +59,11 @@ class TrialParams:
     close_targets: dict | None = None  # optional {actuated joint: target}; default = joint limit
     open_cfg: dict | None = None  # optional override of the open pose (actuated joints)
     flex_joints: tuple = FLEX_JOINTS  # joints that close; others stay at open pose
+    hook: bool = False  # hook grips: contact may only appear during the lift, so do not stop at "no_contact"
+    torque_axis: tuple | None = None  # object-frame axis for the twist test after a successful lift
+    torque_max: float = 1.0  # N*m reached at the end of the ramp
+    torque_time: float = 4.0  # s
+    torque_slip_deg: float = 15.0
     approach_dir: tuple | None = None  # world direction of the pre-grasp -> grasp motion (default: grasp +Z)
 
 
@@ -318,7 +323,7 @@ class GraspSim:
         res["contact_parts"] = {k: {l: round(f, 2) for l, f in v.items()} for k, v in self.contact_parts().items()}
         res["joint_pos_at_grasp"] = {j: round(float(d.qpos[self.jq[j]]), 4) for j in hand.actuated}
         res["grasp_obj_shift_mm"] = round(float(np.linalg.norm(self.obj_pose()[0] - p0)) * 1000, 2)
-        if not touching:
+        if not touching and not tp.hook:
             res["outcome"] = "no_contact"
             return res
 
@@ -367,6 +372,22 @@ class GraspSim:
         res["shake_ok"] = bool(any(v > 0.01 for v in forces.values()) and (p_s[2] - p_g[2]) >= tp.success_height)
         res["shake_obj_shift_mm"] = round(float(np.linalg.norm(p_s - p_l)) * 1000, 1)
         res["shake_tilt_deg"] = round(quat_angle_deg(q_g, q_s), 1)
+
+        # ---- 6. optional twist test: ramp a torque about an object axis until it slips
+        if tp.torque_axis is not None and res["shake_ok"]:
+            n = int(tp.torque_time / dt)
+            res["twist_slip_torque_Nm"] = None
+            for k in range(n):
+                tau = tp.torque_max * (k + 1) / n
+                R = np.zeros(9)
+                mujoco.mju_quat2Mat(R, self.obj_pose()[1])
+                d.xfrc_applied[self.obj_body, 3:6] = tau * (R.reshape(3, 3) @ np.asarray(tp.torque_axis, dtype=float))
+                step("twist %.2f N*m" % tau)
+                if quat_angle_deg(q_s, self.obj_pose()[1]) > tp.torque_slip_deg or self.obj_pose()[0][2] - p_g[2] < tp.success_height / 2:
+                    res["twist_slip_torque_Nm"] = round(tau, 3)
+                    break
+            d.xfrc_applied[self.obj_body] = 0
+            res["twist_held_max_Nm"] = tp.torque_max if res["twist_slip_torque_Nm"] is None else res["twist_slip_torque_Nm"]
         return res
 
 

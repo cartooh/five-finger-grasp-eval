@@ -1,0 +1,38 @@
+{
+ "samples": 40000,
+ "opposed_poses": 2,
+ "evaluated_per_rest": 2,
+ "open": {
+  "min_recess_mm": 11.4,
+  "median_recess_mm": 11.75,
+  "best": {
+   "rest": "open",
+   "gap_mm": 10.8,
+   "recess_mm": 11.4,
+   "joints": {
+    "thumb_cmc_roll": -0.238,
+    "thumb_cmc_yaw": 1.5,
+    "thumb_cmc_pitch": 0.466,
+    "index_mcp_roll": -0.034,
+    "index_mcp_pitch": 1.15
+   }
+  }
+ },
+ "curled": {
+  "min_recess_mm": 11.4,
+  "median_recess_mm": 11.75,
+  "best": {
+   "rest": "curled",
+   "gap_mm": 10.8,
+   "recess_mm": 11.4,
+   "joints": {
+    "thumb_cmc_roll": -0.238,
+    "thumb_cmc_yaw": 1.5,
+    "thumb_cmc_pitch": 0.466,
+    "index_mcp_roll": -0.034,
+    "index_mcp_pitch": 1.15
+   }
+  }
+ },
+ "config_close_pose_recess_mm": 10.3
+}

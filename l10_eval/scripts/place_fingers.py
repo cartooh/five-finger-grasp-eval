@@ -47,28 +47,53 @@ def solve_and_test(spec: dict, video: str | None = None, sp: scene.SimParams | N
         p = np.array(c["point"], dtype=float)
         dist, idx = tree.query(p)
         n = np.array(c["normal"], dtype=float) if "normal" in c else obj["normals"][idx].astype(float)
-        contacts.append({"finger": c["finger"], "point": Ro @ p + pos, "normal": Ro @ n,
+        contacts.append({"finger": c["finger"], "phalanx": c.get("phalanx", "distal"), "point": Ro @ p + pos, "normal": Ro @ n,
                          "part": obj["label_names"][int(obj["labels"][idx])], "dist_to_surface_mm": round(float(dist) * 1000, 2)})
     kin = ik.HandKinematics(hand)
-    res = kin.solve(contacts, rest=spec.get("rest"), n_starts=n_starts, seed=int(spec.get("seed", 0)))
+    rest = dict(spec.get("rest") or {})
+    if spec.get("curl_others"):  # fold the fingers that are not placed out of the way
+        for f in ("index", "middle", "ring", "pinky"):
+            if f not in [c["finger"] for c in contacts]:
+                rest[f + "_mcp_pitch"] = 1.3
+    sols = kin.solve(contacts, rest=rest, n_starts=n_starts, seed=int(spec.get("seed", 0)), return_all=True,
+                     joint_lo={c["finger"] + "_mcp_pitch": float(spec["min_flex"]) for c in spec["contacts"]} if spec.get("min_flex") else None)
+    used = [c["finger"] for c in contacts]
+    flex = tuple(j for j in trial.FLEX_JOINTS if any(j.startswith(f) for f in used))
+    hook = bool(spec.get("hook"))
+    if hook:  # keep the solved finger posture (joints do not back-drive) and just lift
+        flex = ()
+    sim = trial.GraspSim(obj, hand, sp) if sols[0].success else None
+
+    def open_cfg_of(r):
+        oc = dict(r.joints)
+        for j in flex:
+            oc[j] = max(hand.limits[j][0], r.joints[j] - PREOPEN[j])
+        return oc
+
+    # among the kinematic solutions take the one with the least static penetration
+    # (hand at the solution vs table, pre-opened hand vs object)
+    best = None
+    for r in sols:
+        if not r.success:
+            continue
+        pg = sim.static_penetration(r.T, r.joints, pos, quat)
+        po = sim.static_penetration(r.T, open_cfg_of(r), pos, quat)
+        score = max(pg["table"], po["table"]) + po["object"]
+        if best is None or score < best[0]:
+            best = (score, r, pg, po)
+    res = best[1] if best else sols[0]
     out = {
         "object": spec["object"], "contacts": [{"finger": c["finger"], "part": c["part"], "dist_to_surface_mm": c["dist_to_surface_mm"]} for c in contacts],
-        "ik_ok": bool(res.success), "ik_pos_err_mm": res.pos_err_mm, "ik_normal_err_deg": res.normal_err_deg,
+        "ik_ok": bool(res.success), "ik_solutions": int(sum(r.success for r in sols)), "ik_starts": n_starts,
+        "ik_pos_err_mm": res.pos_err_mm, "ik_normal_err_deg": res.normal_err_deg,
         "joints": res.joints, "T_grasp": np.round(res.T, 5).tolist(),
     }
     out.update(describe.describe(res.T, hand, obj, pos, quat, tree))
     if not res.success:
         out["verdict"] = "unreachable: no hand pose puts the pads on the requested points within 4 mm / 50 deg"
         return out
-
-    used = [c["finger"] for c in contacts]
-    flex = tuple(j for j in trial.FLEX_JOINTS if any(j.startswith(f) for f in used))
-    open_cfg = dict(res.joints)
-    for j in flex:
-        open_cfg[j] = max(hand.limits[j][0], res.joints[j] - PREOPEN[j])
-    sim = trial.GraspSim(obj, hand, sp)
-    pen_grasp = sim.static_penetration(res.T, res.joints, pos, quat)
-    pen_open = sim.static_penetration(res.T, open_cfg, pos, quat)
+    open_cfg = open_cfg_of(res)
+    pen_grasp, pen_open = best[2], best[3]
     out["pen_at_solution_mm"] = {k: round(v * 1000, 2) for k, v in pen_grasp.items()}
     out["pen_preopened_mm"] = {k: round(v * 1000, 2) for k, v in pen_open.items()}
 
@@ -102,7 +127,7 @@ def solve_and_test(spec: dict, video: str | None = None, sp: scene.SimParams | N
         approach_v = np.array(approach, dtype=float)
         out["approach_choice"] = "given"
     tp = trial.TrialParams(open_cfg=open_cfg, flex_joints=flex, approach_dir=tuple(float(x) for x in approach_v),
-                           pregrasp_dist=dist, **(tp_overrides or {}))
+                           pregrasp_dist=dist, hook=hook, **(tp_overrides or {}))
     rec = None
     if video:
         from l10eval import render

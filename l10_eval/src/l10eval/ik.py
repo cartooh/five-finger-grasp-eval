@@ -45,6 +45,10 @@ class HandKinematics:
         self.jq = {j["name"]: self.m.jnt_qposadr[mujoco.mj_name2id(self.m, J, j["name"])] for j in hand.joints if j["type"] != "fixed"}
         self.bq = [self.m.jnt_qposadr[mujoco.mj_name2id(self.m, J, n)] for n in BASE_JOINTS]
         self.site = {f: mujoco.mj_name2id(self.m, S, "pad_" + f) for f in FINGERS}
+        for f in FINGERS:  # optional middle-phalanx sites
+            sid = mujoco.mj_name2id(self.m, S, f"pad_{f}_mid")
+            if sid >= 0:
+                self.site[f + "_mid"] = sid
         self.root = mujoco.mj_name2id(self.m, mujoco.mjtObj.mjOBJ_BODY, "hand_root")
 
     def fk(self, T, actuated: dict):
@@ -61,14 +65,19 @@ class HandKinematics:
         return out
 
     def solve(self, contacts: list, rest: dict | None = None, n_starts: int = 48, seed: int = 0,
-              w_normal: float = 0.01, pos_tol: float = 0.004, normal_tol_deg: float = 50.0) -> IKResult:
+              w_normal: float = 0.01, pos_tol: float = 0.004, normal_tol_deg: float = 50.0, return_all: bool = False,
+              joint_lo: dict | None = None):
         """contacts: [{"finger": str, "point": (3,), "normal": (3,) outward surface normal}]"""
         hand = self.hand
         rest = dict(hand.config["open"], **(rest or {}))
         used = [c["finger"] for c in contacts]
-        var_joints = [j for f in used for j in FINGER_JOINTS[f]]
+        key = [c["finger"] + ("_mid" if c.get("phalanx") == "middle" else "") for c in contacts]
+        var_joints = [j for f in dict.fromkeys(used) for j in FINGER_JOINTS[f]]
         lo = np.array([hand.limits[j][0] for j in var_joints])
         hi = np.array([hand.limits[j][1] for j in var_joints])
+        for i, j in enumerate(var_joints):  # e.g. force a curled (hook-shaped) finger
+            if joint_lo and j in joint_lo:
+                lo[i] = max(lo[i], joint_lo[j])
         # thumb flexion is limited by its coupled joints (thumb_mcp = 2.24 * pitch must stay <= its limit)
         for i, j in enumerate(var_joints):
             for mj, (pj, mult, _) in hand.mimic.items():
@@ -91,27 +100,42 @@ class HandKinematics:
             T, q = unpack(x)
             fk = self.fk(T, q)
             r = []
-            for c, p, n in zip(contacts, P, N):
-                pp, pn = fk[c["finger"]]
+            for kf, p, n in zip(key, P, N):
+                pp, pn = fk[kf]
                 r.extend(pp - p)
                 r.extend(w_normal * (pn + n))
             return np.array(r)
 
+        def to_result(sol):
+            T, q = unpack(sol.x)
+            fk = self.fk(T, q)
+            pe, ne = {}, {}
+            for kf, p, n in zip(key, P, N):
+                pp, pn = fk[kf]
+                pe[kf] = round(float(np.linalg.norm(pp - p)) * 1000, 2)
+                ne[kf] = round(float(np.degrees(np.arccos(np.clip(-pn @ n, -1, 1)))), 1)
+            ok = max(pe.values()) <= pos_tol * 1000 and max(ne.values()) <= normal_tol_deg
+            return IKResult(ok, T, {j: round(float(v), 4) for j, v in q.items()}, pe, ne, float(sol.cost))
+
         best = None
-        q_mid = 0.5 * (lo + hi)
+        sols = []
         for s in range(n_starts):
             R0 = Rotation.random(random_state=rng.integers(1 << 31))
             q0 = lo + rng.uniform(0.15, 0.6, len(lo)) * (hi - lo)
             T0 = np.eye(4)
             T0[:3, :3] = R0.as_matrix()
             fk0 = self.fk(T0, dict(rest, **dict(zip(var_joints, q0))))
-            c0 = np.mean([fk0[f][0] for f in used], axis=0)
+            c0 = np.mean([fk0[f][0] for f in key], axis=0)
             x0 = np.concatenate([P.mean(axis=0) - c0, R0.as_rotvec(), q0])
             lb = np.concatenate([[-2] * 3, [-np.inf] * 3, lo])
             ub = np.concatenate([[2] * 3, [np.inf] * 3, hi])
             sol = least_squares(residual, x0, bounds=(lb, ub), xtol=1e-10, ftol=1e-10, max_nfev=200)
+            sols.append(sol)
             if best is None or sol.cost < best.cost:
                 best = sol
+        if return_all:
+            rs = [to_result(s_) for s_ in sols]
+            return [r for r in rs if r.success] or [to_result(best)]
         T, q = unpack(best.x)
         fk = self.fk(T, q)
         pe, ne = {}, {}

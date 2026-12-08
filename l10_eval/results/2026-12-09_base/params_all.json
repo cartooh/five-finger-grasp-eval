@@ -51,9 +51,15 @@
    "middle_mcp_pitch",
    "ring_mcp_pitch",
    "pinky_mcp_pitch"
-  ]
+  ],
+  "hook": false,
+  "torque_axis": null,
+  "torque_max": 1.0,
+  "torque_time": 4.0,
+  "torque_slip_deg": 15.0,
+  "approach_dir": null
  },
  "top_k": 100,
  "tag": "all",
- "commit": "5cb45ba"
+ "commit": "0c009d1"
 }

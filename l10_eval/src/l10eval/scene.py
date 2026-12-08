@@ -100,9 +100,11 @@ def compile_model(xml: str, obj: dict | None, hand: HandModel | None) -> mujoco.
         return mujoco.MjModel.from_xml_path("scene.xml", vfs=vfs)
 
 
-def settle_object(obj: dict, sp: SimParams, yaw: float = 0.0, xy=(0.0, 0.0), seconds: float = 0.6):
-    """Drop the object 1 mm above the table without the hand; return its rest pose (pos, quat wxyz)."""
-    xml = build_xml(obj, None, sp, obj_pos=(xy[0], xy[1], 0.001), obj_quat=yaw_quat(yaw))
+def settle_object(obj: dict, sp: SimParams, yaw: float = 0.0, xy=(0.0, 0.0), seconds: float = 0.6, quat=None, z: float = 0.001):
+    """Drop the object 1 mm above the table without the hand; return its rest pose (pos, quat wxyz).
+
+    ``quat``/``z`` override the start pose (e.g. to stand an object on its end)."""
+    xml = build_xml(obj, None, sp, obj_pos=(xy[0], xy[1], z), obj_quat=yaw_quat(yaw) if quat is None else quat)
     m = compile_model(xml, obj, None)
     d = mujoco.MjData(m)
     for _ in range(int(seconds / sp.timestep)):

@@ -1,0 +1,63 @@
+# Targeted grasps for analysis 3 ("grasps that do not come out").
+# Points are in the canonical object frame (metres); normals default to the nearest surface normal.
+# query: how the same grip is recognised among generated candidates
+#   (approach class of the pose, part the grasp centre aims at, fingers in contact on success).
+# hook: keep the solved finger posture and lift (no closing); min_flex: lower bound of the MCP flexion [rad]
+# so that the finger is hook-shaped; phalanx: middle puts the middle phalanx (not the fingertip pad) on the point; curl_others: fold the fingers that are not placed.
+# THUMB_AWAY moves the thumb out of the way for no-thumb grips.
+targets:
+  bottle_top:
+    title: "Bottle: grasp the cap from above"
+    object: bottle
+    query: {approach: [top], parts: [cap, neck]}
+    variants:
+      thumb+index: {contacts: [{finger: thumb, point: [0.0185, 0, 0.238]}, {finger: index, point: [-0.0185, 0, 0.238]}]}
+      thumb+middle: {contacts: [{finger: thumb, point: [0.0185, 0, 0.238]}, {finger: middle, point: [-0.0185, 0, 0.238]}]}
+      thumb+index+middle: {contacts: [{finger: thumb, point: [0.0185, 0, 0.238]}, {finger: index, point: [-0.0157, 0.0098, 0.238]}, {finger: middle, point: [-0.0157, -0.0098, 0.238]}]}
+      thumb+index, others folded: {contacts: [{finger: thumb, point: [0.0185, 0, 0.238]}, {finger: index, point: [-0.0185, 0, 0.238]}], curl_others: true}
+  flat_cup_top_pinch:
+    title: "Flat cup: pinch the wall at the rim from above (one finger inside, one outside)"
+    object: flat_cup
+    query: {approach: [top, oblique], parts: [rim, wall], fingers: [pinch]}
+    variants:
+      thumb inside, index outside: {contacts: [{finger: thumb, point: [0.0365, 0, 0.032], normal: [-1, 0, 0]}, {finger: index, point: [0.0421, 0, 0.032], normal: [1, 0, 0]}]}
+      index inside, thumb outside: {contacts: [{finger: index, point: [0.0365, 0, 0.032], normal: [-1, 0, 0]}, {finger: thumb, point: [0.0421, 0, 0.032], normal: [1, 0, 0]}]}
+      thumb inside, middle outside: {contacts: [{finger: thumb, point: [0.0365, 0, 0.032], normal: [-1, 0, 0]}, {finger: middle, point: [0.0421, 0, 0.032], normal: [1, 0, 0]}]}
+      thumb inside, index outside, others folded: {contacts: [{finger: thumb, point: [0.0365, 0, 0.032], normal: [-1, 0, 0]}, {finger: index, point: [0.0421, 0, 0.032], normal: [1, 0, 0]}], curl_others: true}
+      index inside, thumb outside, others folded: {contacts: [{finger: index, point: [0.0365, 0, 0.032], normal: [-1, 0, 0]}, {finger: thumb, point: [0.0421, 0, 0.032], normal: [1, 0, 0]}], curl_others: true}
+  flat_cup_rim_outside:
+    title: "Flat cup: pinch across the rim from outside with thumb and index/middle wide open"
+    object: flat_cup
+    query: {approach: [top, oblique], parts: [rim, wall], fingers: [pinch, 3-finger]}
+    variants:
+      thumb+index: {contacts: [{finger: thumb, point: [0.0425, 0, 0.030]}, {finger: index, point: [-0.0425, 0, 0.030]}]}
+      thumb+middle: {contacts: [{finger: thumb, point: [0.0425, 0, 0.030]}, {finger: middle, point: [-0.0425, 0, 0.030]}]}
+      thumb+index+middle: {contacts: [{finger: thumb, point: [0.0425, 0, 0.030]}, {finger: index, point: [-0.0413, 0.0100, 0.030]}, {finger: middle, point: [-0.0413, -0.0100, 0.030]}]}
+  mug_handle_hook:
+    title: "Mug: hook the handle without the thumb (index only / index + middle)"
+    object: mug
+    query: {parts: [handle], fingers: [hook]}
+    variants:
+      index under the top of the handle: {contacts: [{finger: index, point: [0.050, 0, 0.058], normal: [0, 0, -1]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7}
+      index on the inside of the outer bar: {contacts: [{finger: index, point: [0.061, 0, 0.040], normal: [-1, 0, 0]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7}
+      index + middle on the inside of the outer bar: {contacts: [{finger: index, point: [0.060, 0, 0.050], normal: [-1, 0, 0]}, {finger: middle, point: [0.061, 0, 0.030], normal: [-1, 0, 0]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7}
+      index under the top, thumb left in the open pose: {contacts: [{finger: index, point: [0.050, 0, 0.058], normal: [0, 0, -1]}], hook: true, min_flex: 0.7}
+      index middle phalanx under the top: {contacts: [{finger: index, phalanx: middle, point: [0.050, 0, 0.058], normal: [0, 0, -1]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7}
+      index middle phalanx under the top, others folded: {contacts: [{finger: index, phalanx: middle, point: [0.050, 0, 0.058], normal: [0, 0, -1]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7, curl_others: true}
+      index + middle (middle phalanges) under the top: {contacts: [{finger: index, phalanx: middle, point: [0.058, 0, 0.055], normal: [0, 0, -1]}, {finger: middle, phalanx: middle, point: [0.040, 0, 0.060], normal: [0, 0, -1]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7}
+      index under the top, other fingers folded: {contacts: [{finger: index, point: [0.050, 0, 0.058], normal: [0, 0, -1]}], rest: THUMB_AWAY, hook: true, min_flex: 0.7, curl_others: true}
+  mug_handle_power:
+    title: "Mug: power grasp of the handle (fingers through the handle, thumb on top)"
+    object: mug
+    query: {parts: [handle], fingers: [3-finger, 4-finger, 5-finger]}
+    variants:
+      index through + thumb on top: {contacts: [{finger: index, point: [0.061, 0, 0.040], normal: [-1, 0, 0]}, {finger: thumb, point: [0.050, 0, 0.073], normal: [0, 0, 1]}]}
+      index+middle through + thumb on top: {contacts: [{finger: index, point: [0.060, 0, 0.050], normal: [-1, 0, 0]}, {finger: middle, point: [0.061, 0, 0.030], normal: [-1, 0, 0]}, {finger: thumb, point: [0.050, 0, 0.073], normal: [0, 0, 1]}]}
+      index through + thumb on the outer bar: {contacts: [{finger: index, point: [0.061, 0, 0.040], normal: [-1, 0, 0]}, {finger: thumb, point: [0.073, 0, 0.040], normal: [1, 0, 0]}]}
+  teapot_handle_power:
+    title: "Teapot: power grasp of the handle"
+    object: teapot
+    query: {parts: [handle], fingers: [3-finger, 4-finger, 5-finger]}
+    variants:
+      index through + thumb on the outer bar: {contacts: [{finger: index, point: [0.113, 0, 0.080], normal: [-1, 0, 0]}, {finger: thumb, point: [0.126, 0, 0.080], normal: [1, 0, 0]}]}
+      index+middle through + thumb on the outer bar: {contacts: [{finger: index, point: [0.114, 0, 0.090], normal: [-1, 0, 0]}, {finger: middle, point: [0.113, 0, 0.070], normal: [-1, 0, 0]}, {finger: thumb, point: [0.126, 0, 0.080], normal: [1, 0, 0]}]}
