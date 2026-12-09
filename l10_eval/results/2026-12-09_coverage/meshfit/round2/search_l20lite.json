@@ -1,0 +1,4699 @@
+[
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 13,
+"n_success": 13,
+"n_shake": 9,
+"n_tilt_ok": 13,
+"n_strict": 9,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 192,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 57,
+"dropped:slipped during lift": 2,
+"no_contact": 1
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 212,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.479,
+0.77869,
+0.40521,
+-0.04397
+],
+[
+0.819,
+0.56257,
+-0.11296,
+0.01979
+],
+[
+-0.31592,
+0.27776,
+-0.90722,
+0.1859
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.05108376522294759,
+"thumb_cmc_yaw": 0.5079922823083609,
+"thumb_cmc_pitch": 0.14337290864845192,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.28049493218196614,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.40521492505917545,
+-0.11296062115223078,
+-0.9072159404343539
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "top"
+},
+"outcomes": {
+"dropped:not lifted": 56,
+"dropped:slipped during lift": 1,
+"no_contact": 2,
+"success": 1
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body+neck",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 696,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 14,
+"dropped:not lifted": 46
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "multi_tip",
+"source": "pose search, round 2",
+"n_tried": 327,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 54,
+"no_contact": 6
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 380,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 10,
+"dropped:not lifted": 50
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 324,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 46,
+"no_contact": 14
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 222,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 2,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.63905,
+0.72648,
+0.25268,
+0.20226
+],
+[
+0.68893,
+0.6867,
+-0.23199,
+0.03418
+],
+[
+-0.34205,
+0.02583,
+-0.93933,
+0.18432
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.20521322247921317,
+"thumb_cmc_yaw": 0.8094180555028576,
+"thumb_cmc_pitch": 0.14067741526661906,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.4472483391357043,
+"middle_mcp_pitch": 0.4472483391357043,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.4472483391357043,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.4472483391357043
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch",
+"ring_mcp_pitch",
+"pinky_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.2526817139549819,
+-0.2319867601769732,
+-0.9393264046833584
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "top"
+},
+"outcomes": {
+"dropped:not lifted": 50,
+"dropped:slipped during lift": 4,
+"success": 2,
+"no_contact": 4
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "power",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 319,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 56,
+"no_contact": 4
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap+neck",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "cap+neck",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 521,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 56,
+"no_contact": 3,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 188,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 59,
+"no_contact": 1
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 238,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 57,
+"no_contact": 3
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 214,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 17,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 17,
+"dropped:not lifted": 32,
+"dropped:slipped during lift": 11
+}
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 270,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 59,
+"no_contact": 1
+}
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 124,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 10,
+"n_success": 7,
+"n_shake": 5,
+"n_tilt_ok": 7,
+"n_strict": 5,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.44042,
+-0.6837,
+-0.58188,
+0.11975
+],
+[
+-0.56435,
+-0.29324,
+0.7717,
+-0.10351
+],
+[
+-0.69824,
+0.66826,
+-0.25669,
+0.25502
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.23018304803328068,
+"thumb_cmc_yaw": 0.21720892408432216,
+"thumb_cmc_pitch": 0.004564513791096072,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.5359697332034334,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.5818805163704415,
+0.7717017668271727,
+-0.25669329509024646
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:slipped during lift": 14,
+"no_contact": 21,
+"success": 10,
+"dropped:not lifted": 15
+}
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 77,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.83143,
+0.53647,
+0.14467,
+-0.05629
+],
+[
+0.10608,
+0.10232,
+-0.98908,
+0.17209
+],
+[
+-0.54541,
+0.83769,
+0.02816,
+0.22618
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.21156608927182002,
+"thumb_cmc_yaw": 0.8808716629650445,
+"thumb_cmc_pitch": 0.08560036981566137,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.5843795678480525,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.14467104723780105,
+-0.9890790462106185,
+0.02815898503517396
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 51,
+"no_contact": 5,
+"dropped:slipped during lift": 2,
+"success": 2
+}
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 90,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 15,
+"n_success": 15,
+"n_shake": 1,
+"n_tilt_ok": 15,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.21438,
+-0.17705,
+-0.96057,
+0.17661
+],
+[
+-0.95626,
+-0.16232,
+0.24333,
+-0.03763
+],
+[
+-0.199,
+0.97073,
+-0.13451,
+0.25849
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.4087213106807958,
+"thumb_cmc_yaw": 0.7000309774246288,
+"thumb_cmc_pitch": 0.1296220055345515,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.43970284480642735,
+"middle_mcp_pitch": 0.43970284480642735,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.9605712140162055,
+0.24333326064664654,
+-0.13450601126531228
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 39,
+"success": 15,
+"dropped:slipped during lift": 6
+}
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap+neck",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap+neck",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap+neck",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 78,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 23,
+"n_success": 20,
+"n_shake": 1,
+"n_tilt_ok": 20,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.88808,
+0.20713,
+-0.41037,
+0.08543
+],
+[
+0.38826,
+-0.13995,
+-0.91086,
+0.16282
+],
+[
+-0.2461,
+-0.96825,
+0.04387,
+0.22317
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.0515,
+"thumb_cmc_yaw": 1.4,
+"thumb_cmc_pitch": 0.14445833333333333,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.384625,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.41037496809202584,
+-0.9108610533048926,
+0.04386943281796882
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"success": 23,
+"dropped:not lifted": 32,
+"no_contact": 1,
+"dropped:slipped during lift": 4
+}
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 73,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 17,
+"n_success": 17,
+"n_shake": 1,
+"n_tilt_ok": 17,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.0131,
+0.036,
+-0.99927,
+0.18417
+],
+[
+-0.86205,
+-0.50677,
+-0.00695,
+0.00582
+],
+[
+-0.50665,
+0.86133,
+0.03767,
+0.22198
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.4087213106807958,
+"thumb_cmc_yaw": 0.7000309774246288,
+"thumb_cmc_pitch": 0.1296220055345515,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.43970284480642735,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.9992660802022585,
+-0.006954426662231972,
+0.03766877894242538
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 35,
+"success": 17,
+"dropped:slipped during lift": 6,
+"no_contact": 2
+}
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 1119,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 17,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 2,
+"success": 17,
+"dropped:not lifted": 39,
+"dropped:slipped during lift": 2
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 49,
+"n_success": 49,
+"n_shake": 48,
+"n_tilt_ok": 49,
+"n_strict": 48,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 577,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 55,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 55,
+"dropped:slipped during lift": 1,
+"dropped:not lifted": 3,
+"no_contact": 1
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 24,
+"n_success": 24,
+"n_shake": 18,
+"n_tilt_ok": 22,
+"n_strict": 16,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 8,
+"n_success": 8,
+"n_shake": 8,
+"n_tilt_ok": 7,
+"n_strict": 7,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 9,
+"n_success": 9,
+"n_shake": 8,
+"n_tilt_ok": 8,
+"n_strict": 7,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+handle",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 5,
+"n_success": 5,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+handle",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+handle",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+handle+rim",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 5,
+"n_success": 5,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+rim",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 49,
+"n_success": 49,
+"n_shake": 46,
+"n_tilt_ok": 48,
+"n_strict": 45,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+rim",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+rim",
+"type": "power",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+rim",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 9,
+"n_success": 9,
+"n_shake": 9,
+"n_tilt_ok": 9,
+"n_strict": 9,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body+rim",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 6,
+"n_success": 6,
+"n_shake": 6,
+"n_tilt_ok": 6,
+"n_strict": 6,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "hook1",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 32,
+"n_sim": 32,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 32
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 1,
+"n_sim": 1,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 1
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 456,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 2,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.80298,
+0.4137,
+-0.42903,
+0.11688
+],
+[
+0.57939,
+0.71063,
+-0.39914,
+0.04345
+],
+[
+0.13976,
+-0.56908,
+-0.81032,
+0.17097
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.44037351011751763,
+"thumb_cmc_yaw": 0.260045020372233,
+"thumb_cmc_pitch": 0.10650683776800689,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.5322824064998244,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.4290338517987574,
+-0.3991375438837436,
+-0.8103204150662715
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "oblique"
+},
+"outcomes": {
+"dropped:not lifted": 44,
+"no_contact": 11,
+"dropped:slipped during lift": 3,
+"success": 2
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 541,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 11,
+"dropped:not lifted": 42,
+"dropped:slipped during lift": 6,
+"success": 1
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 838,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 35,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 12,
+"no_contact": 11,
+"success": 35,
+"dropped:slipped during lift": 2
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "through_thumb",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 24,
+"n_sim": 24,
+"n_lift": 5,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 9,
+"dropped:not lifted": 10,
+"success": 5
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "through_thumb_top",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 27,
+"n_sim": 27,
+"n_lift": 3,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 12,
+"no_contact": 11,
+"success": 3,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 902,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 12,
+"n_success": 5,
+"n_shake": 2,
+"n_tilt_ok": 5,
+"n_strict": 2,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.39443,
+0.77746,
+-0.48988,
+0.11784
+],
+[
+0.82172,
+0.05977,
+-0.56675,
+0.034
+],
+[
+-0.41135,
+-0.62609,
+-0.66243,
+0.14887
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.6254417145296668,
+"thumb_cmc_yaw": 0.2733201741219218,
+"thumb_cmc_pitch": 0.02409795639726513,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.4610237914020137,
+"middle_mcp_pitch": 0.4610237914020137,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.4898769726153843,
+-0.5667540183276424,
+-0.6624276824006199
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "oblique"
+},
+"outcomes": {
+"dropped:not lifted": 34,
+"no_contact": 6,
+"dropped:slipped during lift": 8,
+"success": 12
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle+rim",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 699,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 4,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 15,
+"dropped:not lifted": 39,
+"dropped:slipped during lift": 2,
+"success": 4
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 259,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 6,
+"n_success": 2,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.89424,
+0.38272,
+-0.23209,
+0.06019
+],
+[
+0.43558,
+-0.62473,
+0.64806,
+-0.18246
+],
+[
+0.10303,
+-0.68061,
+-0.72536,
+0.17367
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.4622031139956504,
+"thumb_cmc_yaw": 0.5767577730828886,
+"thumb_cmc_pitch": 0.046144549139902166,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.5921701451294742,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.2320915982922567,
+0.6480618643341056,
+-0.7253615029748609
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "oblique"
+},
+"outcomes": {
+"dropped:not lifted": 36,
+"no_contact": 15,
+"success": 6,
+"dropped:slipped during lift": 3
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 271,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 52,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 52,
+"dropped:not lifted": 7,
+"no_contact": 1
+}
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 48,
+"n_success": 48,
+"n_shake": 48,
+"n_tilt_ok": 48,
+"n_strict": 48,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "pinch_other",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 4,
+"n_success": 4,
+"n_shake": 4,
+"n_tilt_ok": 3,
+"n_strict": 3,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 255,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 58,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 58,
+"dropped:not lifted": 2
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 8,
+"n_success": 8,
+"n_shake": 7,
+"n_tilt_ok": 8,
+"n_strict": 7,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 19,
+"n_success": 19,
+"n_shake": 19,
+"n_tilt_ok": 19,
+"n_strict": 19,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+handle",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+handle",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+handle",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 4,
+"n_success": 4,
+"n_shake": 4,
+"n_tilt_ok": 3,
+"n_strict": 3,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+handle",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+handle+rim",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+rim",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 28,
+"n_success": 28,
+"n_shake": 27,
+"n_tilt_ok": 25,
+"n_strict": 24,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+rim",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 5,
+"n_success": 5,
+"n_shake": 1,
+"n_tilt_ok": 4,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+rim",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 12,
+"n_success": 12,
+"n_shake": 8,
+"n_tilt_ok": 12,
+"n_strict": 8,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body+rim",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "finger_palm",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"source": "pose search, round 2",
+"n_tried": 3917,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 3,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.84655,
+-0.5267,
+0.07706,
+0.04555
+],
+[
+-0.38792,
+0.5113,
+-0.76687,
+0.12194
+],
+[
+0.36451,
+-0.67909,
+-0.63716,
+0.14783
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.0,
+"thumb_cmc_yaw": 0.0,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.7433320308332879,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [],
+"hook": true,
+"approach": [
+0.07705899463735731,
+-0.7668690443333946,
+-0.6371607177068167
+],
+"shake_ok": true,
+"strict": false,
+"approach_class": "oblique"
+},
+"outcomes": {
+"dropped:not lifted": 55,
+"success": 3,
+"dropped:slipped during lift": 2
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 28,
+"n_sim": 28,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.43279,
+-0.68487,
+-0.58622,
+0.15056
+],
+[
+-0.8841,
+-0.1953,
+-0.42454,
+0.06635
+],
+[
+0.17626,
+0.70201,
+-0.69001,
+0.15568
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.0,
+"thumb_cmc_yaw": 0.0,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.7073627375750455,
+"middle_mcp_pitch": 0.7073627375750455,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [],
+"hook": true,
+"approach": [
+-0.04273292511654181,
+-0.9509886156684694,
+-0.30625895901989925
+],
+"shake_ok": true,
+"strict": false,
+"approach_class": "oblique"
+},
+"outcomes": {
+"dropped:not lifted": 26,
+"dropped:slipped during lift": 1,
+"success": 1
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 438,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 3,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.6651,
+-0.62523,
+-0.40833,
+0.12299
+],
+[
+-0.66005,
+-0.74794,
+0.07014,
+0.00634
+],
+[
+-0.34926,
+0.22287,
+-0.91014,
+0.19946
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.1544220362386601,
+"thumb_cmc_yaw": 0.2831625906238464,
+"thumb_cmc_pitch": 0.1889021713130565,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.7446484821038164,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.24961262043941054,
+-0.4622100539578571,
+-0.8509144526552865
+],
+"shake_ok": true,
+"strict": false,
+"approach_class": "top"
+},
+"outcomes": {
+"dropped:not lifted": 37,
+"no_contact": 15,
+"success": 3,
+"dropped:slipped during lift": 5
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 6,
+"n_success": 6,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 4,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "other",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 35,
+"n_success": 35,
+"n_shake": 31,
+"n_tilt_ok": 24,
+"n_strict": 21,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb",
+"source": "pose search, round 2",
+"n_tried": 11773,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 46,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 46,
+"dropped:not lifted": 7,
+"no_contact": 7
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb_top",
+"source": "pose search, round 2",
+"n_tried": 9756,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 46,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 46,
+"dropped:slipped during lift": 2,
+"dropped:not lifted": 6,
+"no_contact": 6
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 36,
+"n_success": 36,
+"n_shake": 33,
+"n_tilt_ok": 25,
+"n_strict": 25,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle+rim",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 235,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 8,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 35,
+"success": 8,
+"no_contact": 10,
+"dropped:slipped during lift": 7
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 115,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 9,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.23732,
+-0.15948,
+-0.95825,
+0.17762
+],
+[
+-0.92938,
+-0.32437,
+-0.17618,
+0.0176
+],
+[
+-0.28273,
+0.93239,
+-0.2252,
+0.11868
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.17796541061731944,
+"thumb_cmc_yaw": 1.1585517397760379,
+"thumb_cmc_pitch": 0.16252955990966514,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.6004633229971083,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.0,
+0.0,
+-1.0
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 33,
+"success": 9,
+"no_contact": 15,
+"dropped:slipped during lift": 3
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 134,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 58,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 58,
+"dropped:not lifted": 2
+}
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 7,
+"n_success": 7,
+"n_shake": 2,
+"n_tilt_ok": 7,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 113,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 16,
+"n_success": 6,
+"n_shake": 0,
+"n_tilt_ok": 3,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.88492,
+0.06763,
+-0.4608,
+0.04193
+],
+[
+-0.00326,
+-0.98848,
+-0.15132,
+0.04327
+],
+[
+-0.46572,
+0.13541,
+-0.87451,
+0.22711
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.6427130443083576,
+"thumb_cmc_yaw": 0.38517839536429965,
+"thumb_cmc_pitch": 0.06194934417170325,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.49056126246233644,
+"middle_mcp_pitch": 0.49056126246233644,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.4607978789942636,
+-0.15132366779745615,
+-0.8745092694069704
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "top"
+},
+"outcomes": {
+"dropped:slipped during lift": 7,
+"success": 16,
+"dropped:not lifted": 32,
+"no_contact": 5
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 138,
+"n_success": 138,
+"n_shake": 137,
+"n_tilt_ok": 138,
+"n_strict": 137,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "pinch_tm",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 398,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 57,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 57,
+"dropped:slipped during lift": 1,
+"dropped:not lifted": 1,
+"no_contact": 1
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 210,
+"n_success": 210,
+"n_shake": 196,
+"n_tilt_ok": 209,
+"n_strict": 196,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 7,
+"n_success": 7,
+"n_shake": 7,
+"n_tilt_ok": 7,
+"n_strict": 7,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+handle",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 8,
+"n_success": 8,
+"n_shake": 8,
+"n_tilt_ok": 8,
+"n_strict": 8,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+handle",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 3,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+handle",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+handle",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 11,
+"n_success": 11,
+"n_shake": 10,
+"n_tilt_ok": 10,
+"n_strict": 9,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+handle+rim",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+handle+rim",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body+rim",
+"type": "rim_outside",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 4,
+"n_success": 4,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "hook1",
+"source": "pose search, round 2",
+"n_tried": 3463,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 58,
+"success": 1,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 33,
+"n_sim": 33,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 33
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 428,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 2,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 38,
+"no_contact": 19,
+"dropped:slipped during lift": 1,
+"success": 2
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "lateral",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 6,
+"n_success": 6,
+"n_shake": 4,
+"n_tilt_ok": 5,
+"n_strict": 4,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "other",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 3,
+"n_success": 3,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 144,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 11,
+"n_success": 6,
+"n_shake": 3,
+"n_tilt_ok": 2,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.49401,
+-0.82088,
+0.28655,
+0.02121
+],
+[
+-0.85109,
+-0.38916,
+0.35242,
+-0.04572
+],
+[
+-0.17778,
+-0.41798,
+-0.89089,
+0.19661
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.6481156351012622,
+"thumb_cmc_yaw": 0.4430993927270191,
+"thumb_cmc_pitch": 0.011625149174182151,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.51921807636445,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.0,
+0.0,
+-1.0
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "top"
+},
+"outcomes": {
+"dropped:not lifted": 31,
+"success": 11,
+"dropped:slipped during lift": 4,
+"no_contact": 14
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_ti",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 26,
+"n_success": 26,
+"n_shake": 18,
+"n_tilt_ok": 17,
+"n_strict": 15,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_tm",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "power",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb",
+"source": "pose search, round 2",
+"n_tried": 12315,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 29,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"no_contact": 14,
+"success": 29,
+"dropped:not lifted": 10,
+"dropped:slipped during lift": 7
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb_top",
+"source": "pose search, round 2",
+"n_tried": 10652,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 43,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.2912,
+0.52138,
+-0.8021,
+0.17276
+],
+[
+0.95665,
+-0.15416,
+0.2471,
+-0.026
+],
+[
+0.00518,
+-0.83928,
+-0.54367,
+0.13034
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.0515,
+"thumb_cmc_yaw": 1.4,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.7568429048068173,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.28969714670379376,
+0.8931541326888126,
+-0.34402217726852363
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "oblique"
+},
+"outcomes": {
+"success": 43,
+"no_contact": 9,
+"dropped:slipped during lift": 4,
+"dropped:not lifted": 4
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb_top",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 32,
+"n_success": 32,
+"n_shake": 30,
+"n_tilt_ok": 25,
+"n_strict": 24,
+"example": "",
+"example_pose": null
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 27,
+"n_sim": 27,
+"n_lift": 5,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 19,
+"no_contact": 2,
+"success": 5,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "multi_tip",
+"source": "pose search, round 2",
+"n_tried": 9279,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 59,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 59,
+"dropped:not lifted": 1
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 6953,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 52,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 52,
+"dropped:not lifted": 8
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 10391,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 58,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 58,
+"dropped:slipped during lift": 1,
+"dropped:not lifted": 1
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 1115,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 44,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 44,
+"no_contact": 13,
+"dropped:not lifted": 3
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "rim_outside",
+"source": "pose search, round 2",
+"n_tried": 4080,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 56,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 56,
+"dropped:not lifted": 3,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 6172,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 59,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.68863,
+-0.13215,
+-0.71297,
+0.12839
+],
+[
+-0.53594,
+-0.75506,
+-0.37769,
+0.0856
+],
+[
+-0.48842,
+0.6422,
+-0.59078,
+0.11028
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.11025585564608091,
+"thumb_cmc_yaw": 0.793349600427536,
+"thumb_cmc_pitch": 0.04991715765055938,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.190855324892036,
+"middle_mcp_pitch": 0.190855324892036,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.7129708568818028,
+-0.3776942352518532,
+-0.5907788265457264
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "oblique"
+},
+"outcomes": {
+"success": 59,
+"dropped:not lifted": 1
+}
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 51,
+"n_success": 51,
+"n_shake": 50,
+"n_tilt_ok": 50,
+"n_strict": 49,
+"example": "",
+"example_pose": null
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 321,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 57,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.16811,
+-0.50751,
+-0.84509,
+0.25314
+],
+[
+-0.77904,
+-0.59369,
+0.20156,
+-0.02147
+],
+[
+-0.60401,
+0.62448,
+-0.49517,
+0.11423
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.38069892460041865,
+"thumb_cmc_yaw": 0.44681287581518087,
+"thumb_cmc_pitch": 0.01360606816204586,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.27783045396308315,
+"middle_mcp_pitch": 0.27783045396308315,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.27783045396308315,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.27783045396308315
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch",
+"ring_mcp_pitch",
+"pinky_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.8450895506736703,
+0.20156129214725488,
+-0.4951734007901708
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"success": 57,
+"dropped:slipped during lift": 1,
+"no_contact": 2
+}
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 5,
+"n_success": 5,
+"n_shake": 4,
+"n_tilt_ok": 5,
+"n_strict": 4,
+"example": "",
+"example_pose": null
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body+cap",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 18,
+"n_success": 18,
+"n_shake": 18,
+"n_tilt_ok": 18,
+"n_strict": 18,
+"example": "",
+"example_pose": null
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body+cap",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
+"example": "",
+"example_pose": null
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 23,
+"n_success": 23,
+"n_shake": 22,
+"n_tilt_ok": 22,
+"n_strict": 21,
+"example": "",
+"example_pose": null
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 893,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 46,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.53419,
+0.84283,
+-0.06544,
+0.14538
+],
+[
+0.77153,
+0.45443,
+-0.44523,
+0.07156
+],
+[
+-0.34552,
+-0.28833,
+-0.89302,
+0.17072
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.13376973051632868,
+"thumb_cmc_yaw": 0.512512432138922,
+"thumb_cmc_pitch": 0.19806873168207356,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.32829336997245745,
+"middle_mcp_pitch": 0.32829336997245745,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.32829336997245745,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.32829336997245745
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch",
+"ring_mcp_pitch",
+"pinky_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.06543820837183265,
+-0.44523317608830176,
+-0.8930203020062913
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "top"
+},
+"outcomes": {
+"no_contact": 7,
+"dropped:not lifted": 6,
+"success": 46,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 20000,
+"n_static_ok": 10,
+"n_sim": 10,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 10
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body",
+"type": "multi_tip",
+"source": "pose search, round 2",
+"n_tried": 9489,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 58,
+"no_contact": 2
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 7289,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 59,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 7970,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 58,
+"dropped:slipped during lift": 2
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 1509,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 49,
+"success": 1,
+"no_contact": 9,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 6437,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"success": 1,
+"dropped:not lifted": 56,
+"no_contact": 2,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body+handle",
+"type": "hook3p",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "body+handle",
+"type": "multi_tip",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "finger_palm",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"source": "pose search, round 2",
+"n_tried": 2900,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 7,
+"n_success": 4,
+"n_shake": 4,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.26353,
+0.24882,
+-0.93201,
+0.25423
+],
+[
+0.91836,
+0.23098,
+0.32134,
+-0.04264
+],
+[
+0.29523,
+-0.9406,
+-0.16764,
+0.12438
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.0,
+"thumb_cmc_yaw": 0.0,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.7570758206548206,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [],
+"hook": true,
+"approach": [
+0.08433905319704121,
+0.9584812661068984,
+0.27239784622486246
+],
+"shake_ok": true,
+"strict": false,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 43,
+"success": 7,
+"dropped:slipped during lift": 10
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 5,
+"n_success": 5,
+"n_shake": 5,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2",
+"n_tried": 10642,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 6,
+"n_success": 2,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.00431,
+-0.33256,
+-0.94307,
+0.25287
+],
+[
+-0.99967,
+0.02539,
+-0.00438,
+0.00924
+],
+[
+0.02541,
+0.94274,
+-0.33256,
+0.13949
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.0,
+"thumb_cmc_yaw": 0.0,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.9169031216111353,
+"middle_mcp_pitch": 0.9169031216111353,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [],
+"hook": true,
+"approach": [
+0.24245847549419128,
+-0.966226440624928,
+0.08729463384604604
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 48,
+"success": 6,
+"dropped:slipped during lift": 6
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 2,
+"n_success": 2,
+"n_shake": 2,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 175,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 2,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.73394,
+0.36621,
+-0.57203,
+0.2123
+],
+[
+0.65995,
+-0.18536,
+0.72808,
+-0.12721
+],
+[
+0.1606,
+-0.91188,
+-0.37773,
+0.16397
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.27641832452761417,
+"thumb_cmc_yaw": 0.47967266411581977,
+"thumb_cmc_pitch": 0.1326942692310184,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.46565960446430066,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.5720318649756393,
+0.7280805771955678,
+-0.3777277042567318
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 39,
+"dropped:slipped during lift": 13,
+"success": 2,
+"no_contact": 6
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 221,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 3,
+"n_success": 2,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.16746,
+-0.19925,
+-0.96554,
+0.23727
+],
+[
+-0.39584,
+-0.91054,
+0.11925,
+-0.0146
+],
+[
+-0.90292,
+0.36223,
+-0.23135,
+0.1567
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.4485967722461199,
+"thumb_cmc_yaw": 0.5038078077362361,
+"thumb_cmc_pitch": 0.16118915517735613,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.6085440839961429,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+-0.9655352552650168,
+0.11924595015753471,
+-0.23134838277227227
+],
+"shake_ok": true,
+"strict": false,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 40,
+"no_contact": 6,
+"success": 3,
+"dropped:slipped during lift": 11
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 598,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 60
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "multi_tip",
+"source": "pose search, round 2",
+"n_tried": 705,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 56,
+"no_contact": 2,
+"dropped:slipped during lift": 2
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 231,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 57,
+"dropped:slipped during lift": 2,
+"no_contact": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 240,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 58,
+"no_contact": 1,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "power",
+"source": "pose search, round 2",
+"n_tried": 1279,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 52,
+"no_contact": 7,
+"dropped:slipped during lift": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 417,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 56,
+"dropped:slipped during lift": 1,
+"no_contact": 3
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "lateral",
+"source": "pose search, round 2",
+"n_tried": 588,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 45,
+"no_contact": 7,
+"dropped:slipped during lift": 8
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "multi_tip",
+"source": "pose search, round 2",
+"n_tried": 320,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 3,
+"n_success": 2,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.46733,
+0.20786,
+0.8593,
+-0.25103
+],
+[
+0.85411,
+0.14478,
+-0.49953,
+0.08743
+],
+[
+-0.22824,
+0.96738,
+-0.10988,
+0.12266
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.6814352373084036,
+"thumb_cmc_yaw": 0.484642909317403,
+"thumb_cmc_pitch": 0.093049523016662,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.4618404010097043,
+"middle_mcp_pitch": 0.4618404010097043,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.4618404010097043,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.4618404010097043
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch",
+"ring_mcp_pitch",
+"pinky_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.0,
+0.0,
+-1.0
+],
+"shake_ok": true,
+"strict": true,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:slipped during lift": 17,
+"dropped:not lifted": 33,
+"success": 3,
+"no_contact": 7
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "pinch_ti",
+"source": "pose search, round 2",
+"n_tried": 218,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 0,
+"n_success": 0,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null,
+"outcomes": {
+"dropped:not lifted": 48,
+"dropped:slipped during lift": 10,
+"no_contact": 2
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "pinch_tm",
+"source": "pose search, round 2",
+"n_tried": 241,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+0.05528,
+0.0987,
+0.99358,
+-0.26972
+],
+[
+0.78198,
+0.61447,
+-0.10455,
+0.01795
+],
+[
+-0.62084,
+0.78274,
+-0.04321,
+0.08853
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.5008482092929509,
+"thumb_cmc_yaw": 0.29653229648412116,
+"thumb_cmc_pitch": 0.11731156058467287,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.42479357667918344,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"flex": [
+"thumb_cmc_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.9935806718509803,
+-0.10454808540095846,
+-0.043210489040838025
+],
+"shake_ok": false,
+"strict": false,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 47,
+"dropped:slipped during lift": 6,
+"no_contact": 6,
+"success": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "tripod",
+"source": "pose search, round 2",
+"n_tried": 244,
+"n_static_ok": 60,
+"n_sim": 60,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 1,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": {
+"T": [
+[
+-0.6906,
+0.59901,
+0.40528,
+-0.15363
+],
+[
+-0.44117,
+0.09512,
+-0.89237,
+0.16798
+],
+[
+-0.57309,
+-0.79507,
+0.19857,
+0.0841
+],
+[
+0.0,
+0.0,
+0.0,
+1.0
+]
+],
+"open_cfg": {
+"thumb_cmc_roll": 0.2952630736168746,
+"thumb_cmc_yaw": 1.2946974254894386,
+"thumb_cmc_pitch": 0.16290768263374278,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.5820239234664645,
+"middle_mcp_pitch": 0.5820239234664645,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"flex": [
+"thumb_cmc_pitch",
+"index_mcp_pitch",
+"middle_mcp_pitch"
+],
+"hook": false,
+"approach": [
+0.4052763793350174,
+-0.8923674023861129,
+0.19857360225307058
+],
+"shake_ok": true,
+"strict": false,
+"approach_class": "side"
+},
+"outcomes": {
+"dropped:not lifted": 41,
+"dropped:slipped during lift": 14,
+"no_contact": 4,
+"success": 1
+}
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "tripod",
+"source": "pose search, round 2 (by-product of other cells)",
+"n_tried": 0,
+"n_static_ok": 0,
+"n_sim": 0,
+"n_lift": 1,
+"n_success": 1,
+"n_shake": 0,
+"n_tilt_ok": 0,
+"n_strict": 0,
+"example": "",
+"example_pose": null
+}
+]

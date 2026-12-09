@@ -23,8 +23,9 @@ FETCHED_ROOT = os.path.join(REPO_ROOT, "ext", "l10_objects")
 N_PART_POINTS = 20000
 
 
-def load_config(path: str = CONFIG) -> dict:
-    with open(path) as f:
+def load_config(path: str | None = None) -> dict:
+    # L10EVAL_OBJECTS: optional path of another objects file (unset: configs/objects.yaml)
+    with open(path or os.environ.get("L10EVAL_OBJECTS") or CONFIG) as f:
         return yaml.safe_load(f)["objects"]
 
 

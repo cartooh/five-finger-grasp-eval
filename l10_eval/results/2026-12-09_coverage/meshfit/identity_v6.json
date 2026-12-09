@@ -1,0 +1,10 @@
+{
+ "hand": "v6",
+ "files": 52,
+ "trials": 13600,
+ "closed": 6077,
+ "physical_differences": [],
+ "fields_in_one_only": {
+  "pressed_mm": 6077
+ }
+}

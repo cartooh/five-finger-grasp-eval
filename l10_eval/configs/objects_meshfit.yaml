@@ -1,0 +1,219 @@
+# Object set for the L10 grasp evaluation -- copy of objects.yaml in which the values that did not
+# match the prepared meshes are replaced by measured ones (scripts/meshfit_audit.py).  Every changed
+# line carries a comment with the measurement and the value in objects.yaml.  Select this file with
+# L10EVAL_OBJECTS=l10_eval/configs/objects_meshfit.yaml.  The stored part labels (parts.npz) were
+# made with objects.yaml; scripts/meshfit_run.py recomputes them for the changed part expressions.
+#
+#
+# Canonical object frame after preparation: metres, +Z up, resting on z = 0,
+# main axis on x = y = 0, and (when the object has one) the handle towards +X.
+#
+# ``parts`` rules are evaluated in order on surface points; the first rule whose
+# expression is true gives the label, otherwise ``default_part``.  Variables:
+# x, y, z [m], r = sqrt(x^2+y^2), theta = atan2(y, x) [rad], h = z / height.
+#
+# ``redistribute: false`` objects are written to ext/l10_objects/ (git-ignored)
+# and must be fetched with the script named in ``fetch``.
+objects:
+  mug:
+    category: daily
+    robotwin: {folder: 039_mug, variant: 3}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.30
+    align_handle: true
+    # handle_hole: box (canonical frame, m) inside the handle opening; rim_diameter: outer diameter at the rim
+    # y: measured -8.5 .. 0.0 mm = slices of the mesh in which the handle ring is closed (handle material at mid height: y -11.8 .. 0.3 mm);
+    #    objects.yaml: [-0.012, 0.012].  x, z unchanged: 95 % of the box lies in the measured opening (x 32.6-63.1, z 15.0-61.0 mm, D-shaped).
+    handle_hole: {x: [0.036, 0.060], y: [-0.0085, 0.0], z: [0.018, 0.058]}
+    # measured outer diameter of the rim 73.6 mm (collision hulls 74.0 mm); objects.yaml: 0.078
+    rim_diameter: 0.0736
+    default_part: body
+    parts:
+      # measured body axis at x = -4.0, y = 0.5 mm, outer radius 36.8 mm; handle = more than 2 mm outside that cylinder.
+      # objects.yaml: "(x > 0) & (r > R_BODY * 1.08)" = 36.9 mm from the origin, which is 4 mm outside the body surface on the handle side.
+      - {label: handle, expr: "(x > 0) & ((x + 0.0040)**2 + (y - 0.0005)**2 > 0.0388**2)"}
+      - {label: rim, expr: "h > 0.9"}
+  bottle:
+    category: daily
+    robotwin: {folder: 001_bottle, variant: 0}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.50
+    default_part: body
+    parts:
+      # measured lower edge of the cap at z = 233.5 mm of 250.3 mm (h = 0.933); below it: support ring 229-232.5 mm, neck 221.5-228.5 mm.
+      # objects.yaml: "h > 0.88" (z > 220.3 mm), which includes the neck and the ring.
+      - {label: cap, expr: "h > 0.933"}
+      - {label: neck, expr: "(h > 0.72) & (r < R_BODY * 0.8)"}
+  pillbottle:
+    category: daily
+    robotwin: {folder: 080_pillbottle, variant: 1}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.15
+    default_part: body
+    parts:
+      # measured lower edge of the cap (with its lower bead) at z = 133.0 mm of 152.0 mm (h = 0.875); neck 124-128.5 mm, thread ring 129-131 mm.
+      # objects.yaml: "h > 0.80" (z > 121.6 mm), which includes the upper shoulder, the neck and the ring.
+      - {label: cap, expr: "h > 0.875"}
+  can:
+    category: daily
+    robotwin: {folder: 071_can, variant: 0}
+    fetch: fetch_robotwin_objects.py
+    redistribute: false
+    mass: 0.25
+    default_part: body
+    parts:
+      - {label: top, expr: "h > 0.93"}
+  flat_cup:
+    category: daily
+    rim_diameter: 0.089
+    gso: {name: BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup}
+    fetch: fetch_gso_objects.py
+    redistribute: true
+    license: CC-BY-4.0
+    mass: 0.12
+    default_part: wall
+    parts:
+      - {label: rim, expr: "h > 0.85"}
+      - {label: bottom, expr: "(h < 0.25) & (r < R_BODY * 0.8)"}
+  teapot:
+    category: daily
+    # y: measured -7.0 .. 7.0 mm = slices in which the handle ring is closed (handle material: y -9.3 .. 9.1 mm); objects.yaml: [-0.009, 0.009].
+    #    x, z unchanged: 95 % of the box lies in the measured opening (x 67.2-117.2, z 38.5-118.0 mm).
+    handle_hole: {x: [0.085, 0.113], y: [-0.007, 0.007], z: [0.055, 0.105]}
+    gso: {name: Threshold_Porcelain_Teapot_White}
+    fetch: fetch_gso_objects.py
+    redistribute: true
+    license: CC-BY-4.0
+    mass: 0.60
+    align_handle: true
+    default_part: body
+    parts:
+      # measured: body axis at x = -2.65, y = -0.66 mm; body radius up to 85.4 mm, larger than R_BODY * 1.08 = 82.5 mm, so in objects.yaml
+      # 58 % of the "handle" points and 69 % of the "spout" points lie on the belly.  Here: handle / spout = more than 4 mm outside the body
+      # profile (radius^2 = 0.00656 + 0.04886 z - 0.7909 z^2, fitted to the measured profile for z 15-121 mm, largest error 2.3 mm) and inside
+      # the measured width of the handle (|y| <= 9.3 mm) / spout (y -24.3 .. 21.4 mm).
+      # objects.yaml: "(x > 0) & (r > R_BODY * 1.08)" and "(x < 0) & (r > R_BODY * 1.08)".
+      - {label: handle, expr: "(x > 0.03) & (abs(y) < 0.011) & (((x + 0.00265)**2 + (y + 0.00066)**2)**0.5 > abs(0.00656 + 0.04886*z - 0.7909*z**2)**0.5 + 0.004)"}
+      - {label: spout, expr: "(x < -0.03) & (abs(y) < 0.026) & (((x + 0.00265)**2 + (y + 0.00066)**2)**0.5 > abs(0.00656 + 0.04886*z - 0.7909*z**2)**0.5 + 0.004)"}
+      - {label: lid, expr: "h > 0.80"}
+  # ---- assembly parts -------------------------------------------------------
+  stemfie_screw_short:
+    category: assembly
+    stemfie: {id: screw_short, axis: y, head_at: min}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.002
+    pose: lying
+    default_part: shaft
+    parts:
+      - {label: head, expr: "x < 0.0"}
+  stemfie_screw_long:
+    category: assembly
+    stemfie: {id: screw_long, axis: y, head_at: min}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.004
+    pose: lying
+    default_part: shaft
+    parts:
+      - {label: head, expr: "x < 0.0"}
+  stemfie_nut:
+    category: assembly
+    stemfie: {id: nut}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.001
+    default_part: body
+    parts: []
+  stemfie_washer:
+    category: assembly
+    stemfie: {id: washer}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.001
+    default_part: body
+    parts: []
+  stemfie_beam:
+    category: assembly
+    stemfie: {id: beam_1x5, center: true}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    mass: 0.008
+    default_part: middle
+    parts:
+      - {label: end, expr: "abs(x) > 0.019"}
+  nist_peg_round:
+    category: assembly
+    primitive: {kind: peg_round, diameter: 0.016, length: 0.050}
+    redistribute: true
+    license: self-made (dimensions from NIST Assembly Task Board 1)
+    mass: 0.079
+    pose: lying
+    default_part: body
+    parts: []
+  nist_peg_square:
+    category: assembly
+    primitive: {kind: peg_square, width: 0.016, height: 0.010, length: 0.050}
+    redistribute: true
+    license: self-made (dimensions from NIST Assembly Task Board 1)
+    mass: 0.063
+    pose: lying
+    default_part: body
+    parts: []
+  nist_bolt_m16:
+    category: assembly
+    primitive: {kind: bolt, head_diameter: 0.024, head_height: 0.016, shank_diameter: 0.016, shank_length: 0.025}
+    redistribute: true
+    license: self-made (ISO 4762 M16 dimensions; size from NIST Assembly Task Board 1)
+    mass: 0.095
+    pose: head_down
+    default_part: shaft
+    parts:
+      - {label: head, expr: "z < 0.016"}
+  nist_nut_m16:
+    category: assembly
+    primitive: {kind: hex_nut, across_flats: 0.024, thickness: 0.013, bore: 0.016}
+    redistribute: true
+    license: self-made (ISO 4032 M16 dimensions; size from NIST Assembly Task Board 1)
+    mass: 0.033
+    default_part: body
+    parts: []
+  nist_gear_medium:
+    category: assembly
+    primitive: {kind: gear, teeth: 40, module: 0.001, thickness: 0.020, bore: 0.010}
+    redistribute: true
+    license: self-made (40 teeth, module 1, as on NIST Assembly Task Board 1; tooth shape simplified)
+    mass: 0.19
+    default_part: body
+    parts: []
+  screwdriver:
+    category: assembly
+    primitive: {kind: screwdriver, handle_diameter: 0.030, handle_length: 0.100, shaft_diameter: 0.006, shaft_length: 0.100}
+    redistribute: true
+    license: self-made
+    mass: 0.090
+    pose: lying
+    default_part: handle
+    parts:
+      - {label: shaft, expr: "x > 0.05"}
+  # Appended at the end (not next to the beam) so that the scene yaw of the objects above,
+  # which is drawn from the position in this list, stays as in the existing runs.
+  stemfie_brace:
+    category: assembly
+    stemfie: {id: brace_1x5, center: true}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    # same assumed density as the beam (0.008 kg for 4.90 cm^3); the brace has 1.66 cm^3
+    mass: 0.003
+    default_part: middle
+    parts:
+      - {label: end, expr: "abs(x) > 0.019"}

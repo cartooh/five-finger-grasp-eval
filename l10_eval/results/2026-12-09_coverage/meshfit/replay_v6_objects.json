@@ -1,0 +1,9019 @@
+[
+{
+"source": "round1",
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"stored_strict": false,
+"replay_type": "lateral",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": false,
+"lift_dz_mm": 160.2,
+"max_dz_mm": 160.2,
+"tilt_deg": 48.9,
+"shake_tilt_deg": 37.7,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.2,
+"index": 2.74,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.122,
+"thumb_cmc_yaw": 0.2176,
+"thumb_cmc_pitch": 0.2582,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 0.5293,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0074,
+"ring_mcp_pitch": 1.3315,
+"pinky_mcp_roll": 0.0001,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 2.2
+},
+"index": {
+"body": 2.74
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 7.27
+},
+"index": {
+"body": 8.19
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 143.6,
+"max_dz_mm": 144.2,
+"tilt_deg": 4.9,
+"shake_tilt_deg": 7.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 15.2,
+"index": 3.52,
+"middle": 3.42,
+"ring": 3.5,
+"pinky": 3.44,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4689,
+"thumb_cmc_yaw": 0.337,
+"thumb_cmc_pitch": 0.1324,
+"index_mcp_roll": 0.0001,
+"index_mcp_pitch": 0.4665,
+"middle_mcp_pitch": 0.571,
+"ring_mcp_roll": 0.0023,
+"ring_mcp_pitch": 0.6113,
+"pinky_mcp_roll": 0.0018,
+"pinky_mcp_pitch": 0.639
+},
+"contact_parts": {
+"thumb": {
+"body": 15.2
+},
+"index": {
+"body": 3.52
+},
+"middle": {
+"body": 3.42
+},
+"ring": {
+"body": 3.5
+},
+"pinky": {
+"body": 3.44
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 18.19
+},
+"index": {
+"body": 9.24
+},
+"middle": {
+"body": 4.24
+},
+"ring": {
+"body": 3.44
+},
+"pinky": {
+"body": 3.56
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 143.0,
+"max_dz_mm": 143.0,
+"tilt_deg": 11.3,
+"shake_tilt_deg": 15.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.43,
+"index": 4.15,
+"middle": 5.79,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1101,
+"thumb_cmc_yaw": 0.3975,
+"thumb_cmc_pitch": 0.1863,
+"index_mcp_roll": -0.0019,
+"index_mcp_pitch": 0.4648,
+"middle_mcp_pitch": 0.583,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.43
+},
+"index": {
+"body": 4.15
+},
+"middle": {
+"body": 5.79
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 13.21
+},
+"index": {
+"body": 5.97
+},
+"middle": {
+"body": 4.85
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "multi_tip",
+"stored_strict": false,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 136.5,
+"max_dz_mm": 137.0,
+"tilt_deg": 5.3,
+"shake_tilt_deg": 58.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 15.27,
+"index": 4.67,
+"middle": 6.37,
+"ring": 6.11,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1064,
+"thumb_cmc_yaw": 0.9046,
+"thumb_cmc_pitch": 0.085,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 0.6778,
+"middle_mcp_pitch": 0.7467,
+"ring_mcp_roll": -0.0002,
+"ring_mcp_pitch": 0.7598,
+"pinky_mcp_roll": 0.0002,
+"pinky_mcp_pitch": 1.3236
+},
+"contact_parts": {
+"thumb": {
+"body": 15.27
+},
+"index": {
+"cap": 4.67
+},
+"middle": {
+"neck": 6.37
+},
+"ring": {
+"body": 6.11
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 15.74
+},
+"index": {
+"cap": 4.74
+},
+"middle": {
+"neck": 5.73
+},
+"ring": {
+"body": 5.71
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.7,
+"max_dz_mm": 148.7,
+"tilt_deg": 2.5,
+"shake_tilt_deg": 4.6,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 4.05,
+"index": 4.09,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0756,
+"thumb_cmc_yaw": 0.1007,
+"thumb_cmc_pitch": 0.1013,
+"index_mcp_roll": 0.0008,
+"index_mcp_pitch": 0.7493,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 4.05
+},
+"index": {
+"body": 4.09
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 5.97
+},
+"index": {
+"body": 6.27
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.3,
+"max_dz_mm": 148.4,
+"tilt_deg": 2.3,
+"shake_tilt_deg": 2.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 13.2,
+"index": 3.75,
+"middle": 4.11,
+"ring": 4.54,
+"pinky": 3.91,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5811,
+"thumb_cmc_yaw": 0.8824,
+"thumb_cmc_pitch": 0.1306,
+"index_mcp_roll": -0.0013,
+"index_mcp_pitch": 0.6449,
+"middle_mcp_pitch": 0.7209,
+"ring_mcp_roll": 0.0019,
+"ring_mcp_pitch": 0.6994,
+"pinky_mcp_roll": 0.0048,
+"pinky_mcp_pitch": 0.6609
+},
+"contact_parts": {
+"thumb": {
+"body": 13.2
+},
+"index": {
+"body": 3.75
+},
+"middle": {
+"body": 4.11
+},
+"ring": {
+"body": 4.54
+},
+"pinky": {
+"body": 3.91
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 17.68
+},
+"index": {
+"body": 4.38
+},
+"middle": {
+"body": 4.64
+},
+"ring": {
+"body": 4.0
+},
+"pinky": {
+"body": 3.82
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 136.6,
+"max_dz_mm": 136.9,
+"tilt_deg": 4.9,
+"shake_tilt_deg": 24.9,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.33,
+"index": 3.92,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0176,
+"thumb_cmc_yaw": 1.153,
+"thumb_cmc_pitch": 0.2207,
+"index_mcp_roll": -0.0027,
+"index_mcp_pitch": 0.4967,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 3.33
+},
+"index": {
+"body": 3.92
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 3.78
+},
+"index": {
+"body": 3.91
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.7,
+"max_dz_mm": 148.8,
+"tilt_deg": 2.8,
+"shake_tilt_deg": 5.0,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.38,
+"index": 0.0,
+"middle": 3.86,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1288,
+"thumb_cmc_yaw": 1.1055,
+"thumb_cmc_pitch": 0.1897,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.6095,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.38
+},
+"middle": {
+"body": 3.86
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 5.12
+},
+"middle": {
+"body": 4.97
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.8,
+"max_dz_mm": 148.8,
+"tilt_deg": 0.6,
+"shake_tilt_deg": 1.2,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 6.55,
+"index": 4.92,
+"middle": 5.07,
+"ring": 5.95,
+"pinky": 6.22,
+"palm": 15.69
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3237,
+"thumb_cmc_yaw": 1.1878,
+"thumb_cmc_pitch": 0.1756,
+"index_mcp_roll": -0.0037,
+"index_mcp_pitch": 0.8107,
+"middle_mcp_pitch": 0.776,
+"ring_mcp_roll": 0.0058,
+"ring_mcp_pitch": 0.7159,
+"pinky_mcp_roll": 0.0073,
+"pinky_mcp_pitch": 0.7117
+},
+"contact_parts": {
+"palm": {
+"body": 15.69
+},
+"thumb": {
+"body": 6.55
+},
+"index": {
+"body": 4.92
+},
+"middle": {
+"body": 5.07
+},
+"ring": {
+"body": 5.95
+},
+"pinky": {
+"neck": 6.22
+}
+},
+"holding_parts": {
+"palm": {
+"body": 23.13
+},
+"thumb": {
+"body": 9.15
+},
+"index": {
+"body": 5.28
+},
+"middle": {
+"body": 5.11
+},
+"ring": {
+"body": 5.73
+},
+"pinky": {
+"neck": 5.43
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.4,
+"max_dz_mm": 149.4,
+"tilt_deg": 2.6,
+"shake_tilt_deg": 3.7,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 6.97,
+"index": 3.87,
+"middle": 4.21,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.1098,
+"thumb_cmc_yaw": 1.4292,
+"thumb_cmc_pitch": 0.2137,
+"index_mcp_roll": -0.0001,
+"index_mcp_pitch": 0.4453,
+"middle_mcp_pitch": 0.4268,
+"ring_mcp_roll": 0.0001,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 6.97
+},
+"index": {
+"body": 3.87
+},
+"middle": {
+"body": 4.21
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 10.4
+},
+"index": {
+"body": 4.21
+},
+"middle": {
+"body": 5.82
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "lateral",
+"stored_strict": false,
+"replay_type": "lateral",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 143.5,
+"max_dz_mm": 143.5,
+"tilt_deg": 1.5,
+"shake_tilt_deg": 4.5,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.07,
+"index": 1.28,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.123,
+"thumb_cmc_yaw": 0.3057,
+"thumb_cmc_pitch": 0.2889,
+"index_mcp_roll": 0.0001,
+"index_mcp_pitch": 1.3243,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"neck": 2.07
+},
+"index": {
+"neck": 1.28
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 2.83
+},
+"index": {
+"cap": 2.98
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.3,
+"max_dz_mm": 148.3,
+"tilt_deg": 9.2,
+"shake_tilt_deg": 10.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 6.26,
+"index": 5.69,
+"middle": 3.72,
+"ring": 4.63,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2061,
+"thumb_cmc_yaw": 1.4873,
+"thumb_cmc_pitch": 0.1912,
+"index_mcp_roll": 0.001,
+"index_mcp_pitch": 0.6839,
+"middle_mcp_pitch": 0.7158,
+"ring_mcp_roll": 0.0039,
+"ring_mcp_pitch": 0.6938,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"thumb": {
+"cap": 6.26
+},
+"index": {
+"neck": 5.69
+},
+"middle": {
+"cap": 3.72
+},
+"ring": {
+"cap": 4.63
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 15.21
+},
+"index": {
+"neck": 4.34
+},
+"middle": {
+"cap": 7.13
+},
+"ring": {
+"cap": 8.68
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.6,
+"max_dz_mm": 147.6,
+"tilt_deg": 7.8,
+"shake_tilt_deg": 14.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.22,
+"index": 4.18,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.1768,
+"thumb_cmc_yaw": 1.307,
+"thumb_cmc_pitch": 0.2117,
+"index_mcp_roll": 0.0005,
+"index_mcp_pitch": 0.6943,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"cap": 3.22
+},
+"index": {
+"neck": 4.18
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 4.83
+},
+"index": {
+"cap": 6.14
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 144.0,
+"max_dz_mm": 144.0,
+"tilt_deg": 8.0,
+"shake_tilt_deg": 7.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.06,
+"index": 0.0,
+"middle": 4.76,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.616,
+"thumb_cmc_yaw": 0.075,
+"thumb_cmc_pitch": 0.1578,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.5965,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 3.06
+},
+"middle": {
+"cap": 4.76
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 7.27
+},
+"middle": {
+"cap": 8.12
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.1,
+"max_dz_mm": 147.2,
+"tilt_deg": 5.2,
+"shake_tilt_deg": 17.1,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 15.9,
+"index": 5.84,
+"middle": 5.56,
+"ring": 5.22,
+"pinky": 4.69,
+"palm": 9.6
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4891,
+"thumb_cmc_yaw": 0.4702,
+"thumb_cmc_pitch": 0.3113,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 1.0676,
+"middle_mcp_pitch": 1.0654,
+"ring_mcp_roll": -0.0004,
+"ring_mcp_pitch": 0.9728,
+"pinky_mcp_roll": 0.0011,
+"pinky_mcp_pitch": 0.8689
+},
+"contact_parts": {
+"palm": {
+"cap": 9.6
+},
+"thumb": {
+"cap": 15.9
+},
+"index": {
+"cap": 5.84
+},
+"middle": {
+"cap": 5.56
+},
+"ring": {
+"body": 5.22
+},
+"pinky": {
+"body": 4.69
+}
+},
+"holding_parts": {
+"palm": {
+"cap": 20.2
+},
+"thumb": {
+"cap": 12.32
+},
+"index": {
+"cap": 4.97
+},
+"middle": {
+"cap": 4.99
+},
+"ring": {
+"neck": 3.83
+},
+"pinky": {
+"body": 3.75
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.5,
+"max_dz_mm": 147.5,
+"tilt_deg": 9.8,
+"shake_tilt_deg": 7.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 7.61,
+"index": 3.86,
+"middle": 3.7,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2499,
+"thumb_cmc_yaw": 1.4822,
+"thumb_cmc_pitch": 0.204,
+"index_mcp_roll": -0.0018,
+"index_mcp_pitch": 0.6619,
+"middle_mcp_pitch": 0.6941,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 4.94,
+"neck": 2.66
+},
+"index": {
+"cap": 3.86
+},
+"middle": {
+"cap": 3.7
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 11.01
+},
+"index": {
+"cap": 5.54
+},
+"middle": {
+"cap": 4.01
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+neck",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.3,
+"max_dz_mm": 148.3,
+"tilt_deg": 8.2,
+"shake_tilt_deg": 14.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 18.39,
+"index": 5.51,
+"middle": 5.67,
+"ring": 5.26,
+"pinky": 7.56,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3274,
+"thumb_cmc_yaw": 0.8659,
+"thumb_cmc_pitch": 0.1054,
+"index_mcp_roll": 0.0007,
+"index_mcp_pitch": 0.6724,
+"middle_mcp_pitch": 0.678,
+"ring_mcp_roll": 0.002,
+"ring_mcp_pitch": 0.6546,
+"pinky_mcp_roll": 0.0111,
+"pinky_mcp_pitch": 0.7248
+},
+"contact_parts": {
+"thumb": {
+"body": 18.39
+},
+"index": {
+"body": 5.51
+},
+"middle": {
+"neck": 5.67
+},
+"ring": {
+"cap": 5.26
+},
+"pinky": {
+"cap": 7.56
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 16.14
+},
+"index": {
+"body": 5.37
+},
+"middle": {
+"neck": 4.72
+},
+"ring": {
+"neck": 4.0
+},
+"pinky": {
+"cap": 5.65
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+neck",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.2,
+"max_dz_mm": 147.2,
+"tilt_deg": 6.0,
+"shake_tilt_deg": 15.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 13.89,
+"index": 5.01,
+"middle": 5.34,
+"ring": 5.33,
+"pinky": 5.61,
+"palm": 5.43
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0874,
+"thumb_cmc_yaw": 0.6676,
+"thumb_cmc_pitch": 0.1688,
+"index_mcp_roll": -0.0021,
+"index_mcp_pitch": 0.7617,
+"middle_mcp_pitch": 0.781,
+"ring_mcp_roll": -0.0007,
+"ring_mcp_pitch": 0.7216,
+"pinky_mcp_roll": -0.0005,
+"pinky_mcp_pitch": 0.6448
+},
+"contact_parts": {
+"palm": {
+"body": 5.43
+},
+"thumb": {
+"neck": 13.89
+},
+"index": {
+"body": 5.01
+},
+"middle": {
+"body": 5.34
+},
+"ring": {
+"body": 5.33
+},
+"pinky": {
+"body": 5.61
+}
+},
+"holding_parts": {
+"palm": {
+"body": 12.03
+},
+"thumb": {
+"neck": 21.05
+},
+"index": {
+"body": 4.45
+},
+"middle": {
+"body": 4.65
+},
+"ring": {
+"body": 5.04
+},
+"pinky": {
+"body": 5.27
+}
+}
+},
+{
+"source": "round1",
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "tripod",
+"stored_strict": false,
+"replay_type": "tripod",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 136.9,
+"max_dz_mm": 137.0,
+"tilt_deg": 12.8,
+"shake_tilt_deg": 91.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 5.57,
+"index": 3.87,
+"middle": 5.08,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5122,
+"thumb_cmc_yaw": 0.6495,
+"thumb_cmc_pitch": 0.1407,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 0.4627,
+"middle_mcp_pitch": 0.4822,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 5.57
+},
+"index": {
+"body": 3.87
+},
+"middle": {
+"neck": 5.08
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 8.92
+},
+"index": {
+"body": 3.25
+},
+"middle": {
+"cap": 0.88,
+"neck": 3.02
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 130.4,
+"max_dz_mm": 130.5,
+"tilt_deg": 21.2,
+"shake_tilt_deg": 30.9,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.55,
+"index": 0.41,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.1543,
+"thumb_cmc_yaw": 0.5286,
+"thumb_cmc_pitch": 0.423,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3231,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 0.72,
+"body": 1.83
+},
+"index": {
+"body": 0.41
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 2.57,
+"body": 3.94
+},
+"index": {
+"body": 4.04
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.3,
+"max_dz_mm": 150.3,
+"tilt_deg": 0.5,
+"shake_tilt_deg": 3.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 10.86,
+"index": 6.83,
+"middle": 5.88,
+"ring": 5.23,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0038,
+"thumb_cmc_yaw": 1.5,
+"thumb_cmc_pitch": 0.0595,
+"index_mcp_roll": 0.0007,
+"index_mcp_pitch": 0.8381,
+"middle_mcp_pitch": 0.7493,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.5817,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"thumb": {
+"body": 10.86
+},
+"index": {
+"rim": 6.83
+},
+"middle": {
+"rim": 5.88
+},
+"ring": {
+"rim": 5.23
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 11.93
+},
+"index": {
+"rim": 7.69
+},
+"middle": {
+"rim": 8.55
+},
+"ring": {
+"rim": 5.4
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 143.9,
+"max_dz_mm": 144.3,
+"tilt_deg": 4.0,
+"shake_tilt_deg": 5.7,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.8,
+"index": 4.19,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5274,
+"thumb_cmc_yaw": 0.3133,
+"thumb_cmc_pitch": 0.2088,
+"index_mcp_roll": 0.0002,
+"index_mcp_pitch": 0.7455,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 3.8
+},
+"index": {
+"body": 4.19
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 6.94
+},
+"index": {
+"body": 4.36
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "rim_outside",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.6,
+"max_dz_mm": 149.6,
+"tilt_deg": 1.6,
+"shake_tilt_deg": 12.7,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 7.61,
+"index": 10.08,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0411,
+"thumb_cmc_yaw": 0.9124,
+"thumb_cmc_pitch": 0.1587,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 0.9041,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0001,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 7.61
+},
+"index": {
+"rim": 5.73,
+"body": 4.35
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 6.5
+},
+"index": {
+"rim": 4.46,
+"body": 4.4
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 146.5,
+"max_dz_mm": 146.5,
+"tilt_deg": 2.7,
+"shake_tilt_deg": 2.9,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 2.25,
+"index": 0.0,
+"middle": 4.83,
+"ring": 1.97,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.485,
+"thumb_cmc_yaw": 1.3831,
+"thumb_cmc_pitch": 0.1919,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 1.3235,
+"middle_mcp_pitch": 0.6874,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 1.3068,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.25
+},
+"middle": {
+"body": 4.83
+},
+"ring": {
+"body": 1.97
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.17
+},
+"middle": {
+"body": 3.61
+},
+"ring": {
+"body": 0.4
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 135.2,
+"max_dz_mm": 135.3,
+"tilt_deg": 19.1,
+"shake_tilt_deg": 12.8,
+"fingers_in_contact": [
+"thumb",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 3.56,
+"index": 0.0,
+"middle": 0.0,
+"ring": 5.02,
+"pinky": 4.32,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0078,
+"thumb_cmc_yaw": 1.2697,
+"thumb_cmc_pitch": 0.1706,
+"index_mcp_roll": 0.0005,
+"index_mcp_pitch": 0.0917,
+"middle_mcp_pitch": 0.1562,
+"ring_mcp_roll": 0.0029,
+"ring_mcp_pitch": 0.2609,
+"pinky_mcp_roll": 0.0045,
+"pinky_mcp_pitch": 0.3002
+},
+"contact_parts": {
+"thumb": {
+"body": 3.56
+},
+"ring": {
+"handle": 5.02
+},
+"pinky": {
+"handle": 4.32
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 10.61
+},
+"middle": {
+"handle": 3.47
+},
+"ring": {
+"handle": 3.58
+},
+"pinky": {
+"rim": 3.19,
+"handle": 0.33
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_ti",
+"stored_strict": false,
+"replay_type": "pinch_ti",
+"replay_part": "handle+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 149.3,
+"max_dz_mm": 149.3,
+"tilt_deg": 2.2,
+"shake_tilt_deg": 17.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.63,
+"index": 4.05,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3131,
+"thumb_cmc_yaw": 0.7781,
+"thumb_cmc_pitch": 0.2054,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 0.5519,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"rim": 3.63
+},
+"index": {
+"handle": 4.05
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 4.75
+},
+"index": {
+"handle": 5.0
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 139.0,
+"max_dz_mm": 139.4,
+"tilt_deg": 13.4,
+"shake_tilt_deg": 16.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 2.91,
+"index": 0.0,
+"middle": 3.95,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4207,
+"thumb_cmc_yaw": 0.2259,
+"thumb_cmc_pitch": 0.1107,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.549,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 2.91
+},
+"middle": {
+"handle": 3.95
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 7.61
+},
+"middle": {
+"handle": 8.23
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "handle+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 145.0,
+"max_dz_mm": 145.5,
+"tilt_deg": 4.2,
+"shake_tilt_deg": 8.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 8.49,
+"index": 4.69,
+"middle": 4.7,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0927,
+"thumb_cmc_yaw": 1.2667,
+"thumb_cmc_pitch": 0.1566,
+"index_mcp_roll": -0.0075,
+"index_mcp_pitch": 0.7021,
+"middle_mcp_pitch": 0.6125,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 8.49
+},
+"index": {
+"handle": 4.69
+},
+"middle": {
+"rim": 4.7
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 9.71
+},
+"index": {
+"handle": 5.05
+},
+"middle": {
+"rim": 5.09
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.0,
+"max_dz_mm": 150.1,
+"tilt_deg": 0.4,
+"shake_tilt_deg": 1.1,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 10.77,
+"index": 0.0,
+"middle": 3.74,
+"ring": 3.72,
+"pinky": 3.99,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.1509,
+"thumb_cmc_yaw": 1.2545,
+"thumb_cmc_pitch": 0.1773,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 1.3235,
+"middle_mcp_pitch": 0.5116,
+"ring_mcp_roll": 0.0029,
+"ring_mcp_pitch": 0.4717,
+"pinky_mcp_roll": 0.0048,
+"pinky_mcp_pitch": 0.4459
+},
+"contact_parts": {
+"thumb": {
+"rim": 10.77
+},
+"middle": {
+"rim": 3.74
+},
+"ring": {
+"body": 3.72
+},
+"pinky": {
+"body": 3.99
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 11.29
+},
+"middle": {
+"rim": 4.0
+},
+"ring": {
+"body": 3.72
+},
+"pinky": {
+"body": 4.01
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 130.0,
+"max_dz_mm": 130.1,
+"tilt_deg": 19.3,
+"shake_tilt_deg": 23.0,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 4.25,
+"index": 5.15,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7096,
+"thumb_cmc_yaw": 0.0075,
+"thumb_cmc_pitch": 0.1471,
+"index_mcp_roll": 0.0009,
+"index_mcp_pitch": 0.642,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 4.25
+},
+"index": {
+"body": 3.94,
+"rim": 1.21
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 3.12
+},
+"index": {
+"rim": 1.63,
+"body": 4.98
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "pinch_tm",
+"stored_strict": false,
+"replay_type": "pinch_tm",
+"replay_part": "rim",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": false,
+"lift_dz_mm": 108.9,
+"max_dz_mm": 108.9,
+"tilt_deg": 50.4,
+"shake_tilt_deg": 93.4,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.39,
+"index": 0.0,
+"middle": 4.91,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7152,
+"thumb_cmc_yaw": 0.0447,
+"thumb_cmc_pitch": 0.2006,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": -0.0,
+"middle_mcp_pitch": 0.6987,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 2.17,
+"rim": 2.22
+},
+"middle": {
+"rim": 4.91
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 3.06
+},
+"middle": {
+"rim": 4.99
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "rim_outside",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 152.7,
+"max_dz_mm": 152.7,
+"tilt_deg": 4.5,
+"shake_tilt_deg": 7.1,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 9.34,
+"index": 6.09,
+"middle": 3.75,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0677,
+"thumb_cmc_yaw": 0.1442,
+"thumb_cmc_pitch": 0.2101,
+"index_mcp_roll": 0.002,
+"index_mcp_pitch": 0.4187,
+"middle_mcp_pitch": 0.5994,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 9.34
+},
+"index": {
+"rim": 6.09
+},
+"middle": {
+"body": 3.75
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 9.7
+},
+"index": {
+"rim": 6.15
+},
+"middle": {
+"body": 3.84
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+handle+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.5,
+"max_dz_mm": 148.6,
+"tilt_deg": 0.9,
+"shake_tilt_deg": 1.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 7.24,
+"index": 4.14,
+"middle": 4.16,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.53,
+"thumb_cmc_yaw": 0.4913,
+"thumb_cmc_pitch": 0.0641,
+"index_mcp_roll": -0.0019,
+"index_mcp_pitch": 0.4747,
+"middle_mcp_pitch": 0.5647,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 7.24
+},
+"index": {
+"handle": 4.14
+},
+"middle": {
+"rim": 4.16
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 8.36
+},
+"index": {
+"handle": 3.97
+},
+"middle": {
+"rim": 4.73
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.5,
+"max_dz_mm": 149.5,
+"tilt_deg": 1.2,
+"shake_tilt_deg": 1.7,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 9.01,
+"index": 0.0,
+"middle": 3.67,
+"ring": 4.73,
+"pinky": 4.39,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3657,
+"thumb_cmc_yaw": 1.4252,
+"thumb_cmc_pitch": 0.1915,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3235,
+"middle_mcp_pitch": 0.6751,
+"ring_mcp_roll": -0.0012,
+"ring_mcp_pitch": 0.5703,
+"pinky_mcp_roll": -0.0014,
+"pinky_mcp_pitch": 0.5104
+},
+"contact_parts": {
+"thumb": {
+"rim": 6.04,
+"body": 2.98
+},
+"middle": {
+"rim": 3.67
+},
+"ring": {
+"body": 4.73
+},
+"pinky": {
+"body": 4.39
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 11.75
+},
+"middle": {
+"rim": 4.02
+},
+"ring": {
+"body": 3.93
+},
+"pinky": {
+"body": 3.53
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 136.4,
+"max_dz_mm": 136.4,
+"tilt_deg": 28.6,
+"shake_tilt_deg": 27.9,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 4.88,
+"index": 5.19,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5453,
+"thumb_cmc_yaw": 0.3154,
+"thumb_cmc_pitch": 0.2232,
+"index_mcp_roll": 0.0002,
+"index_mcp_pitch": 0.7302,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 4.88
+},
+"index": {
+"body": 5.19
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.82
+},
+"index": {
+"body": 6.09
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.9,
+"max_dz_mm": 148.9,
+"tilt_deg": 1.0,
+"shake_tilt_deg": 2.6,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.14,
+"index": 0.0,
+"middle": 4.65,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.6282,
+"thumb_cmc_yaw": 1.4236,
+"thumb_cmc_pitch": 0.0509,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.5997,
+"ring_mcp_roll": 0.0002,
+"ring_mcp_pitch": 0.0001,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.14
+},
+"middle": {
+"body": 4.65
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 3.94
+},
+"middle": {
+"handle": 1.07,
+"body": 3.19
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "rim_outside",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.1,
+"max_dz_mm": 149.1,
+"tilt_deg": 1.3,
+"shake_tilt_deg": 1.5,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.22,
+"index": 0.0,
+"middle": 4.85,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5007,
+"thumb_cmc_yaw": 0.6335,
+"thumb_cmc_pitch": 0.1689,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.4585,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 4.22
+},
+"middle": {
+"body": 4.85
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.55
+},
+"middle": {
+"body": 4.47
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.7,
+"max_dz_mm": 149.7,
+"tilt_deg": 0.3,
+"shake_tilt_deg": 1.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 7.79,
+"index": 4.35,
+"middle": 3.66,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6704,
+"thumb_cmc_yaw": 0.8753,
+"thumb_cmc_pitch": 0.1022,
+"index_mcp_roll": -0.0023,
+"index_mcp_pitch": 0.6599,
+"middle_mcp_pitch": 0.6742,
+"ring_mcp_roll": 0.0001,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 0.76,
+"rim": 7.03
+},
+"index": {
+"body": 4.35
+},
+"middle": {
+"body": 3.66
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 0.28,
+"rim": 8.13
+},
+"index": {
+"body": 3.57
+},
+"middle": {
+"body": 4.62
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"stored_strict": false,
+"replay_type": "hook1",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 129.5,
+"max_dz_mm": 140.4,
+"tilt_deg": 63.9,
+"shake_tilt_deg": 64.4,
+"fingers_in_contact": [],
+"fingers_holding": [
+"index"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 0.0,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0005,
+"thumb_cmc_yaw": -0.0003,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": -0.0005,
+"index_mcp_pitch": 0.76,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {},
+"holding_parts": {
+"index": {
+"handle": 2.83
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"stored_strict": false,
+"replay_type": "lateral",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 139.1,
+"max_dz_mm": 139.1,
+"tilt_deg": 12.8,
+"shake_tilt_deg": 21.1,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.0,
+"index": 2.14,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.225,
+"thumb_cmc_yaw": 0.6069,
+"thumb_cmc_pitch": 0.4132,
+"index_mcp_roll": -0.0008,
+"index_mcp_pitch": 1.318,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.0
+},
+"index": {
+"handle": 2.14
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 4.02
+},
+"index": {
+"handle": 4.9
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.8,
+"max_dz_mm": 148.8,
+"tilt_deg": 0.8,
+"shake_tilt_deg": 0.9,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 16.35,
+"index": 0.0,
+"middle": 5.36,
+"ring": 5.86,
+"pinky": 5.36,
+"palm": 0.31
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.377,
+"thumb_cmc_yaw": 1.1182,
+"thumb_cmc_pitch": 0.0652,
+"index_mcp_roll": 0.0074,
+"index_mcp_pitch": 0.5801,
+"middle_mcp_pitch": 0.7958,
+"ring_mcp_roll": 0.0016,
+"ring_mcp_pitch": 0.7797,
+"pinky_mcp_roll": 0.002,
+"pinky_mcp_pitch": 0.7612
+},
+"contact_parts": {
+"palm": {
+"body": 0.31
+},
+"thumb": {
+"body": 15.96,
+"handle": 0.39
+},
+"middle": {
+"body": 5.36
+},
+"ring": {
+"body": 5.86
+},
+"pinky": {
+"handle": 4.03,
+"body": 1.33
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 22.54
+},
+"index": {
+"body": 7.83
+},
+"middle": {
+"body": 5.16
+},
+"ring": {
+"handle": 1.42,
+"body": 3.48
+},
+"pinky": {
+"handle": 4.01,
+"body": 1.1
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 140.6,
+"max_dz_mm": 141.0,
+"tilt_deg": 10.6,
+"shake_tilt_deg": 62.8,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.96,
+"index": 4.43,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4343,
+"thumb_cmc_yaw": 0.2861,
+"thumb_cmc_pitch": 0.2193,
+"index_mcp_roll": 0.0001,
+"index_mcp_pitch": 0.7005,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0011,
+"pinky_mcp_pitch": -0.004
+},
+"contact_parts": {
+"thumb": {
+"handle": 3.96
+},
+"index": {
+"handle": 4.43
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 5.25
+},
+"index": {
+"handle": 5.9
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 143.4,
+"max_dz_mm": 143.4,
+"tilt_deg": 13.7,
+"shake_tilt_deg": 24.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 8.17,
+"index": 0.0,
+"middle": 5.71,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1155,
+"thumb_cmc_yaw": 0.9385,
+"thumb_cmc_pitch": 0.4697,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": -0.0,
+"middle_mcp_pitch": 1.2341,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 8.17
+},
+"middle": {
+"handle": 5.71
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 3.1
+},
+"middle": {
+"handle": 0.77
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb",
+"stored_strict": true,
+"replay_type": "through_thumb",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.6,
+"max_dz_mm": 147.6,
+"tilt_deg": 8.0,
+"shake_tilt_deg": 15.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.18,
+"index": 10.34,
+"middle": 5.85,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3978,
+"thumb_cmc_yaw": 1.5628,
+"thumb_cmc_pitch": 0.3191,
+"index_mcp_roll": 0.0002,
+"index_mcp_pitch": 0.8081,
+"middle_mcp_pitch": 1.3072,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 1.3001,
+"pinky_mcp_roll": -0.0016,
+"pinky_mcp_pitch": 1.3001
+},
+"contact_parts": {
+"thumb": {
+"handle": 4.18
+},
+"index": {
+"body": 2.49,
+"handle": 7.86
+},
+"middle": {
+"handle": 5.85
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 3.48
+},
+"index": {
+"body": 1.63,
+"handle": 7.64
+},
+"middle": {
+"handle": 6.06
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 141.2,
+"max_dz_mm": 141.4,
+"tilt_deg": 11.6,
+"shake_tilt_deg": 15.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 2.55,
+"index": 7.13,
+"middle": 7.16,
+"ring": 0.0,
+"pinky": 10.9,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7145,
+"thumb_cmc_yaw": 0.0076,
+"thumb_cmc_pitch": 0.1648,
+"index_mcp_roll": 0.0026,
+"index_mcp_pitch": 0.5657,
+"middle_mcp_pitch": 0.7632,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0002,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.55
+},
+"index": {
+"handle": 7.13
+},
+"middle": {
+"body": 7.16
+},
+"pinky": {
+"rim": 10.9
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 0.98,
+"handle": 6.91
+},
+"index": {
+"handle": 5.39
+},
+"middle": {
+"body": 4.28
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.6,
+"max_dz_mm": 150.6,
+"tilt_deg": 2.9,
+"shake_tilt_deg": 7.7,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 17.08,
+"index": 4.06,
+"middle": 6.22,
+"ring": 4.95,
+"pinky": 3.81,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0857,
+"thumb_cmc_yaw": 0.8549,
+"thumb_cmc_pitch": 0.1535,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 0.5758,
+"middle_mcp_pitch": 0.6305,
+"ring_mcp_roll": 0.006,
+"ring_mcp_pitch": 0.709,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": 0.7051
+},
+"contact_parts": {
+"thumb": {
+"rim": 17.08
+},
+"index": {
+"rim": 4.06
+},
+"middle": {
+"body": 6.22
+},
+"ring": {
+"body": 4.95
+},
+"pinky": {
+"handle": 3.81
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 17.36
+},
+"index": {
+"rim": 3.87
+},
+"middle": {
+"body": 6.64
+},
+"ring": {
+"body": 5.42
+},
+"pinky": {
+"handle": 3.86
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "pinch_ti",
+"stored_strict": false,
+"replay_type": "pinch_ti",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": false,
+"lift_dz_mm": 138.3,
+"max_dz_mm": 138.3,
+"tilt_deg": 34.2,
+"shake_tilt_deg": 12.7,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.46,
+"index": 4.99,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6171,
+"thumb_cmc_yaw": 0.077,
+"thumb_cmc_pitch": 0.1892,
+"index_mcp_roll": 0.0007,
+"index_mcp_pitch": 0.6541,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 2.45,
+"rim": 1.01
+},
+"index": {
+"body": 4.99
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 3.01,
+"handle": 2.35
+},
+"index": {
+"rim": 6.52
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 144.2,
+"max_dz_mm": 144.2,
+"tilt_deg": 5.3,
+"shake_tilt_deg": 9.7,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 17.54,
+"index": 5.22,
+"middle": 5.01,
+"ring": 4.91,
+"pinky": 4.82,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2633,
+"thumb_cmc_yaw": 0.8213,
+"thumb_cmc_pitch": 0.1919,
+"index_mcp_roll": 0.0002,
+"index_mcp_pitch": 0.6699,
+"middle_mcp_pitch": 0.7334,
+"ring_mcp_roll": 0.0012,
+"ring_mcp_pitch": 0.7091,
+"pinky_mcp_roll": 0.0012,
+"pinky_mcp_pitch": 0.6845
+},
+"contact_parts": {
+"thumb": {
+"rim": 17.54
+},
+"index": {
+"body": 1.3,
+"rim": 3.91
+},
+"middle": {
+"body": 5.01
+},
+"ring": {
+"body": 4.91
+},
+"pinky": {
+"body": 4.82
+}
+},
+"holding_parts": {
+"palm": {
+"body": 3.32
+},
+"thumb": {
+"rim": 22.07
+},
+"index": {
+"rim": 5.36
+},
+"middle": {
+"body": 5.32
+},
+"ring": {
+"body": 5.26
+},
+"pinky": {
+"body": 5.27
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "rim_outside",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.2,
+"max_dz_mm": 149.3,
+"tilt_deg": 0.7,
+"shake_tilt_deg": 0.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 5.77,
+"index": 4.31,
+"middle": 3.9,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5757,
+"thumb_cmc_yaw": 0.8375,
+"thumb_cmc_pitch": 0.1864,
+"index_mcp_roll": -0.0015,
+"index_mcp_pitch": 0.5076,
+"middle_mcp_pitch": 0.537,
+"ring_mcp_roll": 0.0001,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"rim": 5.77
+},
+"index": {
+"body": 4.31
+},
+"middle": {
+"rim": 3.9
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 8.58
+},
+"index": {
+"body": 4.46
+},
+"middle": {
+"rim": 4.59
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "tripod",
+"stored_strict": false,
+"replay_type": "tripod",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 138.5,
+"max_dz_mm": 138.5,
+"tilt_deg": 38.9,
+"shake_tilt_deg": 43.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 5.71,
+"index": 4.31,
+"middle": 4.12,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7148,
+"thumb_cmc_yaw": 0.0514,
+"thumb_cmc_pitch": 0.1656,
+"index_mcp_roll": 0.0009,
+"index_mcp_pitch": 0.6257,
+"middle_mcp_pitch": 0.7234,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 5.71
+},
+"index": {
+"rim": 4.31
+},
+"middle": {
+"body": 4.12
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 9.33
+},
+"index": {
+"rim": 8.25
+},
+"middle": {
+"body": 3.85
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.1,
+"max_dz_mm": 150.1,
+"tilt_deg": 1.4,
+"shake_tilt_deg": 1.8,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 8.88,
+"index": 9.03,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.4466,
+"thumb_cmc_yaw": 0.0386,
+"thumb_cmc_pitch": 0.1842,
+"index_mcp_roll": 0.0014,
+"index_mcp_pitch": 0.5548,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 8.88
+},
+"index": {
+"handle": 9.03
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 9.68
+},
+"index": {
+"handle": 9.75
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.4,
+"max_dz_mm": 149.5,
+"tilt_deg": 1.2,
+"shake_tilt_deg": 2.2,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 13.49,
+"index": 3.73,
+"middle": 3.35,
+"ring": 3.61,
+"pinky": 5.99,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2743,
+"thumb_cmc_yaw": 1.1918,
+"thumb_cmc_pitch": 0.0511,
+"index_mcp_roll": -0.0034,
+"index_mcp_pitch": 0.6569,
+"middle_mcp_pitch": 0.6627,
+"ring_mcp_roll": 0.0027,
+"ring_mcp_pitch": 0.653,
+"pinky_mcp_roll": 0.0057,
+"pinky_mcp_pitch": 0.9006
+},
+"contact_parts": {
+"thumb": {
+"body": 13.49
+},
+"index": {
+"body": 3.73
+},
+"middle": {
+"body": 3.35
+},
+"ring": {
+"body": 3.61
+},
+"pinky": {
+"body": 5.99
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 11.56
+},
+"index": {
+"body": 3.63
+},
+"middle": {
+"body": 3.45
+},
+"ring": {
+"body": 4.91
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.7,
+"max_dz_mm": 149.7,
+"tilt_deg": 1.1,
+"shake_tilt_deg": 0.6,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.56,
+"index": 4.05,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0808,
+"thumb_cmc_yaw": 1.2594,
+"thumb_cmc_pitch": 0.1691,
+"index_mcp_roll": -0.0016,
+"index_mcp_pitch": 0.5382,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 2.58,
+"handle": 0.98
+},
+"index": {
+"body": 4.05
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 3.66,
+"handle": 0.11
+},
+"index": {
+"body": 3.74
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.9,
+"max_dz_mm": 147.9,
+"tilt_deg": 2.8,
+"shake_tilt_deg": 3.1,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 5.46,
+"index": 0.0,
+"middle": 4.08,
+"ring": 4.82,
+"pinky": 11.67,
+"palm": 7.2
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1414,
+"thumb_cmc_yaw": 1.4907,
+"thumb_cmc_pitch": 0.1206,
+"index_mcp_roll": 0.0014,
+"index_mcp_pitch": 0.5488,
+"middle_mcp_pitch": 0.7014,
+"ring_mcp_roll": 0.0027,
+"ring_mcp_pitch": 0.6293,
+"pinky_mcp_roll": 0.0082,
+"pinky_mcp_pitch": 0.515
+},
+"contact_parts": {
+"palm": {
+"body": 7.2
+},
+"thumb": {
+"body": 5.46
+},
+"middle": {
+"body": 4.08
+},
+"ring": {
+"body": 4.82
+},
+"pinky": {
+"body": 11.67
+}
+},
+"holding_parts": {
+"palm": {
+"body": 0.08
+},
+"thumb": {
+"body": 20.94
+},
+"index": {
+"rim": 4.87
+},
+"middle": {
+"body": 4.81
+},
+"ring": {
+"body": 5.07
+},
+"pinky": {
+"body": 5.81
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "rim_outside",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.3,
+"max_dz_mm": 148.3,
+"tilt_deg": 2.2,
+"shake_tilt_deg": 3.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.18,
+"index": 0.0,
+"middle": 3.7,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2466,
+"thumb_cmc_yaw": 0.5456,
+"thumb_cmc_pitch": 0.1384,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": -0.0,
+"middle_mcp_pitch": 0.5812,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.18
+},
+"middle": {
+"body": 3.7
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.72
+},
+"middle": {
+"body": 4.63
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.5,
+"max_dz_mm": 149.5,
+"tilt_deg": 1.4,
+"shake_tilt_deg": 1.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 8.57,
+"index": 4.34,
+"middle": 4.02,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.6575,
+"thumb_cmc_yaw": 1.1656,
+"thumb_cmc_pitch": 0.1322,
+"index_mcp_roll": 0.0015,
+"index_mcp_pitch": 0.6098,
+"middle_mcp_pitch": 0.6905,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0001,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 8.57
+},
+"index": {
+"body": 4.34
+},
+"middle": {
+"handle": 2.48,
+"body": 1.53
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 7.92
+},
+"index": {
+"body": 3.93
+},
+"middle": {
+"handle": 1.66,
+"body": 3.17
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.9,
+"max_dz_mm": 149.9,
+"tilt_deg": 0.4,
+"shake_tilt_deg": 0.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 15.23,
+"index": 4.11,
+"middle": 4.42,
+"ring": 4.43,
+"pinky": 4.11,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2112,
+"thumb_cmc_yaw": 1.0376,
+"thumb_cmc_pitch": 0.0226,
+"index_mcp_roll": -0.0045,
+"index_mcp_pitch": 0.5188,
+"middle_mcp_pitch": 0.4985,
+"ring_mcp_roll": 0.0007,
+"ring_mcp_pitch": 0.4622,
+"pinky_mcp_roll": 0.0065,
+"pinky_mcp_pitch": 0.5049
+},
+"contact_parts": {
+"thumb": {
+"handle": 15.23
+},
+"index": {
+"body": 4.11
+},
+"middle": {
+"body": 4.42
+},
+"ring": {
+"body": 4.43
+},
+"pinky": {
+"body": 4.11
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 15.7
+},
+"index": {
+"body": 4.01
+},
+"middle": {
+"body": 4.42
+},
+"ring": {
+"body": 4.54
+},
+"pinky": {
+"body": 4.44
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_ti",
+"stored_strict": false,
+"replay_type": "pinch_ti",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 118.2,
+"max_dz_mm": 119.1,
+"tilt_deg": 33.3,
+"shake_tilt_deg": 40.1,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 4.79,
+"index": 3.83,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6603,
+"thumb_cmc_yaw": 0.0707,
+"thumb_cmc_pitch": 0.1499,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 0.6397,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 4.79
+},
+"index": {
+"handle": 3.83
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 7.2
+},
+"index": {
+"handle": 9.38
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 140.2,
+"max_dz_mm": 140.5,
+"tilt_deg": 12.2,
+"shake_tilt_deg": 13.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.78,
+"index": 0.0,
+"middle": 4.53,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.694,
+"thumb_cmc_yaw": 0.2317,
+"thumb_cmc_pitch": 0.2055,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": -0.0,
+"middle_mcp_pitch": 0.6986,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 3.78
+},
+"middle": {
+"handle": 4.53
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 5.72
+},
+"middle": {
+"handle": 7.98
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.9,
+"max_dz_mm": 149.0,
+"tilt_deg": 2.4,
+"shake_tilt_deg": 5.7,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 4.07,
+"index": 9.24,
+"middle": 4.84,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 7.53
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0701,
+"thumb_cmc_yaw": 1.5674,
+"thumb_cmc_pitch": 0.2612,
+"index_mcp_roll": 0.0009,
+"index_mcp_pitch": 1.2548,
+"middle_mcp_pitch": 1.0452,
+"ring_mcp_roll": 0.0005,
+"ring_mcp_pitch": 1.3235,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"palm": {
+"handle": 7.53
+},
+"thumb": {
+"handle": 4.07
+},
+"index": {
+"handle": 9.24
+},
+"middle": {
+"handle": 4.84
+}
+},
+"holding_parts": {
+"palm": {
+"handle": 7.33
+},
+"thumb": {
+"handle": 4.58
+},
+"index": {
+"handle": 9.3
+},
+"middle": {
+"handle": 7.06
+},
+"ring": {
+"handle": 0.21
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb",
+"stored_strict": true,
+"replay_type": "through_thumb",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.6,
+"max_dz_mm": 150.6,
+"tilt_deg": 2.8,
+"shake_tilt_deg": 7.0,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 2.63,
+"index": 7.51,
+"middle": 6.52,
+"ring": 4.55,
+"pinky": 1.53,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3935,
+"thumb_cmc_yaw": 1.5633,
+"thumb_cmc_pitch": 0.0088,
+"index_mcp_roll": 0.0014,
+"index_mcp_pitch": 0.775,
+"middle_mcp_pitch": 0.6203,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3081,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": 1.3018
+},
+"contact_parts": {
+"thumb": {
+"body": 2.63
+},
+"index": {
+"handle": 7.51
+},
+"middle": {
+"body": 6.52
+},
+"ring": {
+"body": 4.55
+},
+"pinky": {
+"body": 1.53
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.5
+},
+"index": {
+"handle": 9.18
+},
+"middle": {
+"body": 10.36
+},
+"ring": {
+"body": 0.14
+},
+"pinky": {
+"body": 0.06
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 156.1,
+"max_dz_mm": 156.1,
+"tilt_deg": 12.0,
+"shake_tilt_deg": 14.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 10.22,
+"index": 5.34,
+"middle": 11.07,
+"ring": 0.0,
+"pinky": 3.05,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6886,
+"thumb_cmc_yaw": 0.0567,
+"thumb_cmc_pitch": 0.1309,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 0.6952,
+"middle_mcp_pitch": 1.059,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": -0.0006
+},
+"contact_parts": {
+"thumb": {
+"handle": 10.22
+},
+"index": {
+"handle": 5.34
+},
+"middle": {
+"handle": 11.07
+},
+"pinky": {
+"body": 3.05
+}
+},
+"holding_parts": {
+"palm": {
+"body": 11.95
+},
+"thumb": {
+"handle": 6.61
+},
+"index": {
+"handle": 6.18
+},
+"middle": {
+"handle": 22.56
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "rim_outside",
+"stored_strict": true,
+"replay_type": "rim_outside",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 144.2,
+"max_dz_mm": 144.3,
+"tilt_deg": 3.6,
+"shake_tilt_deg": 6.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.06,
+"index": 0.0,
+"middle": 4.06,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3008,
+"thumb_cmc_yaw": 0.726,
+"thumb_cmc_pitch": 0.1629,
+"index_mcp_roll": 0.0078,
+"index_mcp_pitch": 1.3253,
+"middle_mcp_pitch": 0.5254,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 4.06
+},
+"middle": {
+"body": 4.06
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 4.46
+},
+"middle": {
+"body": 4.27
+}
+}
+},
+{
+"source": "round1",
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 145.2,
+"max_dz_mm": 145.2,
+"tilt_deg": 2.9,
+"shake_tilt_deg": 3.3,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 6.4,
+"index": 5.37,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0917,
+"thumb_cmc_yaw": 0.6604,
+"thumb_cmc_pitch": 0.146,
+"index_mcp_roll": 0.0008,
+"index_mcp_pitch": 0.517,
+"middle_mcp_pitch": 0.4465,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0003,
+"pinky_mcp_pitch": -0.0001
+},
+"contact_parts": {
+"thumb": {
+"handle": 1.93,
+"body": 4.46
+},
+"index": {
+"body": 5.37
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 2.03,
+"body": 6.53
+},
+"index": {
+"body": 4.39
+},
+"middle": {
+"rim": 3.93
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 154.6,
+"max_dz_mm": 154.6,
+"tilt_deg": 5.1,
+"shake_tilt_deg": 6.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 5.61,
+"index": 5.29,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.4737,
+"thumb_cmc_yaw": 0.1933,
+"thumb_cmc_pitch": 0.2735,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 0.8584,
+"middle_mcp_pitch": -0.0019,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 5.61
+},
+"index": {
+"body": 5.29
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 7.55
+},
+"index": {
+"body": 8.15
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.2,
+"max_dz_mm": 147.2,
+"tilt_deg": 2.2,
+"shake_tilt_deg": 2.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 13.75,
+"index": 6.48,
+"middle": 5.23,
+"ring": 4.51,
+"pinky": 4.34,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0675,
+"thumb_cmc_yaw": 1.008,
+"thumb_cmc_pitch": 0.1164,
+"index_mcp_roll": -0.0017,
+"index_mcp_pitch": 0.5706,
+"middle_mcp_pitch": 0.6447,
+"ring_mcp_roll": -0.0003,
+"ring_mcp_pitch": 0.6394,
+"pinky_mcp_roll": 0.0004,
+"pinky_mcp_pitch": 0.6581
+},
+"contact_parts": {
+"thumb": {
+"body": 13.75
+},
+"index": {
+"body": 6.48
+},
+"middle": {
+"body": 5.23
+},
+"ring": {
+"body": 4.51
+},
+"pinky": {
+"body": 4.34
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 17.42
+},
+"index": {
+"body": 4.18
+},
+"middle": {
+"body": 4.48
+},
+"ring": {
+"body": 4.38
+},
+"pinky": {
+"body": 4.67
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.8,
+"max_dz_mm": 149.8,
+"tilt_deg": 1.2,
+"shake_tilt_deg": 2.5,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 4.36,
+"index": 5.31,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.5253,
+"thumb_cmc_yaw": 0.1292,
+"thumb_cmc_pitch": 0.0634,
+"index_mcp_roll": 0.0013,
+"index_mcp_pitch": 0.3564,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0001,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 4.36
+},
+"index": {
+"body": 5.31
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 6.28
+},
+"index": {
+"body": 6.07
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.6,
+"max_dz_mm": 149.6,
+"tilt_deg": 0.9,
+"shake_tilt_deg": 1.1,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.0,
+"index": 0.0,
+"middle": 4.14,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7552,
+"thumb_cmc_yaw": 0.3802,
+"thumb_cmc_pitch": 0.0814,
+"index_mcp_roll": 0.0001,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.4702,
+"ring_mcp_roll": 0.0003,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0001,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 4.0
+},
+"middle": {
+"body": 4.14
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 3.72
+},
+"middle": {
+"body": 4.14
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.4,
+"max_dz_mm": 150.4,
+"tilt_deg": 0.3,
+"shake_tilt_deg": 0.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 8.7,
+"index": 4.59,
+"middle": 4.59,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7057,
+"thumb_cmc_yaw": 0.5504,
+"thumb_cmc_pitch": 0.0438,
+"index_mcp_roll": -0.0017,
+"index_mcp_pitch": 0.5041,
+"middle_mcp_pitch": 0.6038,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0001,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 8.7
+},
+"index": {
+"body": 4.59
+},
+"middle": {
+"body": 4.59
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 8.93
+},
+"index": {
+"body": 4.98
+},
+"middle": {
+"body": 4.38
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "cap",
+"outcome": "dropped",
+"success": false,
+"shake_ok": null,
+"tilt_ok": false,
+"lift_dz_mm": 13.5,
+"max_dz_mm": 39.1,
+"tilt_deg": 84.3,
+"shake_tilt_deg": null,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 5.65,
+"index": 5.33,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0786,
+"thumb_cmc_yaw": 0.0632,
+"thumb_cmc_pitch": 0.2273,
+"index_mcp_roll": 0.001,
+"index_mcp_pitch": 0.8682,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"cap": 5.65
+},
+"index": {
+"cap": 5.33
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 1.98
+},
+"index": {
+"cap": 1.63
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 143.8,
+"max_dz_mm": 143.9,
+"tilt_deg": 3.7,
+"shake_tilt_deg": 4.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 8.06,
+"index": 7.12,
+"middle": 5.44,
+"ring": 3.91,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0691,
+"thumb_cmc_yaw": 1.0139,
+"thumb_cmc_pitch": 0.1616,
+"index_mcp_roll": -0.005,
+"index_mcp_pitch": 0.5727,
+"middle_mcp_pitch": 0.7067,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.6685,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3236
+},
+"contact_parts": {
+"thumb": {
+"cap": 8.06
+},
+"index": {
+"body": 7.12
+},
+"middle": {
+"cap": 3.64,
+"body": 1.8
+},
+"ring": {
+"cap": 3.91
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 12.17
+},
+"index": {
+"body": 3.94
+},
+"middle": {
+"cap": 3.65
+},
+"ring": {
+"cap": 4.96
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body+cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.9,
+"max_dz_mm": 149.9,
+"tilt_deg": 0.3,
+"shake_tilt_deg": 1.5,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 5.71,
+"index": 6.35,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.6861,
+"thumb_cmc_yaw": 0.4338,
+"thumb_cmc_pitch": 0.1201,
+"index_mcp_roll": 0.0009,
+"index_mcp_pitch": 0.3133,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 5.71
+},
+"index": {
+"cap": 6.35
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 5.96
+},
+"index": {
+"cap": 6.54
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.7,
+"max_dz_mm": 149.7,
+"tilt_deg": 0.3,
+"shake_tilt_deg": 1.7,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.29,
+"index": 0.0,
+"middle": 3.78,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4945,
+"thumb_cmc_yaw": 0.2802,
+"thumb_cmc_pitch": 0.1113,
+"index_mcp_roll": -0.0003,
+"index_mcp_pitch": 1.3001,
+"middle_mcp_pitch": 0.5755,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 3.29
+},
+"middle": {
+"cap": 3.78
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 3.58
+},
+"middle": {
+"cap": 4.07
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.8,
+"max_dz_mm": 147.9,
+"tilt_deg": 0.9,
+"shake_tilt_deg": 5.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 9.16,
+"index": 3.83,
+"middle": 3.99,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3165,
+"thumb_cmc_yaw": 1.5401,
+"thumb_cmc_pitch": 0.1697,
+"index_mcp_roll": 0.0005,
+"index_mcp_pitch": 0.5417,
+"middle_mcp_pitch": 0.5112,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 7.06,
+"body": 2.11
+},
+"index": {
+"cap": 3.83
+},
+"middle": {
+"body": 3.99
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 7.16
+},
+"index": {
+"cap": 4.23
+},
+"middle": {
+"body": 3.56
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body+cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.3,
+"max_dz_mm": 150.3,
+"tilt_deg": 1.7,
+"shake_tilt_deg": 5.7,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 6.2,
+"index": 5.52,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1261,
+"thumb_cmc_yaw": 0.014,
+"thumb_cmc_pitch": 0.1582,
+"index_mcp_roll": 0.0016,
+"index_mcp_pitch": 0.5856,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 6.2
+},
+"index": {
+"cap": 5.52
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 6.19
+},
+"index": {
+"cap": 5.75
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.8,
+"max_dz_mm": 150.8,
+"tilt_deg": 6.3,
+"shake_tilt_deg": 12.2,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 10.62,
+"index": 3.71,
+"middle": 3.82,
+"ring": 3.53,
+"pinky": 3.56,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3909,
+"thumb_cmc_yaw": 0.5459,
+"thumb_cmc_pitch": 0.1509,
+"index_mcp_roll": -0.0018,
+"index_mcp_pitch": 0.5046,
+"middle_mcp_pitch": 0.5195,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.5385,
+"pinky_mcp_roll": 0.0001,
+"pinky_mcp_pitch": 0.5638
+},
+"contact_parts": {
+"thumb": {
+"body": 10.62
+},
+"index": {
+"cap": 3.71
+},
+"middle": {
+"body": 3.82
+},
+"ring": {
+"body": 3.53
+},
+"pinky": {
+"body": 3.56
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 17.98
+},
+"index": {
+"cap": 6.68
+},
+"middle": {
+"body": 5.67
+},
+"ring": {
+"body": 3.9
+},
+"pinky": {
+"body": 3.75
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.0,
+"max_dz_mm": 149.0,
+"tilt_deg": 1.5,
+"shake_tilt_deg": 1.6,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.03,
+"index": 3.7,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1308,
+"thumb_cmc_yaw": 1.1089,
+"thumb_cmc_pitch": 0.162,
+"index_mcp_roll": 0.0007,
+"index_mcp_pitch": 0.5618,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.03
+},
+"index": {
+"body": 3.7
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.46
+},
+"index": {
+"body": 4.42
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.8,
+"max_dz_mm": 149.8,
+"tilt_deg": 1.4,
+"shake_tilt_deg": 1.9,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.17,
+"index": 0.0,
+"middle": 5.02,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.173,
+"thumb_cmc_yaw": 0.7768,
+"thumb_cmc_pitch": 0.1865,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.6448,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 4.17
+},
+"middle": {
+"body": 5.02
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.81
+},
+"middle": {
+"body": 4.69
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.4,
+"max_dz_mm": 150.4,
+"tilt_deg": 0.5,
+"shake_tilt_deg": 1.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 16.18,
+"index": 3.79,
+"middle": 4.18,
+"ring": 4.23,
+"pinky": 4.33,
+"palm": 5.61
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6188,
+"thumb_cmc_yaw": 0.8331,
+"thumb_cmc_pitch": 0.109,
+"index_mcp_roll": -0.003,
+"index_mcp_pitch": 0.4972,
+"middle_mcp_pitch": 0.6053,
+"ring_mcp_roll": 0.0017,
+"ring_mcp_pitch": 0.652,
+"pinky_mcp_roll": 0.0048,
+"pinky_mcp_pitch": 0.7246
+},
+"contact_parts": {
+"palm": {
+"cap": 5.61
+},
+"thumb": {
+"body": 16.18
+},
+"index": {
+"body": 3.79
+},
+"middle": {
+"body": 4.18
+},
+"ring": {
+"body": 4.23
+},
+"pinky": {
+"body": 4.33
+}
+},
+"holding_parts": {
+"palm": {
+"cap": 2.19
+},
+"thumb": {
+"body": 20.11
+},
+"index": {
+"body": 3.7
+},
+"middle": {
+"body": 5.74
+},
+"ring": {
+"body": 4.63
+},
+"pinky": {
+"body": 6.42
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.8,
+"max_dz_mm": 149.8,
+"tilt_deg": 0.5,
+"shake_tilt_deg": 0.5,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 8.29,
+"index": 4.41,
+"middle": 5.04,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1873,
+"thumb_cmc_yaw": 1.3529,
+"thumb_cmc_pitch": 0.1863,
+"index_mcp_roll": -0.0041,
+"index_mcp_pitch": 0.6303,
+"middle_mcp_pitch": 0.5947,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 8.29
+},
+"index": {
+"body": 4.41
+},
+"middle": {
+"body": 5.04
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 8.38
+},
+"index": {
+"body": 4.37
+},
+"middle": {
+"body": 3.81
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.3,
+"max_dz_mm": 149.3,
+"tilt_deg": 0.9,
+"shake_tilt_deg": 2.0,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.29,
+"index": 1.71,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.1379,
+"thumb_cmc_yaw": 0.1814,
+"thumb_cmc_pitch": 0.1949,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3201,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 2.29
+},
+"index": {
+"cap": 1.71
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 2.93
+},
+"index": {
+"cap": 2.86
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 151.2,
+"max_dz_mm": 151.2,
+"tilt_deg": 3.2,
+"shake_tilt_deg": 4.0,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 10.91,
+"index": 4.51,
+"middle": 4.23,
+"ring": 4.46,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.1339,
+"thumb_cmc_yaw": 1.3146,
+"thumb_cmc_pitch": 0.1176,
+"index_mcp_roll": 0.0004,
+"index_mcp_pitch": 0.6028,
+"middle_mcp_pitch": 0.7118,
+"ring_mcp_roll": 0.0011,
+"ring_mcp_pitch": 0.6693,
+"pinky_mcp_roll": -0.0002,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"thumb": {
+"cap": 10.91
+},
+"index": {
+"body": 4.51
+},
+"middle": {
+"cap": 2.98,
+"body": 1.25
+},
+"ring": {
+"cap": 4.46
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 14.55
+},
+"index": {
+"body": 4.66
+},
+"middle": {
+"cap": 3.95
+},
+"ring": {
+"cap": 6.66
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.4,
+"max_dz_mm": 149.4,
+"tilt_deg": 1.2,
+"shake_tilt_deg": 1.8,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.41,
+"index": 4.94,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2422,
+"thumb_cmc_yaw": 0.668,
+"thumb_cmc_pitch": 0.1544,
+"index_mcp_roll": -0.0013,
+"index_mcp_pitch": 0.5741,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 3.41
+},
+"index": {
+"cap": 1.67,
+"body": 3.27
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 4.16
+},
+"index": {
+"cap": 4.54
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 150.1,
+"max_dz_mm": 150.1,
+"tilt_deg": 7.2,
+"shake_tilt_deg": 9.6,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 2.71,
+"index": 0.0,
+"middle": 4.28,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6776,
+"thumb_cmc_yaw": 0.2424,
+"thumb_cmc_pitch": 0.0924,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.5245,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"cap": 2.71
+},
+"middle": {
+"cap": 0.57,
+"body": 3.71
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 4.54
+},
+"middle": {
+"cap": 4.8
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 146.2,
+"max_dz_mm": 146.2,
+"tilt_deg": 3.9,
+"shake_tilt_deg": 6.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 12.33,
+"index": 5.42,
+"middle": 5.12,
+"ring": 7.3,
+"pinky": 7.66,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4451,
+"thumb_cmc_yaw": 1.0127,
+"thumb_cmc_pitch": 0.1694,
+"index_mcp_roll": -0.0024,
+"index_mcp_pitch": 0.7103,
+"middle_mcp_pitch": 0.7193,
+"ring_mcp_roll": -0.0002,
+"ring_mcp_pitch": 0.628,
+"pinky_mcp_roll": 0.0183,
+"pinky_mcp_pitch": 0.576
+},
+"contact_parts": {
+"thumb": {
+"body": 12.33
+},
+"index": {
+"body": 5.42
+},
+"middle": {
+"body": 5.12
+},
+"ring": {
+"cap": 7.3
+},
+"pinky": {
+"cap": 7.66
+}
+},
+"holding_parts": {
+"palm": {
+"body": 18.99
+},
+"thumb": {
+"body": 13.35
+},
+"index": {
+"body": 5.55
+},
+"middle": {
+"body": 4.88
+},
+"ring": {
+"cap": 7.76
+},
+"pinky": {
+"cap": 7.2
+}
+}
+},
+{
+"source": "round1",
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "body+cap",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.2,
+"max_dz_mm": 149.2,
+"tilt_deg": 3.2,
+"shake_tilt_deg": 4.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 9.35,
+"index": 3.51,
+"middle": 3.79,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2375,
+"thumb_cmc_yaw": 0.6678,
+"thumb_cmc_pitch": 0.1627,
+"index_mcp_roll": -0.0008,
+"index_mcp_pitch": 0.5837,
+"middle_mcp_pitch": 0.6104,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"cap": 5.86,
+"body": 3.49
+},
+"index": {
+"cap": 3.51
+},
+"middle": {
+"body": 3.79
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 5.9,
+"body": 5.63
+},
+"index": {
+"cap": 4.23
+},
+"middle": {
+"body": 4.24
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"stored_strict": false,
+"replay_type": "hook1",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 112.0,
+"max_dz_mm": 125.6,
+"tilt_deg": 65.4,
+"shake_tilt_deg": 66.3,
+"fingers_in_contact": [
+"index"
+],
+"fingers_holding": [
+"index"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 1.56,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0001,
+"thumb_cmc_yaw": -0.0002,
+"thumb_cmc_pitch": -0.0,
+"index_mcp_roll": 0.0002,
+"index_mcp_pitch": 0.8217,
+"middle_mcp_pitch": 0.0002,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0001
+},
+"contact_parts": {
+"index": {
+"handle": 1.56
+}
+},
+"holding_parts": {
+"index": {
+"handle": 5.66
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"stored_strict": false,
+"replay_type": "hook2",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 118.4,
+"max_dz_mm": 120.8,
+"tilt_deg": 68.1,
+"shake_tilt_deg": 65.8,
+"fingers_in_contact": [
+"index"
+],
+"fingers_holding": [
+"index",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 3.0,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0002,
+"thumb_cmc_yaw": -0.0002,
+"thumb_cmc_pitch": -0.0,
+"index_mcp_roll": 0.0008,
+"index_mcp_pitch": 0.759,
+"middle_mcp_pitch": 0.7741,
+"ring_mcp_roll": 0.0004,
+"ring_mcp_pitch": 1.2998,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0001
+},
+"contact_parts": {
+"index": {
+"handle": 3.0
+}
+},
+"holding_parts": {
+"index": {
+"handle": 6.46
+},
+"pinky": {
+"body": 0.93
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "handle+lid",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 137.9,
+"max_dz_mm": 138.2,
+"tilt_deg": 11.9,
+"shake_tilt_deg": 32.3,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 9.41,
+"index": 0.0,
+"middle": 5.92,
+"ring": 6.46,
+"pinky": 8.6,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7613,
+"thumb_cmc_yaw": 0.2804,
+"thumb_cmc_pitch": 0.1946,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3235,
+"middle_mcp_pitch": 0.6873,
+"ring_mcp_roll": 0.0099,
+"ring_mcp_pitch": 0.842,
+"pinky_mcp_roll": -0.001,
+"pinky_mcp_pitch": 0.9206
+},
+"contact_parts": {
+"thumb": {
+"handle": 9.41
+},
+"middle": {
+"handle": 5.92
+},
+"ring": {
+"handle": 6.46
+},
+"pinky": {
+"lid": 8.6
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 9.5
+},
+"middle": {
+"handle": 6.56
+},
+"ring": {
+"handle": 12.98
+},
+"pinky": {
+"lid": 14.5,
+"handle": 5.58
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 119.9,
+"max_dz_mm": 120.1,
+"tilt_deg": 21.8,
+"shake_tilt_deg": 24.4,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.46,
+"index": 0.0,
+"middle": 5.02,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7187,
+"thumb_cmc_yaw": 0.0465,
+"thumb_cmc_pitch": 0.1837,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": -0.0,
+"middle_mcp_pitch": 0.6437,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 3.46
+},
+"middle": {
+"handle": 5.02
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 13.9
+},
+"middle": {
+"handle": 20.49
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 142.9,
+"max_dz_mm": 145.0,
+"tilt_deg": 3.9,
+"shake_tilt_deg": 9.1,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 2.56,
+"index": 10.45,
+"middle": 5.05,
+"ring": 7.83,
+"pinky": 0.0,
+"palm": 7.62
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6416,
+"thumb_cmc_yaw": 0.1792,
+"thumb_cmc_pitch": 0.3014,
+"index_mcp_roll": -0.0026,
+"index_mcp_pitch": 1.2053,
+"middle_mcp_pitch": 0.9368,
+"ring_mcp_roll": 0.0059,
+"ring_mcp_pitch": 0.9303,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"palm": {
+"handle": 7.62
+},
+"thumb": {
+"lid": 0.49,
+"handle": 2.07
+},
+"index": {
+"handle": 10.45
+},
+"middle": {
+"lid": 1.68,
+"handle": 3.37
+},
+"ring": {
+"lid": 6.91,
+"handle": 0.92
+}
+},
+"holding_parts": {
+"palm": {
+"handle": 31.53
+},
+"thumb": {
+"handle": 2.98
+},
+"index": {
+"handle": 22.67
+},
+"middle": {
+"handle": 6.35
+},
+"ring": {
+"lid": 2.81,
+"handle": 2.93
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb",
+"stored_strict": true,
+"replay_type": "through_thumb",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 136.5,
+"max_dz_mm": 137.4,
+"tilt_deg": 13.5,
+"shake_tilt_deg": 19.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 3.19,
+"index": 7.62,
+"middle": 6.28,
+"ring": 13.8,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3993,
+"thumb_cmc_yaw": 1.5631,
+"thumb_cmc_pitch": 0.3461,
+"index_mcp_roll": -0.0025,
+"index_mcp_pitch": 0.9043,
+"middle_mcp_pitch": 0.8625,
+"ring_mcp_roll": -0.0003,
+"ring_mcp_pitch": 1.3114,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 3.19
+},
+"index": {
+"handle": 7.62
+},
+"middle": {
+"handle": 6.28
+},
+"ring": {
+"handle": 13.8
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 2.49
+},
+"index": {
+"handle": 6.39
+},
+"middle": {
+"handle": 42.59
+},
+"ring": {
+"handle": 46.85
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb_top",
+"stored_strict": true,
+"replay_type": "through_thumb_top",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 129.6,
+"max_dz_mm": 129.6,
+"tilt_deg": 16.1,
+"shake_tilt_deg": 29.9,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"ring"
+],
+"finger_forces_N": {
+"thumb": 2.82,
+"index": 8.45,
+"middle": 2.02,
+"ring": 7.5,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3999,
+"thumb_cmc_yaw": 1.5642,
+"thumb_cmc_pitch": 0.3494,
+"index_mcp_roll": 0.0008,
+"index_mcp_pitch": 0.8716,
+"middle_mcp_pitch": -0.0005,
+"ring_mcp_roll": -0.0006,
+"ring_mcp_pitch": 1.3067,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.82
+},
+"index": {
+"handle": 8.45
+},
+"middle": {
+"body": 2.02
+},
+"ring": {
+"handle": 7.5
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 6.99
+},
+"index": {
+"handle": 13.01
+},
+"ring": {
+"handle": 8.46
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 114.3,
+"max_dz_mm": 114.5,
+"tilt_deg": 25.2,
+"shake_tilt_deg": 33.5,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 5.89,
+"index": 3.96,
+"middle": 5.46,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7087,
+"thumb_cmc_yaw": 0.0497,
+"thumb_cmc_pitch": 0.1326,
+"index_mcp_roll": -0.001,
+"index_mcp_pitch": 0.6292,
+"middle_mcp_pitch": 0.7665,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 5.89
+},
+"index": {
+"handle": 3.96
+},
+"middle": {
+"handle": 5.46
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 15.17
+},
+"index": {
+"handle": 6.7
+},
+"middle": {
+"handle": 14.45
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+lid",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 145.3,
+"max_dz_mm": 145.3,
+"tilt_deg": 5.0,
+"shake_tilt_deg": 10.9,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 7.38,
+"index": 10.99,
+"middle": 6.79,
+"ring": 5.34,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7627,
+"thumb_cmc_yaw": 0.2548,
+"thumb_cmc_pitch": 0.3423,
+"index_mcp_roll": 0.0021,
+"index_mcp_pitch": 1.0206,
+"middle_mcp_pitch": 1.031,
+"ring_mcp_roll": 0.0049,
+"ring_mcp_pitch": 1.0557,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"thumb": {
+"handle": 7.38
+},
+"index": {
+"body": 10.99
+},
+"middle": {
+"lid": 6.79
+},
+"ring": {
+"handle": 5.34
+}
+},
+"holding_parts": {
+"palm": {
+"lid": 33.18
+},
+"thumb": {
+"handle": 5.08
+},
+"index": {
+"body": 17.78
+},
+"middle": {
+"lid": 7.57
+},
+"ring": {
+"handle": 5.14
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "tripod",
+"stored_strict": false,
+"replay_type": "tripod",
+"replay_part": "handle+lid",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 131.1,
+"max_dz_mm": 131.1,
+"tilt_deg": 50.8,
+"shake_tilt_deg": 55.4,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.98,
+"index": 5.14,
+"middle": 4.33,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6146,
+"thumb_cmc_yaw": 0.08,
+"thumb_cmc_pitch": 0.179,
+"index_mcp_roll": 0.0015,
+"index_mcp_pitch": 0.6204,
+"middle_mcp_pitch": 0.6481,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 4.98
+},
+"index": {
+"lid": 0.7,
+"handle": 4.45
+},
+"middle": {
+"handle": 4.33
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 7.24
+},
+"index": {
+"lid": 7.58,
+"handle": 6.41
+},
+"middle": {
+"body": 1.17,
+"handle": 3.97
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "spout",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 149.7,
+"max_dz_mm": 149.7,
+"tilt_deg": 0.9,
+"shake_tilt_deg": 4.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 10.52,
+"index": 5.44,
+"middle": 0.0,
+"ring": 5.23,
+"pinky": 6.5,
+"palm": 11.64
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4962,
+"thumb_cmc_yaw": 0.4644,
+"thumb_cmc_pitch": 0.3743,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 1.1424,
+"middle_mcp_pitch": 1.3235,
+"ring_mcp_roll": 0.0003,
+"ring_mcp_pitch": 1.0982,
+"pinky_mcp_roll": -0.0002,
+"pinky_mcp_pitch": 1.0233
+},
+"contact_parts": {
+"palm": {
+"spout": 11.64
+},
+"thumb": {
+"spout": 10.52
+},
+"index": {
+"spout": 5.44
+},
+"ring": {
+"spout": 5.23
+},
+"pinky": {
+"spout": 6.5
+}
+},
+"holding_parts": {
+"palm": {
+"spout": 7.2
+},
+"thumb": {
+"spout": 16.94
+},
+"index": {
+"spout": 5.4
+},
+"ring": {
+"spout": 9.65
+},
+"pinky": {
+"spout": 8.29
+}
+}
+},
+{
+"source": "round1",
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "spout",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 117.9,
+"max_dz_mm": 118.3,
+"tilt_deg": 21.2,
+"shake_tilt_deg": 29.0,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 5.22,
+"index": 3.41,
+"middle": 4.65,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2537,
+"thumb_cmc_yaw": 1.4808,
+"thumb_cmc_pitch": 0.227,
+"index_mcp_roll": -0.0023,
+"index_mcp_pitch": 0.6733,
+"middle_mcp_pitch": 0.7355,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"spout": 5.22
+},
+"index": {
+"spout": 3.41
+},
+"middle": {
+"spout": 4.65
+}
+},
+"holding_parts": {
+"thumb": {
+"spout": 15.93
+},
+"index": {
+"spout": 10.73
+},
+"middle": {
+"spout": 5.3
+}
+}
+},
+{
+"source": "round2",
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 154.7,
+"max_dz_mm": 154.7,
+"tilt_deg": 10.7,
+"shake_tilt_deg": 12.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.29,
+"index": 3.79,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0965,
+"thumb_cmc_yaw": 0.1299,
+"thumb_cmc_pitch": 0.2798,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 0.5885,
+"middle_mcp_pitch": 0.0001,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0001,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0001
+},
+"contact_parts": {
+"thumb": {
+"body": 2.29
+},
+"index": {
+"body": 3.79
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.58
+},
+"index": {
+"body": 6.12
+}
+}
+},
+{
+"source": "round2",
+"object": "bottle",
+"placement": "lying",
+"part": "cap",
+"type": "power",
+"stored_strict": false,
+"replay_type": "power",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 130.5,
+"max_dz_mm": 138.8,
+"tilt_deg": 4.9,
+"shake_tilt_deg": 18.0,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 7.65,
+"index": 4.84,
+"middle": 6.46,
+"ring": 5.06,
+"pinky": 5.64,
+"palm": 14.94
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2161,
+"thumb_cmc_yaw": 1.4791,
+"thumb_cmc_pitch": 0.3475,
+"index_mcp_roll": 0.0001,
+"index_mcp_pitch": 1.0128,
+"middle_mcp_pitch": 1.0989,
+"ring_mcp_roll": -0.0003,
+"ring_mcp_pitch": 1.058,
+"pinky_mcp_roll": 0.0011,
+"pinky_mcp_pitch": 1.1119
+},
+"contact_parts": {
+"palm": {
+"cap": 14.94
+},
+"thumb": {
+"neck": 3.39,
+"cap": 4.26
+},
+"index": {
+"body": 4.84
+},
+"middle": {
+"cap": 6.46
+},
+"ring": {
+"cap": 5.06
+},
+"pinky": {
+"cap": 5.64
+}
+},
+"holding_parts": {
+"palm": {
+"cap": 14.22
+},
+"thumb": {
+"cap": 6.83
+},
+"index": {
+"body": 5.47
+},
+"middle": {
+"cap": 4.85
+},
+"ring": {
+"cap": 4.55
+},
+"pinky": {
+"cap": 7.31
+}
+}
+},
+{
+"source": "round2",
+"object": "bottle",
+"placement": "lying",
+"part": "neck",
+"type": "multi_tip",
+"stored_strict": false,
+"replay_type": "multi_tip",
+"replay_part": "body+neck",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 146.6,
+"max_dz_mm": 146.7,
+"tilt_deg": 2.4,
+"shake_tilt_deg": 55.6,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 16.21,
+"index": 0.0,
+"middle": 5.65,
+"ring": 6.98,
+"pinky": 4.54,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3373,
+"thumb_cmc_yaw": 1.0754,
+"thumb_cmc_pitch": 0.0391,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3235,
+"middle_mcp_pitch": 0.8417,
+"ring_mcp_roll": 0.0023,
+"ring_mcp_pitch": 0.7807,
+"pinky_mcp_roll": 0.002,
+"pinky_mcp_pitch": 0.725
+},
+"contact_parts": {
+"thumb": {
+"body": 16.21
+},
+"middle": {
+"body": 5.65
+},
+"ring": {
+"neck": 6.98
+},
+"pinky": {
+"cap": 4.54
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 18.96
+},
+"middle": {
+"body": 5.7
+},
+"ring": {
+"neck": 9.19
+},
+"pinky": {
+"cap": 4.74
+}
+}
+},
+{
+"source": "round2",
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "lateral",
+"stored_strict": false,
+"replay_type": "lateral",
+"replay_part": "cap",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 148.4,
+"max_dz_mm": 148.5,
+"tilt_deg": 0.5,
+"shake_tilt_deg": 3.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.28,
+"index": 1.67,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2213,
+"thumb_cmc_yaw": 0.1625,
+"thumb_cmc_pitch": 0.3485,
+"index_mcp_roll": 0.0001,
+"index_mcp_pitch": 1.3255,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"cap": 2.28
+},
+"index": {
+"neck": 1.67
+}
+},
+"holding_parts": {
+"thumb": {
+"cap": 2.43
+},
+"index": {
+"cap": 4.32
+}
+}
+},
+{
+"source": "round2",
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "tripod",
+"stored_strict": false,
+"replay_type": "tripod",
+"replay_part": "body+cap+neck",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 149.8,
+"max_dz_mm": 149.9,
+"tilt_deg": 19.5,
+"shake_tilt_deg": 89.2,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 6.55,
+"index": 5.12,
+"middle": 4.73,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3925,
+"thumb_cmc_yaw": 1.1352,
+"thumb_cmc_pitch": 0.1221,
+"index_mcp_roll": -0.0004,
+"index_mcp_pitch": 0.6121,
+"middle_mcp_pitch": 0.6792,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"body": 6.55
+},
+"index": {
+"neck": 5.12
+},
+"middle": {
+"cap": 1.91,
+"neck": 2.82
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 8.28
+},
+"index": {
+"neck": 5.34
+},
+"middle": {
+"cap": 4.27
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 144.2,
+"max_dz_mm": 144.4,
+"tilt_deg": 6.5,
+"shake_tilt_deg": 12.5,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.92,
+"index": 0.0,
+"middle": 4.92,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7179,
+"thumb_cmc_yaw": 0.0466,
+"thumb_cmc_pitch": 0.1999,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": -0.0,
+"middle_mcp_pitch": 0.6963,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.92
+},
+"middle": {
+"body": 4.92
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 4.06
+},
+"middle": {
+"rim": 1.65,
+"body": 4.95
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 152.9,
+"max_dz_mm": 152.9,
+"tilt_deg": 27.4,
+"shake_tilt_deg": 29.7,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 17.07,
+"index": 4.62,
+"middle": 7.01,
+"ring": 9.03,
+"pinky": 4.65,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.3457,
+"thumb_cmc_yaw": 0.5777,
+"thumb_cmc_pitch": 0.1252,
+"index_mcp_roll": -0.0079,
+"index_mcp_pitch": 0.5891,
+"middle_mcp_pitch": 0.5247,
+"ring_mcp_roll": 0.0116,
+"ring_mcp_pitch": 0.86,
+"pinky_mcp_roll": -0.0009,
+"pinky_mcp_pitch": 0.8068
+},
+"contact_parts": {
+"thumb": {
+"body": 17.07
+},
+"index": {
+"body": 4.62
+},
+"middle": {
+"rim": 7.01
+},
+"ring": {
+"rim": 9.03
+},
+"pinky": {
+"rim": 4.65
+}
+},
+"holding_parts": {
+"palm": {
+"rim": 5.88
+},
+"thumb": {
+"body": 11.53
+},
+"middle": {
+"body": 5.21
+},
+"ring": {
+"rim": 16.11,
+"body": 14.49
+},
+"pinky": {
+"body": 7.89
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_ti",
+"stored_strict": false,
+"replay_type": "pinch_ti",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 139.3,
+"max_dz_mm": 139.3,
+"tilt_deg": 55.0,
+"shake_tilt_deg": 59.7,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.81,
+"index": 4.22,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6646,
+"thumb_cmc_yaw": 0.0695,
+"thumb_cmc_pitch": 0.1421,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 0.6416,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.81
+},
+"index": {
+"handle": 3.72,
+"body": 0.5
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 8.46
+},
+"index": {
+"handle": 10.79
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 155.0,
+"max_dz_mm": 155.0,
+"tilt_deg": 7.6,
+"shake_tilt_deg": 12.1,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 5.76,
+"index": 0.0,
+"middle": 4.69,
+"ring": 9.16,
+"pinky": 11.6,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.1434,
+"thumb_cmc_yaw": 1.0918,
+"thumb_cmc_pitch": 0.1208,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 1.3235,
+"middle_mcp_pitch": 0.6763,
+"ring_mcp_roll": 0.0005,
+"ring_mcp_pitch": 1.078,
+"pinky_mcp_roll": -0.0015,
+"pinky_mcp_pitch": 0.5393
+},
+"contact_parts": {
+"thumb": {
+"handle": 5.76
+},
+"middle": {
+"rim": 4.69
+},
+"ring": {
+"body": 9.16
+},
+"pinky": {
+"rim": 11.6
+}
+},
+"holding_parts": {
+"palm": {
+"rim": 2.8
+},
+"thumb": {
+"handle": 5.72
+},
+"middle": {
+"rim": 2.03,
+"handle": 3.53
+},
+"ring": {
+"body": 6.72
+},
+"pinky": {
+"body": 5.01
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 140.0,
+"max_dz_mm": 140.1,
+"tilt_deg": 14.6,
+"shake_tilt_deg": 15.5,
+"fingers_in_contact": [
+"thumb",
+"middle",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 4.01,
+"index": 0.0,
+"middle": 5.52,
+"ring": 0.0,
+"pinky": 0.75,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7131,
+"thumb_cmc_yaw": 0.0427,
+"thumb_cmc_pitch": 0.1872,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.3,
+"middle_mcp_pitch": 0.7563,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.2999
+},
+"contact_parts": {
+"thumb": {
+"body": 4.01
+},
+"middle": {
+"rim": 4.5,
+"body": 1.02
+},
+"pinky": {
+"body": 0.75
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 3.6
+},
+"middle": {
+"rim": 2.37,
+"body": 3.03
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 140.9,
+"max_dz_mm": 141.0,
+"tilt_deg": 6.5,
+"shake_tilt_deg": 11.1,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 6.12,
+"index": 4.96,
+"middle": 6.6,
+"ring": 9.71,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0723,
+"thumb_cmc_yaw": 1.5507,
+"thumb_cmc_pitch": 0.1592,
+"index_mcp_roll": 0.0005,
+"index_mcp_pitch": 1.156,
+"middle_mcp_pitch": 1.0757,
+"ring_mcp_roll": 0.01,
+"ring_mcp_pitch": 0.8067,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"thumb": {
+"body": 6.12
+},
+"index": {
+"body": 4.96
+},
+"middle": {
+"rim": 6.6
+},
+"ring": {
+"rim": 9.71
+}
+},
+"holding_parts": {
+"palm": {
+"rim": 15.12
+},
+"thumb": {
+"body": 5.83
+},
+"index": {
+"body": 5.06
+},
+"middle": {
+"rim": 10.93
+},
+"ring": {
+"rim": 4.48
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"stored_strict": false,
+"replay_type": "hook1",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 136.4,
+"max_dz_mm": 142.4,
+"tilt_deg": 76.4,
+"shake_tilt_deg": 62.1,
+"fingers_in_contact": [],
+"fingers_holding": [
+"index"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 0.0,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0004,
+"thumb_cmc_yaw": -0.0003,
+"thumb_cmc_pitch": 0.0002,
+"index_mcp_roll": -0.0001,
+"index_mcp_pitch": 0.847,
+"middle_mcp_pitch": 0.0001,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.0001,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {},
+"holding_parts": {
+"index": {
+"handle": 2.75
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"stored_strict": false,
+"replay_type": "hook2",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": false,
+"lift_dz_mm": 126.6,
+"max_dz_mm": 126.6,
+"tilt_deg": 51.7,
+"shake_tilt_deg": 131.6,
+"fingers_in_contact": [
+"index"
+],
+"fingers_holding": [
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 0.39,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0002,
+"thumb_cmc_yaw": -0.0003,
+"thumb_cmc_pitch": -0.0,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 0.8266,
+"middle_mcp_pitch": 0.8291,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0077,
+"pinky_mcp_pitch": 1.2544
+},
+"contact_parts": {
+"index": {
+"handle": 0.39
+}
+},
+"holding_parts": {
+"index": {
+"handle": 3.25
+},
+"middle": {
+"body": 1.31
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"stored_strict": false,
+"replay_type": "lateral",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 113.4,
+"max_dz_mm": 113.4,
+"tilt_deg": 49.2,
+"shake_tilt_deg": 52.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.61,
+"index": 1.97,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.2379,
+"thumb_cmc_yaw": 0.5549,
+"thumb_cmc_pitch": 0.4517,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 1.317,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.61
+},
+"index": {
+"handle": 1.97
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 6.98
+},
+"index": {
+"handle": 5.06
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 153.9,
+"max_dz_mm": 153.9,
+"tilt_deg": 10.1,
+"shake_tilt_deg": 18.2,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 2.9,
+"index": 5.49,
+"middle": 7.57,
+"ring": 5.61,
+"pinky": 0.0,
+"palm": 20.99
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.0815,
+"thumb_cmc_yaw": 1.5538,
+"thumb_cmc_pitch": 0.2525,
+"index_mcp_roll": 0.0008,
+"index_mcp_pitch": 0.8242,
+"middle_mcp_pitch": 1.1105,
+"ring_mcp_roll": 0.0046,
+"ring_mcp_pitch": 0.801,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3235
+},
+"contact_parts": {
+"palm": {
+"rim": 20.99
+},
+"thumb": {
+"handle": 2.9
+},
+"index": {
+"body": 5.49
+},
+"middle": {
+"handle": 7.57
+},
+"ring": {
+"handle": 5.61
+}
+},
+"holding_parts": {
+"palm": {
+"rim": 7.7
+},
+"thumb": {
+"handle": 6.45
+},
+"index": {
+"body": 8.73
+},
+"middle": {
+"handle": 11.14
+},
+"ring": {
+"handle": 4.84
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb_top",
+"stored_strict": true,
+"replay_type": "through_thumb_top",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.8,
+"max_dz_mm": 148.0,
+"tilt_deg": 16.3,
+"shake_tilt_deg": 25.6,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 3.24,
+"index": 11.22,
+"middle": 7.27,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.3985,
+"thumb_cmc_yaw": 1.5656,
+"thumb_cmc_pitch": 0.3545,
+"index_mcp_roll": 0.0011,
+"index_mcp_pitch": 0.7224,
+"middle_mcp_pitch": 1.3084,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"handle": 3.24
+},
+"index": {
+"body": 2.48,
+"handle": 8.74
+},
+"middle": {
+"handle": 7.27
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 2.91
+},
+"index": {
+"body": 1.08,
+"handle": 9.9
+},
+"middle": {
+"handle": 8.42
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "pinch_ti",
+"stored_strict": false,
+"replay_type": "pinch_ti",
+"replay_part": "body+handle+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 146.5,
+"max_dz_mm": 146.5,
+"tilt_deg": 1.1,
+"shake_tilt_deg": 90.3,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 4.75,
+"index": 4.61,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2518,
+"thumb_cmc_yaw": 0.3167,
+"thumb_cmc_pitch": 0.21,
+"index_mcp_roll": -0.0017,
+"index_mcp_pitch": 0.2768,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0001,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 0.91,
+"rim": 3.84
+},
+"index": {
+"body": 3.45,
+"rim": 1.16
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 2.29,
+"rim": 3.57
+},
+"index": {
+"body": 3.63,
+"rim": 1.84
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "tripod",
+"stored_strict": false,
+"replay_type": "tripod",
+"replay_part": "rim",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": true,
+"lift_dz_mm": 126.5,
+"max_dz_mm": 126.5,
+"tilt_deg": 27.3,
+"shake_tilt_deg": 13.5,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 3.87,
+"index": 4.93,
+"middle": 10.84,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.7198,
+"thumb_cmc_yaw": 0.0468,
+"thumb_cmc_pitch": 0.1918,
+"index_mcp_roll": 0.0007,
+"index_mcp_pitch": 0.5855,
+"middle_mcp_pitch": 0.4803,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 3.87
+},
+"index": {
+"rim": 4.93
+},
+"middle": {
+"rim": 10.84
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 5.03
+},
+"middle": {
+"rim": 8.08
+},
+"pinky": {
+"handle": 1.33
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "pinch_tm",
+"stored_strict": true,
+"replay_type": "pinch_tm",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.7,
+"max_dz_mm": 148.7,
+"tilt_deg": 1.4,
+"shake_tilt_deg": 3.4,
+"fingers_in_contact": [
+"thumb",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"middle"
+],
+"finger_forces_N": {
+"thumb": 2.96,
+"index": 0.0,
+"middle": 4.7,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.479,
+"thumb_cmc_yaw": 0.5267,
+"thumb_cmc_pitch": 0.1104,
+"index_mcp_roll": -0.0,
+"index_mcp_pitch": 0.0,
+"middle_mcp_pitch": 0.5363,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 1.3,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 2.96
+},
+"middle": {
+"body": 4.7
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 1.14,
+"body": 2.81
+},
+"middle": {
+"body": 3.77
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "lateral",
+"stored_strict": true,
+"replay_type": "lateral",
+"replay_part": "body+handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 148.1,
+"max_dz_mm": 148.1,
+"tilt_deg": 7.5,
+"shake_tilt_deg": 8.2,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.88,
+"index": 2.99,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.7427,
+"thumb_cmc_yaw": 0.0306,
+"thumb_cmc_pitch": 0.2673,
+"index_mcp_roll": -0.002,
+"index_mcp_pitch": 0.7396,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"body": 2.88
+},
+"index": {
+"handle": 2.99
+}
+},
+"holding_parts": {
+"thumb": {
+"body": 5.59
+},
+"index": {
+"handle": 6.55
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body+handle+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.2,
+"max_dz_mm": 147.2,
+"tilt_deg": 3.8,
+"shake_tilt_deg": 5.0,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 3.72,
+"index": 12.62,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.524,
+"thumb_cmc_yaw": 0.3061,
+"thumb_cmc_pitch": 0.1227,
+"index_mcp_roll": 0.001,
+"index_mcp_pitch": 1.1483,
+"middle_mcp_pitch": 1.3,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 3.72
+},
+"index": {
+"body": 4.68,
+"handle": 7.94
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 4.66
+},
+"index": {
+"body": 5.75,
+"handle": 9.79
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb_top",
+"stored_strict": false,
+"replay_type": "through_thumb_top",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 120.6,
+"max_dz_mm": 120.6,
+"tilt_deg": 36.7,
+"shake_tilt_deg": 51.6,
+"fingers_in_contact": [
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 21.16,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": -0.4001,
+"thumb_cmc_yaw": 1.57,
+"thumb_cmc_pitch": 0.4688,
+"index_mcp_roll": 0.0011,
+"index_mcp_pitch": 0.4131,
+"middle_mcp_pitch": 0.0,
+"ring_mcp_roll": 0.0,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 0.0
+},
+"contact_parts": {
+"index": {
+"body": 4.65,
+"handle": 16.51
+}
+},
+"holding_parts": {
+"thumb": {
+"handle": 6.38
+},
+"index": {
+"handle": 16.53
+}
+}
+},
+{
+"source": "round2",
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "pinch_ti",
+"stored_strict": true,
+"replay_type": "pinch_ti",
+"replay_part": "body+handle+rim",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 143.5,
+"max_dz_mm": 143.7,
+"tilt_deg": 12.8,
+"shake_tilt_deg": 16.0,
+"fingers_in_contact": [
+"thumb",
+"index"
+],
+"fingers_holding": [
+"thumb",
+"index"
+],
+"finger_forces_N": {
+"thumb": 2.66,
+"index": 7.31,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.4801,
+"thumb_cmc_yaw": 0.2776,
+"thumb_cmc_pitch": 0.092,
+"index_mcp_roll": 0.0,
+"index_mcp_pitch": 0.9933,
+"middle_mcp_pitch": -0.0,
+"ring_mcp_roll": 0.0004,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": 0.0004,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"rim": 2.66
+},
+"index": {
+"body": 2.21,
+"handle": 5.11
+}
+},
+"holding_parts": {
+"thumb": {
+"rim": 4.91
+},
+"index": {
+"body": 4.99,
+"handle": 9.64
+}
+}
+},
+{
+"source": "round2",
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "power",
+"stored_strict": true,
+"replay_type": "power",
+"replay_part": "body",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 147.5,
+"max_dz_mm": 148.0,
+"tilt_deg": 8.1,
+"shake_tilt_deg": 12.8,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"palm"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 12.41,
+"index": 3.82,
+"middle": 3.55,
+"ring": 4.02,
+"pinky": 0.0,
+"palm": 0.85
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2198,
+"thumb_cmc_yaw": 1.4376,
+"thumb_cmc_pitch": 0.1516,
+"index_mcp_roll": -0.0066,
+"index_mcp_pitch": 0.5272,
+"middle_mcp_pitch": 0.5674,
+"ring_mcp_roll": -0.0006,
+"ring_mcp_pitch": 0.5711,
+"pinky_mcp_roll": -0.0019,
+"pinky_mcp_pitch": 0.4066
+},
+"contact_parts": {
+"palm": {
+"cap": 0.85
+},
+"thumb": {
+"body": 12.41
+},
+"index": {
+"body": 3.82
+},
+"middle": {
+"body": 3.55
+},
+"ring": {
+"body": 4.02
+}
+},
+"holding_parts": {
+"palm": {
+"cap": 0.75
+},
+"thumb": {
+"body": 17.73
+},
+"index": {
+"body": 3.75
+},
+"middle": {
+"body": 3.66
+},
+"ring": {
+"body": 3.87
+},
+"pinky": {
+"body": 4.34
+}
+}
+},
+{
+"source": "round2",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"stored_strict": false,
+"replay_type": "hook1",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 114.1,
+"max_dz_mm": 119.8,
+"tilt_deg": 67.9,
+"shake_tilt_deg": 69.1,
+"fingers_in_contact": [
+"index"
+],
+"fingers_holding": [
+"index"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 1.61,
+"middle": 0.0,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0002,
+"thumb_cmc_yaw": 0.0001,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0002,
+"index_mcp_pitch": 1.0493,
+"middle_mcp_pitch": 0.0002,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": 0.0002,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"index": {
+"handle": 1.61
+}
+},
+"holding_parts": {
+"index": {
+"handle": 6.03
+}
+}
+},
+{
+"source": "round2",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"stored_strict": true,
+"replay_type": "hook2",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": false,
+"lift_dz_mm": 113.1,
+"max_dz_mm": 113.1,
+"tilt_deg": 30.1,
+"shake_tilt_deg": 40.7,
+"fingers_in_contact": [
+"index",
+"middle"
+],
+"fingers_holding": [
+"index",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 0.0,
+"index": 3.07,
+"middle": 0.69,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0002,
+"thumb_cmc_yaw": 0.0001,
+"thumb_cmc_pitch": 0.0,
+"index_mcp_roll": 0.0006,
+"index_mcp_pitch": 1.0467,
+"middle_mcp_pitch": 1.0585,
+"ring_mcp_roll": -0.0001,
+"ring_mcp_pitch": 0.0002,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"index": {
+"handle": 3.07
+},
+"middle": {
+"handle": 0.69
+}
+},
+"holding_parts": {
+"index": {
+"handle": 9.7
+},
+"pinky": {
+"handle": 6.92
+}
+}
+},
+{
+"source": "round2",
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"stored_strict": false,
+"replay_type": "lateral",
+"replay_part": "handle",
+"outcome": "success",
+"success": true,
+"shake_ok": false,
+"tilt_ok": false,
+"lift_dz_mm": 107.4,
+"max_dz_mm": 107.5,
+"tilt_deg": 40.7,
+"shake_tilt_deg": 44.3,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 2.82,
+"index": 5.32,
+"middle": 3.86,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.2548,
+"thumb_cmc_yaw": 0.1305,
+"thumb_cmc_pitch": 0.2382,
+"index_mcp_roll": 0.0003,
+"index_mcp_pitch": 0.8427,
+"middle_mcp_pitch": -0.0009,
+"ring_mcp_roll": -0.0,
+"ring_mcp_pitch": -0.0,
+"pinky_mcp_roll": -0.0,
+"pinky_mcp_pitch": -0.0
+},
+"contact_parts": {
+"thumb": {
+"handle": 2.82
+},
+"index": {
+"handle": 5.32
+},
+"middle": {
+"handle": 3.86
+}
+},
+"holding_parts": {
+"palm": {
+"handle": 11.53
+},
+"thumb": {
+"handle": 3.5
+},
+"index": {
+"handle": 13.84
+}
+}
+},
+{
+"source": "round2",
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "multi_tip",
+"stored_strict": true,
+"replay_type": "multi_tip",
+"replay_part": "handle+lid",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 132.8,
+"max_dz_mm": 134.5,
+"tilt_deg": 10.6,
+"shake_tilt_deg": 25.1,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"ring",
+"pinky"
+],
+"finger_forces_N": {
+"thumb": 13.45,
+"index": 5.41,
+"middle": 6.48,
+"ring": 10.44,
+"pinky": 8.1,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.6638,
+"thumb_cmc_yaw": 0.1979,
+"thumb_cmc_pitch": 0.2074,
+"index_mcp_roll": -0.0053,
+"index_mcp_pitch": 0.5521,
+"middle_mcp_pitch": 0.6792,
+"ring_mcp_roll": 0.0092,
+"ring_mcp_pitch": 0.9098,
+"pinky_mcp_roll": -0.0013,
+"pinky_mcp_pitch": 0.871
+},
+"contact_parts": {
+"thumb": {
+"body": 13.45
+},
+"index": {
+"lid": 4.93,
+"handle": 0.48
+},
+"middle": {
+"body": 6.48
+},
+"ring": {
+"handle": 10.44
+},
+"pinky": {
+"handle": 8.1
+}
+},
+"holding_parts": {
+"thumb": {
+"lid": 18.52
+},
+"index": {
+"lid": 4.17,
+"handle": 0.56
+},
+"middle": {
+"lid": 21.32
+},
+"ring": {
+"handle": 7.82
+},
+"pinky": {
+"handle": 5.8
+}
+}
+},
+{
+"source": "round2",
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "tripod",
+"stored_strict": true,
+"replay_type": "tripod",
+"replay_part": "handle+lid",
+"outcome": "success",
+"success": true,
+"shake_ok": true,
+"tilt_ok": true,
+"lift_dz_mm": 139.6,
+"max_dz_mm": 140.1,
+"tilt_deg": 7.3,
+"shake_tilt_deg": 12.9,
+"fingers_in_contact": [
+"thumb",
+"index",
+"middle"
+],
+"fingers_holding": [
+"thumb",
+"index",
+"middle",
+"palm"
+],
+"finger_forces_N": {
+"thumb": 6.46,
+"index": 8.54,
+"middle": 7.84,
+"ring": 0.0,
+"pinky": 0.0,
+"palm": 0.0
+},
+"joint_pos_at_grasp": {
+"thumb_cmc_roll": 0.0572,
+"thumb_cmc_yaw": 1.0451,
+"thumb_cmc_pitch": 0.2687,
+"index_mcp_roll": -0.0086,
+"index_mcp_pitch": 1.1743,
+"middle_mcp_pitch": 0.813,
+"ring_mcp_roll": 0.0001,
+"ring_mcp_pitch": 0.0,
+"pinky_mcp_roll": 0.0,
+"pinky_mcp_pitch": 1.3
+},
+"contact_parts": {
+"thumb": {
+"lid": 6.46
+},
+"index": {
+"handle": 8.54
+},
+"middle": {
+"lid": 7.84
+}
+},
+"holding_parts": {
+"palm": {
+"handle": 9.48
+},
+"thumb": {
+"lid": 5.45
+},
+"index": {
+"handle": 17.04
+},
+"middle": {
+"lid": 4.69
+}
+}
+}
+]
