@@ -737,6 +737,8 @@ def main():
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--limit", type=int, default=0, help="debug: only the first N examples")
     ap.add_argument("--md-only", action="store_true", help="only rebuild type_rule_check.md from the CSV files in --out")
+    ap.add_argument("--sources", nargs="+", default=None, metavar="NAME=FILE",
+                    help="search files to read instead of the built-in list, e.g. round1=<dir>/search_{hand}.json ({hand} is replaced by --hand)")
     a = ap.parse_args()
     figs_rel = os.path.relpath(a.figs_dir, a.out)
     if a.md_only:
@@ -750,7 +752,8 @@ def main():
         sys.exit(f"--hand {a.hand} expects L10EVAL_GRIPPER={GRIPPERS[a.hand]}, but the loaded gripper is {H.GRIPPER_NAME}")
 
     recs = []
-    for src, pat in SOURCES:
+    sources = SOURCES if a.sources is None else [(s.split("=", 1)[0], os.path.abspath(s.split("=", 1)[1])) for s in a.sources]
+    for src, pat in sources:
         p = os.path.join(L10, pat.format(hand=a.hand))
         if not os.path.exists(p):
             print("missing:", os.path.relpath(p, L10))

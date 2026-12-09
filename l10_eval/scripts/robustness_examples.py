@@ -124,6 +124,7 @@ def main():
     ap.add_argument("--search", required=True, help="search_<hand>.json written by grasp_search.py")
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--suffix", default="", help="appended to the output names: robustness_<hand><suffix>.json / .md (e.g. for another search round)")
     a = ap.parse_args()
     with open(a.search) as f:
         recs = [r for r in json.load(f) if r.get("example_pose")]
@@ -139,9 +140,9 @@ def main():
             done += len(out)
             print(f"[{done}/{len(recs)}] {out[0]['object']}@{out[0]['placement']}: " + " ".join(f"{r['part']}/{r['type']}={r['n_ok']}" for r in out), flush=True)
     rows.sort(key=lambda r: (r["object"], r["placement"], r["part"], r["type"]))
-    with open(os.path.join(a.out, f"robustness_{a.hand}.json"), "w") as f:
+    with open(os.path.join(a.out, f"robustness_{a.hand}{a.suffix}.json"), "w") as f:
         json.dump(rows, f, indent=0)
-    write_md(os.path.join(a.out, f"robustness_{a.hand}.md"), a.hand, rows)
+    write_md(os.path.join(a.out, f"robustness_{a.hand}{a.suffix}.md"), a.hand, rows)
     print(f"{len(rows)} cells, nominal ok {sum(r['nominal_ok'] for r in rows)}, fragile {sum(r['n_ok'] <= FRAGILE_MAX_OK for r in rows)}")
 
 

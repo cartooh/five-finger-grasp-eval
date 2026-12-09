@@ -43,6 +43,9 @@ Output in --out:
     L10EVAL_GRIPPER=<gripper> python l10_eval/scripts/stress_examples.py --hand v6 --workers 2
     L10EVAL_GRIPPER=<gripper> python l10_eval/scripts/stress_examples.py --hand v6 --stills 3
     python l10_eval/scripts/stress_examples.py --md-only
+
+--search-dir <dir> reads the search files from another folder than --out, and --rounds 1 2 3 adds
+the examples of round3/search_<hand>.json.  Without them nothing changes.
 """
 from __future__ import annotations
 
@@ -266,9 +269,12 @@ def _init(label):
     init_selfcol()
 
 
-def load_examples(out_dir, label):
+ROUND_DIRS = {1: "", 2: "round2", 3: "round3"}
+
+
+def load_examples(out_dir, label, rounds=(1, 2)):
     recs = []
-    for rnd, sub in ((1, ""), (2, "round2")):
+    for rnd, sub in ((n, ROUND_DIRS[n]) for n in rounds):
         p = os.path.join(out_dir, sub, f"search_{label}.json")
         if os.path.exists(p):
             with open(p) as f:
@@ -321,7 +327,7 @@ def yn(b):
 
 
 def cell(r):
-    return f"{r['object']} / {r['placement']} / {r['part']} / {r['type']}" + (" (2 回目)" if r["round"] == 2 else "")
+    return f"{r['object']} / {r['placement']} / {r['part']} / {r['type']}" + (f" ({r['round']} 回目)" if r["round"] >= 2 else "")
 
 
 def write_csv(path, rows):
@@ -401,8 +407,11 @@ def write_md(out_dir):
         for r in rows:
             by[r["type"]].append(r)
         order = [t for t in TYPE_ORDER if t in by] + sorted(t for t in by if t not in TYPE_ORDER)
+        n3 = sum(r["round"] == 3 for r in rows)
+        if M.get("search_dir"):
+            L += [f"## 入力({label})", "", f"代表例は `{M['search_dir']}` の探索の記録(" + "・".join(f"{n} 回目" for n in M["rounds"]) + ")から読んだ。", ""]
         L += [f"## 結果({label})", "",
-              f"再生した代表例は {len(rows)} 本(1 回目 {sum(r['round'] == 1 for r in rows)}、2 回目 {sum(r['round'] == 2 for r in rows)})。", "",
+              f"再生した代表例は {len(rows)} 本(1 回目 {sum(r['round'] == 1 for r in rows)}、2 回目 {sum(r['round'] == 2 for r in rows)}" + (f"、3 回目 {n3}" if n3 else "") + ")。", "",
               f"標準条件の照合: `robustness_{label}.json` の「摂動なし」と比べた 1 回目の {M['nominal_vs_robustness']['compared']} 本のうち、"
               f"成立の判定が違うもの {M['nominal_vs_robustness']['strict_mismatch']} 本、持ち上げ成功の判定が違うもの {M['nominal_vs_robustness']['success_mismatch']} 本。"
               f"探索のときに記録された成立の判定(`example_pose.strict`)と違うもの {M['nominal_vs_stored']['mismatch']} 本(全 {len(rows)} 本中)。", "",
@@ -547,6 +556,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--hand", help="hand label used in the file names (the gripper itself is selected by L10EVAL_GRIPPER)")
     ap.add_argument("--out", default=DEFAULT_OUT, help="directory with search_<hand>.json and round2/search_<hand>.json; the output goes here too")
+    ap.add_argument("--search-dir", default=None, help="directory with search_<hand>.json, round2/ and round3/ (default: --out)")
+    ap.add_argument("--rounds", type=int, nargs="+", default=[1, 2], choices=sorted(ROUND_DIRS), help="search rounds whose examples are replayed")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--limit", type=int, default=0, help="only the first N examples (for a quick test; the output is then written with the suffix _test)")
     ap.add_argument("--stills", type=int, default=0, help="render the N worst self-penetration cases of an existing stress_<hand>.json")
@@ -559,7 +570,8 @@ def main():
     if a.stills:
         render_stills(a.out, a.hand, a.stills, a.stills_palm)
         return write_md(a.out)
-    recs = load_examples(a.out, a.hand)
+    os.makedirs(a.out, exist_ok=True)
+    recs = load_examples(a.search_dir or a.out, a.hand, a.rounds)
     if a.limit:
         recs = recs[:: max(1, len(recs) // a.limit)][: a.limit]
     _init(a.hand)
@@ -594,6 +606,8 @@ def main():
                 cmp["mismatches"].append(cell(r))
     bad = [cell(r) for r in rows if r["stored_strict"] != r["nominal"]["strict"]]
     meta.update(hand=a.hand, conditions=CONDITIONS, n_examples=len(rows), nominal_vs_robustness=cmp, nominal_vs_stored=dict(mismatch=len(bad), cells=bad))
+    if a.search_dir or a.rounds != [1, 2]:
+        meta.update(search_dir=os.path.relpath(a.search_dir or a.out, os.path.join(HERE, "..")), rounds=a.rounds)
     sfx = "_test" if a.limit else ""
     with open(os.path.join(a.out, f"stress_{a.hand}{sfx}.json"), "w") as f:
         json.dump(dict(meta=meta, rows=rows), f, indent=0)

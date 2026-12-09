@@ -9,7 +9,7 @@
   - 姿勢探索: 1 回目・2 回目・3 回目 (握り込み) を今回の設定でやり直した (`2026-12-09_coverage/meshfit_c/`)。予算は同じ (1 セル 20,000 サンプル、シミュレーション 60 本)。セルごとの seed は元の探索と同じ番号。元の探索に無かったセル (2 回目: V6 12、L20lite 11。3 回目: V6 5、L20lite 4) は、元の一覧の後ろの番号を使った。
   - 元の根拠 (基本の実行、置き方違いの実行、元の探索 1〜3 回目、以前の個別検証、条件を変えた再生) からは 4 物体を外した (`coverage.py` などの `--exclude-objects` / `--exclude-in`)。
 - **以前の個別検証 (`evidence_existing_v6.json`) の 4 物体の記録 7 件は落とした。** ラベルを付け直せないため。7 件とも成功 0 の記録なので、判定には影響しない (試行数の合計が減るだけ)。
-- **「質量×2 / 摩擦×0.5 / 指の衝突」の印は、4 物体のセルから外した。** 印は元の探索の代表例を再生した結果で、今回の代表例は別の姿勢だから。印のあるセルは V6 174 → 78、L20lite 186 → 92。4 物体の新しい代表例では、この再生をやり直していない。
+- **「質量×2 / 摩擦×0.5 / 指の衝突」の印は、4 物体のセルから外した。** 印は元の探索の代表例を再生した結果で、今回の代表例は別の姿勢だから。印のあるセルは V6 174 → 78、L20lite 186 → 92。**その後**、4 物体の新しい代表例でこの再生をやり直して印を付け直した (V6 78 → 171、L20lite 92 → 184。下の「代表例を使った確認のやり直し」)。
 - **V6 の基本の実行の 4 物体は、部位の決め方が変わった。** 元の V6 の基本の実行は古い記録形式で、成功した把持の部位を「閉じ終わりの接触」から決めていた。再シミュレーションの記録には「持ち上げた後の接触」があり、表はそちらを使う (L20lite と置き方違いの実行は元からこの形式)。これによる判定の変化は下の表で「記録の形式」として分けた。
 - **代表例の画像**: 4 物体の分は今回の探索の代表例を描き直した (`examples/`、各ハンド 117 枚)。ほかの物体の画像は元のフォルダからの写し。動画は置いていない (`grasp_search.py --render` で作れる)。描き直しで記録どおり持ち上がらなかった例が V6 に 2 つある (mug / lying / rim / 横つまみ、teapot / upright / body / 3 指つまみ。`examples/manifest_v6.json`)。
 
@@ -146,6 +146,86 @@
 
 部位が複数のセル (V6 70、L20lite 57) は `verdict_changes_<ハンド>.csv`。
 
+## 代表例を使った確認のやり直し (4 物体)
+
+4 物体の新しい代表例 (`2026-12-09_coverage/meshfit_c/` の探索 1〜3 回目が保存した姿勢) で、元のフォルダと同じ 3 つの確認をやり直した。スクリプトは同じ (`stress_examples.py`、`robustness_examples.py`、`check_type_rules.py`)。入力と出力の場所を選ぶオプションだけ足した (付けなければ動作は変わらない。下の「確かめたこと」)。結果は `example_checks/`。
+
+代表例の数は、V6 133 (1 回目 102、2 回目 26、3 回目 5)、L20lite 139 (108、26、5)。3 回目は握り込みだけ。
+
+### 条件を変えた再生 (質量・摩擦・指どうしの衝突)
+
+「成立」は、持ち上げ成功、かつ揺すっても保持、かつ傾き 30 度未満。下の表は 1・2 回目の代表例で、「元」は元のフォルダの `stress_<ハンド>.json` の 4 物体の行。分母は標準条件で成立した数。
+
+| | V6 元 | V6 今回 | L20lite 元 | L20lite 今回 |
+|---|---:|---:|---:|---:|
+| 再生した代表例 | 127 | 128 | 121 | 134 |
+| 標準で成立 | 96 | 93 | 94 | 92 |
+| うち 質量 2 倍でも成立 | 50 | 48 | 43 | 31 |
+| うち 質量 半分でも成立 | 94 | 90 | 92 | 92 |
+| うち 摩擦 半分でも成立 | 34 | 34 | 32 | 24 |
+| うち 摩擦とねじり摩擦 半分でも成立 | 30 | 27 | 29 | 23 |
+| うち 指どうしの衝突ありでも成立 | 93 | 88 | 77 | 77 |
+| うち 衝突あり (b) でも成立 | 93 | 88 | 87 | 82 |
+| うち 質量 2 倍・摩擦 半分・衝突あり (b) の 3 つとも成立 | 27 | 24 | 21 | 14 |
+
+- 今回の、標準で成立した数の物体ごとの内訳 (質量 2 倍 / 摩擦 半分 / 衝突あり (b) / 3 つとも):
+  - V6: bottle 19 (5 / 4 / 18 / 3)、mug 44 (22 / 20 / 43 / 14)、pillbottle 24 (17 / 8 / 24 / 6)、teapot 6 (4 / 2 / 3 / 1)
+  - L20lite: bottle 23 (4 / 4 / 19 / 4)、mug 37 (13 / 13 / 34 / 6)、pillbottle 24 (14 / 4 / 23 / 4)、teapot 8 (0 / 3 / 6 / 0)
+- 3 回目の代表例 (握り込み、各ハンド 5): 標準で成立は V6 4、L20lite 5。そのうち 質量 2 倍 4 / 5、質量 半分 4 / 5、摩擦 半分 2 / 3、衝突あり 4 / 5、3 つとも 2 / 3 (V6 / L20lite)。元の再生は 3 回目を対象にしていないので、比べる相手は無い。
+- 探索が「成立」と記録した代表例のうち、標準条件の再生で成立しなかったものが各ハンド 4 つある (V6 97 → 93: bottle / standing / body / pinch_ti、mug / lying / rim / multi_tip、mug / upside_down / handle / lateral の 2 回目、mug / upside_down / handle / power。L20lite 96 → 92: mug / upright / handle / tripod、mug / upside_down / rim / tripod の 2 回目、teapot / upright / handle / lateral、teapot / upright / handle / tripod)。元の再生でも同じことが起きている (全物体で V6 7、L20lite 2)。保存した姿勢は小数 5 桁に丸めてあるので、そのためと見ているが、確かめてはいない (推測)。
+- 表の印: 1・2 回目の再生を `stress_<ハンド>.csv` に入れて表を作り直した。4 物体で印が付いたセルは V6 93、L20lite 92 (全部「成立」のセル)。印のあるセルは全体で V6 78 → 171、L20lite 92 → 184。印は元の表と同じく「質量×2 / 摩擦×0.5 / 指の衝突 (b)」。3 回目の代表例は、ほかの 15 物体と扱いをそろえるため印に入れていない。
+
+### ±1 mm / ±1 度のずれ
+
+代表例を、そのまま 1 回と、手の姿勢をずらして 8 回再生した。「ok」は上の「成立」と同じ。元のフォルダの確認は 1 回目の探索の代表例だけなので、比べるのは 1 回目。
+
+| | V6 元 (1 回目) | V6 今回 (1 回目) | L20lite 元 (1 回目) | L20lite 今回 (1 回目) |
+|---|---:|---:|---:|---:|
+| 代表例 | 98 | 102 | 100 | 108 |
+| ずれなしで ok | 81 | 79 | 83 | 79 |
+| うち 8 通りとも ok | 63 | 60 | 63 | 67 |
+| うち ok が 8 通り中 2 以下 | 0 | 1 | 0 | 0 |
+| ok が 8 通り中 2 以下 (ずれなしで ok でない例も含む) | 14 | 19 | 17 | 23 |
+
+- ずれなしで ok なのに 2 以下になるのは V6 の 1 つだけ (bottle / standing / cap / lateral、8 通り中 0。持ち上げ成功は 2)。
+- 「2 以下」のほとんどは、ずれなしでも ok でない代表例 (持ち上げのみの例)。この数は、持ち上げのみの代表例がいくつあるかでほぼ決まる。
+- 2 回目の代表例 (今回だけ): V6 26 のうちずれなしで ok 14、その中で 2 以下 0 (全体では 10)。L20lite 26 のうち 13、その中で 0 (全体では 12)。3 回目: V6 5 のうち 4、その中で 0 (全体では 1)。L20lite 5 のうち 5、0。
+
+### 型の厳密判定
+
+1・2 回目の代表例のうち、対象の 9 型のもの (3 回目は握り込みだけなので対象なし)。「元」は元のフォルダの `type_rule_check_<ハンド>.csv` の 4 物体の行。図は作っていない (`--figs 0`)。
+
+| | V6 元 | V6 今回 | L20lite 元 | L20lite 今回 |
+|---|---:|---:|---:|---:|
+| 再生した例 | 90 | 95 | 88 | 100 |
+| 持ち上がらず | 1 | 3 | 0 | 0 |
+| 別の型で持ち上げ | 1 | 1 | 2 | 1 |
+| 判定対象 | 88 | 91 | 86 | 99 |
+| 満たす | 62 | 64 | 64 | 67 |
+| 満たさない | 26 | 27 | 22 | 32 |
+| つまみ 3 型 (末節だけで接触): 満たす / 判定対象 | 39 / 55 | 42 / 57 | 46 / 52 | 49 / 65 |
+| 横つまみ: 満たす / 判定対象 | 5 / 14 | 5 / 16 | 4 / 18 | 2 / 16 |
+| 取っ手の穴の 4 型: 満たす / 判定対象 | 13 / 13 | 12 / 12 | 9 / 10 | 11 / 12 |
+| 縁を外から挟む: 満たす / 判定対象 | 5 / 6 | 5 / 6 | 5 / 6 | 5 / 6 |
+
+- 持ち上がらなかった V6 の 3 つは、mug / lying / rim / lateral、teapot / upright / body / tripod (この 2 つは代表例の描き直しでも持ち上がらなかった例)、bottle / standing / cap / pinch_tm の 2 回目。
+- 穴の型で満たさないのは L20lite の mug / upside_down / handle / through_thumb_top (2 回目) の 1 つ。元でも同じセルの例が満たさなかった。縁で満たさないのは両ハンドとも mug / lying / rim。
+
+### 元の 4 物体との比べ方
+
+- 比べられるのは、上の表のような **まとめた数** だけ。元と今回は別の探索で見つかった別の姿勢で、部位のラベルも違う (bottle の neck、teapot の lid など、同じ名前のセルが別の場所を指す)。セルごとに「元は○、今回は×」と並べても、姿勢の違いとラベルの違いを分けられないので、意味が無い。
+- まとめた数も、代表例は 1 セルに 1 つ、再生は 1 回ずつ。V6 はどの項目も元とほぼ同じ。L20lite は 質量 2 倍 (43 / 94 → 31 / 92)、3 つとも成立 (21 / 94 → 14 / 92)、つまみ 3 型の厳密判定 (46 / 52 → 49 / 65) が下がって見えるが、Fisher の正確検定ではそれぞれ p = 0.10、0.26、0.10 で、偶然と区別できない (項目を選んでから検定しているので、この p も目安でしかない)。
+- ずれの確認の「2 以下」の総数 (V6 14 → 19、L20lite 17 → 23) は、持ち上げのみの代表例が増えた分 (ずれなしで ok でない例: V6 17 → 23、L20lite 17 → 29) とほぼ同じ動きで、成立する代表例が壊れやすくなったことを示してはいない。
+- 2・3 回目のずれの確認と、3 回目の条件を変えた再生は、元のフォルダに相手が無い。
+
+### 確かめたこと
+
+- 足したオプション (`stress_examples.py` の `--search-dir` / `--rounds`、`robustness_examples.py` の `--suffix`、`check_type_rules.py` の `--sources`) を付けないときの動作: 変更前と変更後のスクリプトを V6 の一部で実行して比べた (`stress_examples.py --limit 10`、`robustness_examples.py` を代表例 13 個で、`check_type_rules.py --limit 12 --figs 0`)。出力ファイルは全部バイト単位で一致。`--md-only` で元のフォルダの `stress_<ハンド>.json` と `type_rule_check_<ハンド>.csv` から作り直した `stress.md` と `type_rule_check.md` も、変更前後で一致 (`stress.md` は元のフォルダのものとも一致)。元のフォルダには書き込んでいない。
+- 3 つの確認の間の食い違い: 1 回目の代表例の標準条件の結果は、`robustness` と `stress` で全部一致 (V6 102、L20lite 108)。`type_rule_check` の再生の成立も、`stress` の標準条件と全部一致 (V6 95、L20lite 100)。乱数は使っていない。
+- 質量の変え方 (コンパイル済みモデルの掛け算) が、質量を変えてコンパイルし直したモデルと一致すること、衝突ありのモデルがそれ以外は標準と同じであることは、スクリプトが実行のたびに確かめている (両ハンドとも「はい」。`example_checks/stress.md`)。
+- 表の作り直し: 上の「作り方」の手順を `--stress` を替える前のファイルで実行すると、作り直す前の `coverage_<ハンド>.csv` / `.md` と `generation_<ハンド>.csv` がバイト単位で再現した。`--stress` を替えた結果との違いは `example_under_stress` の列だけ (V6 93 行、L20lite 92 行、全部 4 物体の行で、空だった欄に印が入った)。`.md` の違いも同じ行の印だけ。`generation_<ハンド>.csv` は変わらない。`object_summary`、`object_overview`、`compare_v6_l20lite.md` は印を使わないので作り直していない。
+- 再生は部位のラベルを今回の設定で付け直して行った (`meshfit_run.py`)。ラベルは型の厳密判定の再分類にだけ関係し、持ち上げの成否には関係しない。
+
 ## 確認したこと
 
 - 再シミュレーションの記録をそのまま使えること: (1) 4 物体の部位の点 20,000 個のラベルが、`objects_meshfit.yaml` と `objects_meshfit_c.yaml` で 1 点も違わない。(2) V6 の 2 ファイル (mug と teapot、各 400 試行) を今回の設定で再実行し、`2026-12-09_meshfit-v6` の記録と全項目が一致した。
@@ -171,12 +251,27 @@ python l10_eval/scripts/coverage.py --hand <L> \
   --run $R/$A $R/2026-12-09_placements-<L> $R/2026-12-09_brace-<L> $R/2026-12-09_meshfit-<L> \
   --evidence [$C/evidence_existing_v6.json] $C/search_<L>.json $R/2026-12-09_brace-<L>/search_<L>.json $C/round2/search_<L>.json \
              $M/search_<L>.json $M/round2/search_<L>.json $C/round3/search_<L>.json $M/round3/search_<L>.json \
-  --impossible l10_eval/configs/impossible_<L>.yaml --stress $C/stress_<L>.csv \
+  --impossible l10_eval/configs/impossible_<L>.yaml --stress $R/2026-12-09_coverage_meshfit/stress_<L>.csv \
   --exclude-objects mug teapot bottle pillbottle \
   --exclude-in $R/$A $R/2026-12-09_placements-<L> [$C/evidence_existing_v6.json] $C/search_<L>.json $C/round2/search_<L>.json $C/round3/search_<L>.json $C/stress_<L>.csv \
   --out $R/2026-12-09_coverage_meshfit
 # object_summary.py と object_overview.py は同じ --run、--search (上の探索ファイル)、--exclude-objects、--exclude-in
 python l10_eval/scripts/compare_coverage.py --dir $R/2026-12-09_coverage_meshfit --a v6:linkerhand_l10 --b l20lite:linkerhand_l20lite
+```
+
+`--stress` は、はじめは `$C/stress_<L>.csv` (4 物体は `--exclude-in` で外れる) で作り、確認をやり直した後に上のファイルへ替えた。`--exclude-in` の `$C/stress_<L>.csv` はそのまま残してあるが、今は効かない。
+
+```
+# 代表例を使った確認 (ハンドごと。環境変数は探索と同じ。E = $R/2026-12-09_coverage_meshfit/example_checks)
+python l10_eval/scripts/meshfit_run.py robustness_examples.py --hand <L> --search $M/search_<L>.json --out $E
+python l10_eval/scripts/meshfit_run.py robustness_examples.py --hand <L> --search $M/round2/search_<L>.json --out $E --suffix _round2
+python l10_eval/scripts/meshfit_run.py robustness_examples.py --hand <L> --search $M/round3/search_<L>.json --out $E --suffix _round3
+python l10_eval/scripts/meshfit_run.py stress_examples.py --hand <L> --search-dir $M --rounds 1 2 3 --out $E
+python l10_eval/scripts/meshfit_run.py check_type_rules.py --hand <L> --figs 0 --out $E \
+  --sources round1=$M/search_{hand}.json round2=$M/round2/search_{hand}.json round3=$M/round3/search_{hand}.json
+# 全物体の stress_<L>.csv (15 物体は元のファイル、4 物体は上の再生の 1・2 回目)
+python l10_eval/scripts/meshfit_merge_stress.py --base $C/stress_<L>.csv --new $E/stress_<L>.csv \
+  --objects mug teapot bottle pillbottle --out $R/2026-12-09_coverage_meshfit/stress_<L>.csv
 ```
 
 `before/` は同じ `coverage.py` を、`L10EVAL_OBJECTS` なし・元の根拠だけ・`--exclude-*` なしで実行したもの。
@@ -185,15 +280,17 @@ python l10_eval/scripts/compare_coverage.py --dir $R/2026-12-09_coverage_meshfit
 
 - `coverage_<ハンド>.md` / `.csv`、`generation_<ハンド>.csv`、`object_summary_<ハンド>`、`object_overview_<ハンド>`、`compare_v6_l20lite.md`: 作り直した表
 - `verdict_changes_<ハンド>.csv`: 判定が変わったセルと理由
+- `stress_<ハンド>.csv`: 条件を変えた再生の結果 (全物体。15 物体の行は元のフォルダの写し、4 物体の行は新しい代表例の再生)。表の印はこれから付けている
+- `example_checks/`: 4 物体の新しい代表例を使った確認。`stress_<ハンド>.csv` / `.json` と `stress.md` (4 物体だけ、3 回目の探索の例も含む)、`robustness_<ハンド>.md` / `.json` (1 回目。`_round2`、`_round3` は 2・3 回目)、`type_rule_check_<ハンド>.csv` と `type_rule_check.md`
 - `before/`: 比較の「前」(元の設定・元の根拠を、各ハンドの運動学で作り直した網羅表)
-- `examples/`: 代表例の画像と描画の記録、`logs/`: 表作成と描画のログ
+- `examples/`: 代表例の画像と描画の記録、`logs/`: 表作成・描画・代表例を使った確認のログ
 - 探索の記録は `2026-12-09_coverage/meshfit_c/` (`search_<ハンド>.json`、`round2/`、`round3/`、分類に使った再生 `replay_*.json`)
 
 ## 限界
 
 - 4 物体の探索はやり直しなので、ラベルと無関係に結果が入れ替わったセルがある (上の「サンプルの違い」と「判別できない」)。別の seed での繰り返しはしておらず、揺れの大きさそのものは測っていない。
 - 理由の分類に使った再生は、代表例 1 つを 1 回。代表例以外の成功がもう一方の設定でどうなるかは見ていない。Fisher 検定のしきい値 0.01 は決め打ち。
-- 4 物体のセルには「質量×2 / 摩擦×0.5 / 指の衝突」の印が無い (未実施)。堅牢性の確認 (`robustness_*`)、型の厳密判定 (`type_rule_check`)、指先の到達の確認など、元の代表例を使ったほかの確認も、4 物体の新しい代表例ではやり直していない。
+- 4 物体の新しい代表例でやり直した確認は、条件を変えた再生 (`stress`)、±1 mm / ±1 度のずれ (`robustness`)、型の厳密判定 (`type_rule_check`) の 3 つ (下の「代表例を使った確認のやり直し」)。指先の到達の確認 (`pinch_reach`) など、元の代表例を使ったほかの確認はやり直していない。3 回目の探索の代表例は、元の表と同じく印の対象に入れていない。
 - 3 回目の探索の対象は、1・2 回目までの表で握り込みが成立していないセル。元の 3 回目の対象と同じではない。部位が複数の行 (`body+spout` など) は狙えないので、形の確認で外れる。
 - 選別後の候補 (`-filter`) の順位の列は、元の選別ファイルをそのまま使っている。摩擦・質量・トルクや親指 roll を振った実行は、新しい設定では作り直していない。
 - teapot の lid の境界など、`meshfit.md` で「未確認」「約束ごと」とした値はそのまま。取っ手の穴の判定規則 (箱の中の 1 点) も変えていない。

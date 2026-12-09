@@ -1,0 +1,52 @@
+[
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+}
+]
