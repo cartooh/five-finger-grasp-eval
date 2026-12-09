@@ -1,0 +1,429 @@
+[
+ {
+  "variant": "E",
+  "description": "final settings",
+  "changed_from_final": {},
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "can:lying:body",
+    "n_tried": 304,
+    "n_sim": 60,
+    "n_lift": 20,
+    "n_power": 13,
+    "n_strict": 7
+   },
+   {
+    "cell": "flat_cup:upside_down:wall",
+    "n_tried": 192,
+    "n_sim": 60,
+    "n_lift": 23,
+    "n_power": 3,
+    "n_strict": 3
+   },
+   {
+    "cell": "mug:upright:body",
+    "n_tried": 155,
+    "n_sim": 60,
+    "n_lift": 31,
+    "n_power": 5,
+    "n_strict": 5
+   },
+   {
+    "cell": "nist_bolt_m16:standing:shaft",
+    "n_tried": 19527,
+    "n_sim": 60,
+    "n_lift": 60,
+    "n_power": 9,
+    "n_strict": 9
+   },
+   {
+    "cell": "pillbottle:lying:cap",
+    "n_tried": 205,
+    "n_sim": 60,
+    "n_lift": 20,
+    "n_power": 7,
+    "n_strict": 7
+   }
+  ]
+ },
+ {
+  "variant": "A",
+  "description": "closing-sweep wrap filter on",
+  "changed_from_final": {
+   "wrap_dot": 0.1
+  },
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "bottle:lying:neck",
+    "n_tried": 20000,
+    "n_sim": 15,
+    "n_lift": 1,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "can:lying:body",
+    "n_tried": 581,
+    "n_sim": 60,
+    "n_lift": 26,
+    "n_power": 21,
+    "n_strict": 10
+   },
+   {
+    "cell": "flat_cup:upside_down:wall",
+    "n_tried": 20000,
+    "n_sim": 29,
+    "n_lift": 9,
+    "n_power": 5,
+    "n_strict": 3
+   },
+   {
+    "cell": "mug:upright:body",
+    "n_tried": 15271,
+    "n_sim": 60,
+    "n_lift": 20,
+    "n_power": 2,
+    "n_strict": 2
+   },
+   {
+    "cell": "nist_bolt_m16:standing:shaft",
+    "n_tried": 20000,
+    "n_sim": 35,
+    "n_lift": 35,
+    "n_power": 7,
+    "n_strict": 7
+   },
+   {
+    "cell": "nist_peg_round:lying:body",
+    "n_tried": 20000,
+    "n_sim": 0,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "pillbottle:lying:cap",
+    "n_tried": 5604,
+    "n_sim": 60,
+    "n_lift": 8,
+    "n_power": 4,
+    "n_strict": 4
+   },
+   {
+    "cell": "screwdriver:lying:handle",
+    "n_tried": 20000,
+    "n_sim": 4,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "teapot:upright:body",
+    "n_tried": 12812,
+    "n_sim": 60,
+    "n_lift": 45,
+    "n_power": 0,
+    "n_strict": 0
+   }
+  ]
+ },
+ {
+  "variant": "B",
+  "description": "open fingers, no pre-flexion (idea 1 off); wrap filter on",
+  "changed_from_final": {
+   "flex": [
+    0,
+    0
+   ],
+   "flex_steps": 1,
+   "wrap_dot": 0.1
+  },
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "can:lying:body",
+    "n_tried": 497,
+    "n_sim": 60,
+    "n_lift": 20,
+    "n_power": 19,
+    "n_strict": 12
+   },
+   {
+    "cell": "flat_cup:upside_down:wall",
+    "n_tried": 20000,
+    "n_sim": 54,
+    "n_lift": 9,
+    "n_power": 4,
+    "n_strict": 4
+   },
+   {
+    "cell": "mug:upright:body",
+    "n_tried": 7286,
+    "n_sim": 60,
+    "n_lift": 19,
+    "n_power": 4,
+    "n_strict": 4
+   },
+   {
+    "cell": "nist_bolt_m16:standing:shaft",
+    "n_tried": 20000,
+    "n_sim": 8,
+    "n_lift": 8,
+    "n_power": 3,
+    "n_strict": 3
+   },
+   {
+    "cell": "pillbottle:lying:cap",
+    "n_tried": 4734,
+    "n_sim": 60,
+    "n_lift": 9,
+    "n_power": 4,
+    "n_strict": 2
+   }
+  ]
+ },
+ {
+  "variant": "C1",
+  "description": "press only (no side approach, idea 4 off); wrap filter on",
+  "changed_from_final": {
+   "modes": [
+    "press"
+   ],
+   "wrap_dot": 0.1
+  },
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "can:lying:body",
+    "n_tried": 318,
+    "n_sim": 60,
+    "n_lift": 25,
+    "n_power": 22,
+    "n_strict": 13
+   },
+   {
+    "cell": "flat_cup:upside_down:wall",
+    "n_tried": 15722,
+    "n_sim": 60,
+    "n_lift": 8,
+    "n_power": 3,
+    "n_strict": 3
+   },
+   {
+    "cell": "mug:upright:body",
+    "n_tried": 8289,
+    "n_sim": 60,
+    "n_lift": 24,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_bolt_m16:standing:shaft",
+    "n_tried": 20000,
+    "n_sim": 0,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "pillbottle:lying:cap",
+    "n_tried": 2336,
+    "n_sim": 60,
+    "n_lift": 9,
+    "n_power": 0,
+    "n_strict": 0
+   }
+  ]
+ },
+ {
+  "variant": "C2",
+  "description": "side only (no press from above, idea 2 off); wrap filter on",
+  "changed_from_final": {
+   "modes": [
+    "side"
+   ],
+   "wrap_dot": 0.1
+  },
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "can:lying:body",
+    "n_tried": 20000,
+    "n_sim": 2,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "flat_cup:upside_down:wall",
+    "n_tried": 20000,
+    "n_sim": 0,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "mug:upright:body",
+    "n_tried": 20000,
+    "n_sim": 13,
+    "n_lift": 6,
+    "n_power": 1,
+    "n_strict": 1
+   },
+   {
+    "cell": "nist_bolt_m16:standing:shaft",
+    "n_tried": 15719,
+    "n_sim": 60,
+    "n_lift": 60,
+    "n_power": 9,
+    "n_strict": 9
+   },
+   {
+    "cell": "pillbottle:lying:cap",
+    "n_tried": 20000,
+    "n_sim": 9,
+    "n_lift": 2,
+    "n_power": 0,
+    "n_strict": 0
+   }
+  ]
+ },
+ {
+  "variant": "D",
+  "description": "palm kept 8-20 mm off the object (idea 3 off); wrap filter on",
+  "changed_from_final": {
+   "gap": [
+    0.008,
+    0.02
+   ],
+   "wrap_dot": 0.1
+  },
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "can:lying:body",
+    "n_tried": 2442,
+    "n_sim": 60,
+    "n_lift": 12,
+    "n_power": 10,
+    "n_strict": 3
+   },
+   {
+    "cell": "flat_cup:upside_down:wall",
+    "n_tried": 20000,
+    "n_sim": 0,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "mug:upright:body",
+    "n_tried": 20000,
+    "n_sim": 46,
+    "n_lift": 31,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_bolt_m16:standing:shaft",
+    "n_tried": 20000,
+    "n_sim": 47,
+    "n_lift": 46,
+    "n_power": 1,
+    "n_strict": 1
+   },
+   {
+    "cell": "pillbottle:lying:cap",
+    "n_tried": 20000,
+    "n_sim": 25,
+    "n_lift": 5,
+    "n_power": 0,
+    "n_strict": 0
+   }
+  ]
+ },
+ {
+  "variant": "F",
+  "description": "no closing sweep (low cells only)",
+  "changed_from_final": {
+   "close_test": false
+  },
+  "seed": 11,
+  "cells": [
+   {
+    "cell": "bottle:lying:neck",
+    "n_tried": 140,
+    "n_sim": 60,
+    "n_lift": 14,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_bolt_m16:lying:shaft",
+    "n_tried": 161,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_gear_medium:flat:body",
+    "n_tried": 219,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_nut_m16:flat:body",
+    "n_tried": 446,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_peg_round:lying:body",
+    "n_tried": 406,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "nist_peg_square:lying:body",
+    "n_tried": 1153,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "screwdriver:lying:shaft",
+    "n_tried": 193,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "stemfie_beam:lying:middle",
+    "n_tried": 383,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   },
+   {
+    "cell": "stemfie_screw_long:lying:shaft",
+    "n_tried": 1840,
+    "n_sim": 60,
+    "n_lift": 0,
+    "n_power": 0,
+    "n_strict": 0
+   }
+  ]
+ }
+]

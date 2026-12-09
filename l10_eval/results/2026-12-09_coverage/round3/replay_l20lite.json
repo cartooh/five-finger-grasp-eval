@@ -1,0 +1,215 @@
+[
+ {
+  "object": "can",
+  "placement": "lying",
+  "part": "body",
+  "outcome": "success",
+  "type_realised": "power",
+  "parts": "body",
+  "shake_ok": true,
+  "tilt_deg": 1.0,
+  "palm_faces_z": -0.77,
+  "forces_after_closing_N": {
+   "thumb": 2.61,
+   "index": 0.0,
+   "middle": 5.13,
+   "ring": 4.39,
+   "pinky": 4.16,
+   "palm": 14.6
+  },
+  "forces_after_lift_N": {
+   "palm": 1.33,
+   "thumb": 19.39,
+   "index": 8.95,
+   "middle": 5.29,
+   "ring": 4.85,
+   "pinky": 4.47
+  },
+  "forces_after_shake_N": {
+   "thumb": 20.59,
+   "index": 10.25,
+   "middle": 5.23,
+   "ring": 4.86,
+   "pinky": 4.54,
+   "palm": 0.65
+  },
+  "palm_object_distance_after_shake_mm": -0.08
+ },
+ {
+  "object": "can",
+  "placement": "lying",
+  "part": "top",
+  "outcome": "success",
+  "type_realised": "power",
+  "parts": "body+top",
+  "shake_ok": true,
+  "tilt_deg": 27.0,
+  "palm_faces_z": -0.93,
+  "forces_after_closing_N": {
+   "thumb": 5.03,
+   "index": 5.33,
+   "middle": 8.92,
+   "ring": 0.0,
+   "pinky": 0.0,
+   "palm": 0.0
+  },
+  "forces_after_lift_N": {
+   "palm": 6.35,
+   "thumb": 18.34,
+   "index": 8.41,
+   "middle": 7.17,
+   "ring": 4.71
+  },
+  "forces_after_shake_N": {
+   "thumb": 17.27,
+   "index": 6.81,
+   "middle": 12.09,
+   "ring": 0.0,
+   "pinky": 0.0,
+   "palm": 0.0
+  },
+  "palm_object_distance_after_shake_mm": 0.61
+ },
+ {
+  "object": "mug",
+  "placement": "lying",
+  "part": "body",
+  "outcome": "success",
+  "type_realised": "multi_tip",
+  "parts": "body+rim",
+  "shake_ok": true,
+  "tilt_deg": 5.3,
+  "palm_faces_z": -0.7,
+  "forces_after_closing_N": {
+   "thumb": 23.79,
+   "index": 4.72,
+   "middle": 20.97,
+   "ring": 13.06,
+   "pinky": 5.37,
+   "palm": 0.0
+  },
+  "forces_after_lift_N": {
+   "thumb": 13.44,
+   "index": 4.53,
+   "middle": 16.49,
+   "ring": 7.43,
+   "pinky": 6.48
+  },
+  "forces_after_shake_N": {
+   "thumb": 6.77,
+   "index": 5.91,
+   "middle": 19.89,
+   "ring": 6.48,
+   "pinky": 4.47,
+   "palm": 7.8
+  },
+  "palm_object_distance_after_shake_mm": -0.13
+ },
+ {
+  "object": "mug",
+  "placement": "upside_down",
+  "part": "body",
+  "outcome": "success",
+  "type_realised": "power",
+  "parts": "body+handle",
+  "shake_ok": true,
+  "tilt_deg": 7.4,
+  "palm_faces_z": -1.0,
+  "forces_after_closing_N": {
+   "thumb": 6.62,
+   "index": 5.99,
+   "middle": 4.85,
+   "ring": 4.85,
+   "pinky": 9.91,
+   "palm": 6.17
+  },
+  "forces_after_lift_N": {
+   "palm": 2.17,
+   "thumb": 15.5,
+   "index": 6.74,
+   "middle": 3.85,
+   "ring": 3.9,
+   "pinky": 4.39
+  },
+  "forces_after_shake_N": {
+   "thumb": 15.71,
+   "index": 4.46,
+   "middle": 8.23,
+   "ring": 3.93,
+   "pinky": 3.83,
+   "palm": 0.0
+  },
+  "palm_object_distance_after_shake_mm": 0.28
+ },
+ {
+  "object": "nist_bolt_m16",
+  "placement": "standing",
+  "part": "shaft",
+  "outcome": "success",
+  "type_realised": "power",
+  "parts": "head+shaft",
+  "shake_ok": true,
+  "tilt_deg": 1.0,
+  "palm_faces_z": -0.02,
+  "forces_after_closing_N": {
+   "thumb": 3.83,
+   "index": 0.0,
+   "middle": 0.14,
+   "ring": 21.1,
+   "pinky": 26.43,
+   "palm": 18.8
+  },
+  "forces_after_lift_N": {
+   "palm": 21.61,
+   "thumb": 4.38,
+   "middle": 0.44,
+   "ring": 22.54,
+   "pinky": 27.71
+  },
+  "forces_after_shake_N": {
+   "thumb": 4.73,
+   "index": 0.0,
+   "middle": 0.0,
+   "ring": 18.25,
+   "pinky": 15.57,
+   "palm": 28.56
+  },
+  "palm_object_distance_after_shake_mm": -2.22
+ },
+ {
+  "object": "pillbottle",
+  "placement": "lying",
+  "part": "cap",
+  "outcome": "success",
+  "type_realised": "power",
+  "parts": "body+cap",
+  "shake_ok": true,
+  "tilt_deg": 0.9,
+  "palm_faces_z": -0.93,
+  "forces_after_closing_N": {
+   "thumb": 16.98,
+   "index": 4.77,
+   "middle": 4.19,
+   "ring": 8.96,
+   "pinky": 4.39,
+   "palm": 7.37
+  },
+  "forces_after_lift_N": {
+   "palm": 5.96,
+   "thumb": 13.78,
+   "index": 6.95,
+   "middle": 6.95,
+   "ring": 14.83,
+   "pinky": 4.44
+  },
+  "forces_after_shake_N": {
+   "thumb": 11.92,
+   "index": 8.32,
+   "middle": 4.26,
+   "ring": 5.3,
+   "pinky": 12.6,
+   "palm": 6.31
+  },
+  "palm_object_distance_after_shake_mm": -0.44
+ }
+]

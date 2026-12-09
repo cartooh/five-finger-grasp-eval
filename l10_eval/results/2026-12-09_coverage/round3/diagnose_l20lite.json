@@ -1,0 +1,646 @@
+[
+ {
+  "object": "flat_cup",
+  "placement": "upside_down",
+  "part": "rim",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 6.4,
+  "part_extent_mm": [
+   88.6,
+   88.5,
+   6.4
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 7927,
+   "no pre-shape keeps the fingers out of the table": 67,
+   "fingers or thumb in the object": 4,
+   "no pre-shape keeps the thumb out of the table": 2
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "mug",
+  "placement": "upside_down",
+  "part": "rim",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 7.4,
+  "part_extent_mm": [
+   77.3,
+   73.7,
+   7.5
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 7943,
+   "no pre-shape keeps the fingers out of the table": 46,
+   "palm does not reach the object": 4,
+   "fingers or thumb in the object": 7
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_bolt_m16",
+  "placement": "lying",
+  "part": "head",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 25.9,
+  "part_extent_mm": [
+   20.6,
+   26.0,
+   26.1
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 4925,
+   "no pre-shape keeps the fingers out of the table": 1355,
+   "no pre-shape keeps the thumb out of the table": 794,
+   "closing sweep: thumb misses the object": 370,
+   "fingers or thumb in the object": 181,
+   "closing sweep: fewer than 3 fingers reach the object": 372,
+   "palm does not reach the object": 3
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_bolt_m16",
+  "placement": "lying",
+  "part": "shaft",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 23.4,
+  "part_extent_mm": [
+   28.5,
+   23.6,
+   23.5
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 776,
+   "no pre-shape keeps the fingers out of the table": 1129,
+   "palm link in the table": 5370,
+   "closing sweep: fewer than 3 fingers reach the object": 363,
+   "closing sweep: thumb misses the object": 229,
+   "fingers or thumb in the object": 132,
+   "palm does not reach the object": 1
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_bolt_m16",
+  "placement": "standing",
+  "part": "head",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 15.9,
+  "part_extent_mm": [
+   24.0,
+   24.0,
+   16.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 7890,
+   "no pre-shape keeps the fingers out of the table": 101,
+   "fingers or thumb in the object": 8,
+   "closing sweep: fewer than 3 fingers reach the object": 1
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_bolt_m16",
+  "placement": "standing",
+  "part": "shaft",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 40.9,
+  "part_extent_mm": [
+   23.7,
+   23.9,
+   25.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "fingers or thumb in the object": 1941,
+   "palm link in the table": 3401,
+   "closing sweep: thumb misses the object": 764,
+   "no pre-shape keeps the fingers out of the table": 255,
+   "closing sweep: fewer than 3 fingers reach the object": 1608,
+   "palm does not reach the object": 11,
+   "no pre-shape keeps the thumb out of the table": 20
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_gear_medium",
+  "placement": "flat",
+  "part": "body",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 19.9,
+  "part_extent_mm": [
+   42.5,
+   42.5,
+   20.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 999,
+   "passes": 1
+  },
+  "sampler": {
+   "closing sweep: fewer than 3 fingers reach the object": 671,
+   "palm link in the table": 4453,
+   "closing sweep: thumb misses the object": 427,
+   "no pre-shape keeps the thumb out of the table": 1729,
+   "fingers or thumb in the object": 624,
+   "no pre-shape keeps the fingers out of the table": 89,
+   "palm does not reach the object": 3
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_nut_m16",
+  "placement": "flat",
+  "part": "body",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 13.0,
+  "part_extent_mm": [
+   27.7,
+   24.0,
+   13.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 2322,
+   "palm link in the table": 5225,
+   "closing sweep: fewer than 3 fingers reach the object": 98,
+   "closing sweep: thumb misses the object": 289,
+   "no pre-shape keeps the fingers out of the table": 54,
+   "fingers or thumb in the object": 8,
+   "hand in the table": 2,
+   "palm does not reach the object": 2
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_peg_round",
+  "placement": "lying",
+  "part": "body",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 15.9,
+  "part_extent_mm": [
+   50.0,
+   16.0,
+   16.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 1010,
+   "no pre-shape keeps the fingers out of the table": 1366,
+   "palm link in the table": 5348,
+   "fingers or thumb in the object": 29,
+   "closing sweep: fewer than 3 fingers reach the object": 115,
+   "closing sweep: thumb misses the object": 131,
+   "palm does not reach the object": 1
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "nist_peg_square",
+  "placement": "lying",
+  "part": "body",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 9.9,
+  "part_extent_mm": [
+   50.0,
+   16.0,
+   10.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 2015,
+   "palm link in the table": 5600,
+   "no pre-shape keeps the fingers out of the table": 158,
+   "closing sweep: thumb misses the object": 131,
+   "closing sweep: fewer than 3 fingers reach the object": 83,
+   "palm does not reach the object": 3,
+   "fingers or thumb in the object": 10
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_beam",
+  "placement": "lying",
+  "part": "end",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 12.5,
+  "part_extent_mm": [
+   62.5,
+   12.5,
+   12.5
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 1459,
+   "palm link in the table": 5569,
+   "no pre-shape keeps the fingers out of the table": 635,
+   "closing sweep: fewer than 3 fingers reach the object": 100,
+   "closing sweep: thumb misses the object": 154,
+   "fingers or thumb in the object": 68,
+   "palm does not reach the object": 15
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_beam",
+  "placement": "lying",
+  "part": "middle",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 12.5,
+  "part_extent_mm": [
+   38.0,
+   12.5,
+   12.5
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 1666,
+   "palm link in the table": 5383,
+   "no pre-shape keeps the fingers out of the table": 613,
+   "closing sweep: fewer than 3 fingers reach the object": 117,
+   "fingers or thumb in the object": 80,
+   "closing sweep: thumb misses the object": 138,
+   "palm does not reach the object": 3
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_brace",
+  "placement": "lying",
+  "part": "end",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 3.1,
+  "part_extent_mm": [
+   62.5,
+   12.5,
+   3.1
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 6819,
+   "no pre-shape keeps the thumb out of the table": 805,
+   "no pre-shape keeps the fingers out of the table": 315,
+   "closing sweep: thumb misses the object": 32,
+   "closing sweep: fewer than 3 fingers reach the object": 9,
+   "palm does not reach the object": 18,
+   "fingers or thumb in the object": 2
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_brace",
+  "placement": "lying",
+  "part": "middle",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 3.1,
+  "part_extent_mm": [
+   38.0,
+   12.5,
+   3.1
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 919,
+   "palm link in the table": 6709,
+   "closing sweep: thumb misses the object": 44,
+   "no pre-shape keeps the fingers out of the table": 305,
+   "closing sweep: fewer than 3 fingers reach the object": 17,
+   "palm does not reach the object": 6
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_nut",
+  "placement": "flat",
+  "part": "body",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 3.1,
+  "part_extent_mm": [
+   12.5,
+   12.5,
+   3.1
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 7296,
+   "closing sweep: thumb misses the object": 101,
+   "no pre-shape keeps the thumb out of the table": 414,
+   "no pre-shape keeps the fingers out of the table": 182,
+   "palm does not reach the object": 7
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_screw_long",
+  "placement": "lying",
+  "part": "head",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   5.0,
+   12.2,
+   5.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 1030,
+   "palm link in the table": 6444,
+   "no pre-shape keeps the fingers out of the table": 432,
+   "closing sweep: thumb misses the object": 70,
+   "closing sweep: fewer than 3 fingers reach the object": 7,
+   "palm does not reach the object": 16,
+   "fingers or thumb in the object": 1
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_screw_long",
+  "placement": "lying",
+  "part": "shaft",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   42.5,
+   10.4,
+   5.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 6246,
+   "no pre-shape keeps the fingers out of the table": 747,
+   "no pre-shape keeps the thumb out of the table": 929,
+   "palm does not reach the object": 17,
+   "closing sweep: thumb misses the object": 53,
+   "closing sweep: fewer than 3 fingers reach the object": 7,
+   "fingers or thumb in the object": 1
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_screw_short",
+  "placement": "lying",
+  "part": "head",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   5.0,
+   12.2,
+   5.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 1005,
+   "palm link in the table": 6578,
+   "palm does not reach the object": 11,
+   "no pre-shape keeps the fingers out of the table": 352,
+   "closing sweep: thumb misses the object": 54
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_screw_short",
+  "placement": "lying",
+  "part": "shaft",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   17.5,
+   10.1,
+   5.0
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 886,
+   "palm link in the table": 6410,
+   "no pre-shape keeps the fingers out of the table": 657,
+   "closing sweep: thumb misses the object": 41,
+   "palm does not reach the object": 6
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_screw_short",
+  "placement": "standing",
+  "part": "head",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   5.0,
+   12.2,
+   5.1
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "closing sweep: fewer than 3 fingers reach the object": 199,
+   "palm link in the table": 5941,
+   "no pre-shape keeps the thumb out of the table": 1013,
+   "closing sweep: thumb misses the object": 550,
+   "no pre-shape keeps the fingers out of the table": 254,
+   "fingers or thumb in the object": 33,
+   "palm does not reach the object": 10
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_screw_short",
+  "placement": "standing",
+  "part": "shaft",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 22.5,
+  "part_extent_mm": [
+   5.0,
+   10.1,
+   17.6
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "no pre-shape keeps the thumb out of the table": 1036,
+   "closing sweep: thumb misses the object": 672,
+   "palm link in the table": 5628,
+   "no pre-shape keeps the fingers out of the table": 392,
+   "closing sweep: fewer than 3 fingers reach the object": 234,
+   "palm does not reach the object": 7,
+   "fingers or thumb in the object": 31
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ },
+ {
+  "object": "stemfie_washer",
+  "placement": "flat",
+  "part": "body",
+  "type": "power",
+  "round2": true,
+  "n": 1000,
+  "stable": true,
+  "part_top_mm": 3.1,
+  "part_extent_mm": [
+   12.5,
+   12.5,
+   3.1
+  ],
+  "round3": true,
+  "counts": {
+   "sampler gave up": 1000
+  },
+  "sampler": {
+   "palm link in the table": 7314,
+   "no pre-shape keeps the thumb out of the table": 518,
+   "no pre-shape keeps the fingers out of the table": 131,
+   "closing sweep: thumb misses the object": 32,
+   "palm does not reach the object": 5
+  },
+  "table_deepest_link": {},
+  "table_palm_facing": {}
+ }
+]

@@ -4,15 +4,15 @@
 成功率は「閉じるところまで進んだ姿勢」に対する割合で、[ ] は Wilson の 95% 信頼区間。順位の 3 つ組は 上位1/10/100 本に入った成功数 (全シーン合計)。
 把持の型は閉じた後の接触から判定するので、机や物体に衝突した候補は型の数に入らない (接近方向ごとの生成数は `generation_l20lite.csv`)。
 
-セル数 716: 成立 361、持ち上げのみ 39、未確認 314、不可能 2。 成立・持ち上げのみのうち上位100(確信度)に成功が入らないもの: 順位が原因 60、生成が原因 253。
+セル数 720: 成立 371、持ち上げのみ 37、未確認 310、不可能 2。 成立・持ち上げのみのうち上位100(確信度)に成功が入らないもの: 順位が原因 60、生成が原因 261。
 
 
 ## mug (lying)
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20485/78/0/78 = 0% [0-5] (+1; 0) |   |  |
-| body | 4-5指つまみ(掌なし) | **成立** |  | 6 (2%) | 5/6 = 83% [44-97] | 100%/100%/100% | 0/0/4 → 1/3/5 | 3630/60/34/60 = 57% [44-68] (+66; 96) | top:5 ; palm sideways/thumb level:2 palm down/thumb level:2 palm sideways/thumb up:1 | [画像](examples/l20lite__mug__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 20 |
+| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20782/138/7/138 = 5% [2-10] (+1; 7) |   | [画像](examples/l20lite__mug__lying__body__power.jpg)  |
+| body | 4-5指つまみ(掌なし) | **成立** |  | 6 (2%) | 5/6 = 83% [44-97] | 100%/100%/100% | 0/0/4 → 1/3/5 | 3630/60/34/60 = 57% [44-68] (+73; 103) | top:5 ; palm sideways/thumb level:2 palm down/thumb level:2 palm sideways/thumb up:1 | [画像](examples/l20lite__mug__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 20 |
 | body | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2476/60/18/60 = 30% [20-43] (+24; 40) |   | [画像](examples/l20lite__mug__lying__body__tripod.jpg)  |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1659/60/9/60 = 15% [8-26] (+12; 20) |   | [画像](examples/l20lite__mug__lying__body__pinch_ti.jpg)  |
 | body | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2280/60/11/60 = 18% [11-30] (+1; 11) |   | [画像](examples/l20lite__mug__lying__body__pinch_tm.jpg)  |
@@ -20,22 +20,24 @@
 | body | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 4431/120/2/120 = 2% [0-6] (+6; 6) |   | [画像](examples/l20lite__mug__lying__body__lateral.jpg)  |
 | body | 縁を外から挟む | **成立** |  | 2 (0%) | 2/2 = 100% [34-100] | 50%/100%/100% | 0/0/1 → 0/1/1 | 1828/60/18/60 = 30% [20-43] (+59; 51) | top:2 ; palm sideways/thumb up:1 palm sideways/thumb level:1 | [画像](examples/l20lite__mug__lying__body__rim_outside.jpg) 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 59 |
 | body | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| body | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+19; 19) |   |  |
-| body+handle | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+5; 5) |   |  |
+| body | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+23; 23) |   |  |
+| body+handle | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+7; 6) |   |  |
 | body+handle | 3指つまみ | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+5; 3) |   |  |
 | body+handle | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
-| body+handle | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
-| body+handle+rim | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+6; 6) |   |  |
+| body+handle | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+4; 4) |   |  |
+| body+handle+rim | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+7; 7) |   |  |
 | body+handle+rim | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 2) |   |  |
-| body+rim | 4-5指つまみ(掌なし) | **成立** |  | 39 (10%) | 38/39 = 97% [87-100] | 100%/100%/100% | 0/0/5 → 0/4/37 | 0/0/- (+46; 44) | top:18 oblique:14 side:6 ; palm down/thumb level:21 palm sideways/thumb level:17 | 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 22 |
-| body+rim | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+13; 12) |   |  |
+| body+rim | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+7; 7) |   |  |
+| body+rim | 4-5指つまみ(掌なし) | **成立** |  | 39 (10%) | 38/39 = 97% [87-100] | 100%/100%/100% | 0/0/5 → 0/4/37 | 0/0/- (+61; 57) | top:18 oblique:14 side:6 ; palm down/thumb level:21 palm sideways/thumb level:17 | 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 22 |
+| body+rim | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+14; 13) |   |  |
 | body+rim | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+16; 7) |   |  |
 | body+rim | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+3; 3) |   |  |
 | body+rim | 親指+薬指/小指 | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 0) |   |  |
 | body+rim | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+7; 4) |   |  |
-| body+rim | 縁を外から挟む | **成立** |  | 3 (1%) | 3/3 = 100% [44-100] | 67%/100%/100% | 0/0/2 → 0/1/3 | 0/0/- (+60; 32) | oblique:2 top:1 ; palm down/thumb level:2 palm down/thumb down:1 | 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 44 |
+| body+rim | 縁を外から挟む | **成立** |  | 3 (1%) | 3/3 = 100% [44-100] | 67%/100%/100% | 0/0/2 → 0/1/3 | 0/0/- (+61; 33) | oblique:2 top:1 ; palm down/thumb level:2 palm down/thumb down:1 | 2026-12-09_placements-l20lite/trials/mug@lying_seed0_full_diffusion__all_ab25541.json rank 44 |
+| body+rim | 指と掌で挟む(親指なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 1) |   |  |
 | body+rim | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+11; 8) |   |  |
-| handle | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20873/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| handle | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21755/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | handle | 4-5指つまみ(掌なし) | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 20000/35/9/35 = 26% [14-42] (+0; 8) |   | [画像](examples/l20lite__mug__lying__handle__multi_tip.jpg)  |
 | handle | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 10679/60/6/60 = 10% [5-20] (+3; 4) |   | [画像](examples/l20lite__mug__lying__handle__tripod.jpg)  |
 | handle | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 4304/120/0/120 = 0% [0-3] (+3; 2) |   |  |
@@ -50,8 +52,8 @@
 | handle | 穴に指+親指で取っ手を上から押さえる | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 36079/115/0/115 = 0% [0-3] (+0; 0) |   |  |
 | handle+rim | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | handle+rim | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 2) |   |  |
-| rim | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 17733/60/1/60 = 2% [0-9] (+0; 1) |   | [画像](examples/l20lite__mug__lying__rim__power.jpg)  |
-| rim | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1221/60/10/60 = 17% [9-28] (+0; 7) |   | [画像](examples/l20lite__mug__lying__rim__multi_tip.jpg)  |
+| rim | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 17733/60/1/60 = 2% [0-9] (+1; 1) |   | [画像](examples/l20lite__mug__lying__rim__power.jpg)  |
+| rim | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1221/60/10/60 = 17% [9-28] (+2; 9) |   | [画像](examples/l20lite__mug__lying__rim__multi_tip.jpg)  |
 | rim | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 903/60/8/60 = 13% [7-24] (+4; 5) |   | [画像](examples/l20lite__mug__lying__rim__tripod.jpg)  |
 | rim | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 824/120/7/120 = 6% [3-12] (+4; 3) |   | [画像](examples/l20lite__mug__lying__rim__pinch_ti.jpg)  |
 | rim | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 873/60/5/60 = 8% [4-18] (+6; 3) |   | [画像](examples/l20lite__mug__lying__rim__pinch_tm.jpg)  |
@@ -64,8 +66,8 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 16302/120/0/120 = 0% [0-3] (+0; 0) |   |  |
-| body | 4-5指つまみ(掌なし) | **成立** |  | 179 (7%) | 273/274 = 100% [98-100] | 99%/100%/99% | 1/12/64 → 3/34/167 | 1350/60/33/60 = 55% [42-67] (+98; 131) | top:124 side:103 oblique:46 ; palm sideways/thumb level:139 palm down/thumb level:134 | [画像](examples/l20lite__mug__upright__body__multi_tip.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 7 |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 16628/180/0/180 = 0% [0-2] (+0; 0) |   |  |
+| body | 4-5指つまみ(掌なし) | **成立** |  | 179 (7%) | 273/274 = 100% [98-100] | 99%/100%/99% | 1/12/64 → 3/34/167 | 1350/60/33/60 = 55% [42-67] (+107; 140) | top:124 side:103 oblique:46 ; palm sideways/thumb level:139 palm down/thumb level:134 | [画像](examples/l20lite__mug__upright__body__multi_tip.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 7 |
 | body | 3指つまみ | **成立** |  | 10 (0%) | 10/11 = 91% [62-98] | 100%/100%/100% | 0/0/1 → 0/0/8 | 593/60/19/60 = 32% [21-44] (+62; 77) | side:7 top:2 oblique:1 ; palm sideways/thumb level:8 palm down/thumb level:2 | [画像](examples/l20lite__mug__upright__body__tripod.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 245 |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 627/60/18/60 = 30% [20-43] (+26; 28) |   | [画像](examples/l20lite__mug__upright__body__pinch_ti.jpg)  |
 | body | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 757/60/24/60 = 40% [29-53] (+5; 12) |   | [画像](examples/l20lite__mug__upright__body__pinch_tm.jpg)  |
@@ -76,7 +78,7 @@
 | body | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 29 (1%) | 30/30 = 100% [89-100] | 100%/100%/100% | 0/1/7 → 0/1/23 | 0/0/- (+9; 9) | top:23 side:4 oblique:3 ; palm down/thumb level:24 palm sideways/thumb level:6 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 55 |
 | body | その他 | **未確認** | 探索不足 | 0 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body+handle | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
-| body+handle | 4-5指つまみ(掌なし) | **成立** |  | 47 (2%) | 55/60 = 92% [82-96] | 100%/95%/100% | 0/2/13 → 1/5/39 | 0/0/- (+11; 11) | top:37 side:10 oblique:8 ; palm down/thumb level:39 palm sideways/thumb level:16 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 34 |
+| body+handle | 4-5指つまみ(掌なし) | **成立** |  | 47 (2%) | 55/60 = 92% [82-96] | 100%/95%/100% | 0/2/13 → 1/5/39 | 0/0/- (+13; 13) | top:37 side:10 oblique:8 ; palm down/thumb level:39 palm sideways/thumb level:16 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 34 |
 | body+handle | 3指つまみ | **成立** |  | 11 (0%) | 14/17 = 82% [59-94] | 100%/79%/100% | 0/0/3 → 0/0/8 | 0/0/- (+21; 18) | top:13 oblique:1 ; palm down/thumb level:13 palm down/thumb down:1 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 80 |
 | body+handle | 親指+人差し指 | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+3; 2) |   |  |
 | body+handle | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
@@ -84,13 +86,13 @@
 | body+handle | 横つまみ(親指腹と人差し指の側面) | **持ち上げのみ** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 0) |   |  |
 | body+handle | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 12 (0%) | 15/15 = 100% [80-100] | 100%/93%/100% | 0/0/4 → 0/2/10 | 0/0/- (+10; 10) | top:8 side:4 oblique:3 ; palm down/thumb level:9 palm sideways/thumb level:6 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 298 |
 | body+handle | 穴に指+親指で取っ手を上から押さえる | **成立** |  | 4 (0%) | 5/5 = 100% [57-100] | 100%/60%/100% | 0/0/2 → 0/0/3 | 0/0/- (+1; 1) | top:4 oblique:1 ; palm down/thumb level:4 palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 77 |
-| body+handle+rim | 4-5指つまみ(掌なし) | **成立** |  | 8 (0%) | 6/8 = 75% [41-93] | 100%/100%/100% | 0/0/1 → 0/0/5 | 0/0/- (+3; 3) | side:4 top:2 ; palm sideways/thumb level:4 palm down/thumb level:2 | 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 235 |
+| body+handle+rim | 4-5指つまみ(掌なし) | **成立** |  | 8 (0%) | 6/8 = 75% [41-93] | 100%/100%/100% | 0/0/1 → 0/0/5 | 0/0/- (+5; 4) | side:4 top:2 ; palm sideways/thumb level:4 palm down/thumb level:2 | 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 235 |
 | body+handle+rim | 3指つまみ | **成立** | 生成 | 2 (0%) | 0/2 = 0% [0-66] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 1) |   |  |
 | body+handle+rim | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
 | body+handle+rim | 指と掌で挟む(親指なし) | **持ち上げのみ** | 順位 | 1 (0%) | 1/1 = 100% [21-100] | 100%/0%/100% | 0/0/0 → 0/0/1 | 0/0/- (+0; 0) | top:1 ; palm down/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 261 |
-| body+handle+rim | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 3 (0%) | 2/3 = 67% [21-94] | 100%/100%/100% | 0/0/1 → 0/0/1 | 0/0/- (+0; 0) | top:2 ; palm down/thumb level:2 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 262 |
+| body+handle+rim | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 3 (0%) | 2/3 = 67% [21-94] | 100%/100%/100% | 0/0/1 → 0/0/1 | 0/0/- (+1; 1) | top:2 ; palm down/thumb level:2 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 262 |
 | body+handle+rim | 穴に指+親指で取っ手を上から押さえる | **成立** |  | 0 (0%) | 1/1 = 100% [21-100] | 100%/100%/100% | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) | top:1 ; palm down/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_single_moe_topandside__all_0c1d453.json rank 46 |
-| body+rim | 4-5指つまみ(掌なし) | **成立** |  | 125 (5%) | 132/142 = 93% [88-96] | 95%/100%/100% | 0/2/32 → 2/10/107 | 0/0/- (+30; 30) | top:70 oblique:39 side:23 ; palm down/thumb level:67 palm sideways/thumb level:58 palm sideways/thumb up:5 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 33 |
+| body+rim | 4-5指つまみ(掌なし) | **成立** |  | 125 (5%) | 132/142 = 93% [88-96] | 95%/100%/100% | 0/2/32 → 2/10/107 | 0/0/- (+37; 37) | top:70 oblique:39 side:23 ; palm down/thumb level:67 palm sideways/thumb level:58 palm sideways/thumb up:5 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 33 |
 | body+rim | 3指つまみ | **成立** |  | 10 (0%) | 7/10 = 70% [40-89] | 86%/100%/100% | 0/0/1 → 0/0/7 | 0/0/- (+17; 14) | side:6 oblique:1 ; palm sideways/thumb level:5 palm sideways/thumb down:1 palm down/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 365 |
 | body+rim | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+16; 5) |   |  |
 | body+rim | 親指+中指 | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+5; 1) |   |  |
@@ -101,7 +103,7 @@
 | body+rim | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 14 (1%) | 15/15 = 100% [80-100] | 93%/100%/100% | 0/0/2 → 0/0/9 | 0/0/- (+9; 8) | top:10 oblique:4 side:1 ; palm down/thumb level:9 palm sideways/thumb level:6 | 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 302 |
 | handle | 握り込み(掌+親指+3指以上) | **成立** |  | 5 (0%) | 13/13 = 100% [77-100] | 100%/8%/38% | 0/0/1 → 0/0/4 | 8262/60/9/60 = 15% [8-26] (+0; 9) | top:8 oblique:3 side:2 ; palm down/thumb level:8 palm sideways/thumb level:5 | [画像](examples/l20lite__mug__upright__handle__power.jpg) 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 88 |
 | handle | 4-5指つまみ(掌なし) | **成立** |  | 19 (1%) | 22/22 = 100% [85-100] | 100%/82%/36% | 0/0/4 → 0/1/17 | 801/60/3/60 = 5% [2-14] (+7; 8) | top:16 side:4 oblique:2 ; palm down/thumb level:17 palm sideways/thumb level:4 palm down/thumb down:1 | [画像](examples/l20lite__mug__upright__handle__multi_tip.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 218 |
-| handle | 3指つまみ | **成立** |  | 25 (1%) | 26/27 = 96% [82-99] | 92%/62%/50% | 0/0/5 → 0/1/23 | 449/60/6/60 = 10% [5-20] (+72; 53) | top:10 side:9 oblique:7 ; palm sideways/thumb level:15 palm down/thumb level:11 | [画像](examples/l20lite__mug__upright__handle__tripod.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 53 |
+| handle | 3指つまみ | **成立** |  | 25 (1%) | 26/27 = 96% [82-99] | 92%/62%/50% | 0/0/5 → 0/1/23 | 449/60/6/60 = 10% [5-20] (+73; 54) | top:10 side:9 oblique:7 ; palm sideways/thumb level:15 palm down/thumb level:11 | [画像](examples/l20lite__mug__upright__handle__tripod.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 53 |
 | handle | 親指+人差し指 | **成立** | 順位 | 2 (0%) | 2/2 = 100% [34-100] | 50%/100%/0% | 0/0/0 → 0/0/2 | 426/60/5/60 = 8% [4-18] (+44; 24) | side:2 ; palm sideways/thumb level:2 | [画像](examples/l20lite__mug__upright__handle__pinch_ti.jpg) 2026-12-09_l20lite/trials/mug_seed0_full_diffusion__all_0c1d453.json rank 257 |
 | handle | 親指+中指 | **成立** |  | 0 (0%) | 1/1 = 100% [21-100] | 0%/100%/100% | 0/0/0 → 0/0/0 | 811/120/12/120 = 10% [6-17] (+5; 3) | top:1 ; palm down/thumb level:1 | [画像](examples/l20lite__mug__upright__handle__pinch_tm.jpg) 2026-12-09_l20lite/trials/mug_seed0_single_moe_topandside__all_0c1d453.json rank 87 |
 | handle | 親指+薬指/小指 | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 0) |   |  |
@@ -109,16 +111,16 @@
 | handle | 引っ掛け(指1本) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 7767/120/5/120 = 4% [2-9] (+0; 0) |   | [画像](examples/l20lite__mug__upright__handle__hook1.jpg)  |
 | handle | 引っ掛け(指2本) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/88/0/88 = 0% [0-4] (+4; 1) |   |  |
 | handle | 引っ掛け(3本以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| handle | 指と掌で挟む(親指なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 2) |   |  |
-| handle | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 5 (0%) | 5/6 = 83% [44-97] | 100%/80%/20% | 0/0/0 → 0/0/3 | 18002/120/0/120 = 0% [0-3] (+31; 22) | side:2 top:2 oblique:1 ; palm sideways/thumb level:4 palm down/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 169 |
-| handle | 穴に指+親指で取っ手を上から押さえる | **成立** |  | 1 (0%) | 2/2 = 100% [34-100] | 100%/0%/50% | 0/0/0 → 0/0/0 | 16978/120/1/120 = 1% [0-5] (+5; 3) | oblique:1 top:1 ; palm sideways/thumb level:1 palm down/thumb level:1 | [画像](examples/l20lite__mug__upright__handle__through_thumb_top.jpg) 2026-12-09_l20lite/trials/mug_seed2_single_diffusion__all_0c1d453.json rank 369 |
+| handle | 指と掌で挟む(親指なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+3; 3) |   |  |
+| handle | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 5 (0%) | 5/6 = 83% [44-97] | 100%/80%/20% | 0/0/0 → 0/0/3 | 18002/120/0/120 = 0% [0-3] (+32; 23) | side:2 top:2 oblique:1 ; palm sideways/thumb level:4 palm down/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 169 |
+| handle | 穴に指+親指で取っ手を上から押さえる | **成立** |  | 1 (0%) | 2/2 = 100% [34-100] | 100%/0%/50% | 0/0/0 → 0/0/0 | 16978/120/1/120 = 1% [0-5] (+6; 4) | oblique:1 top:1 ; palm sideways/thumb level:1 palm down/thumb level:1 | [画像](examples/l20lite__mug__upright__handle__through_thumb_top.jpg) 2026-12-09_l20lite/trials/mug_seed2_single_diffusion__all_0c1d453.json rank 369 |
 | handle | その他 | **未確認** | 探索不足 | 3 (0%) | 0/3 = 0% [0-56] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | handle | through_4f | **不可能** | 手の機構 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   | 取っ手の穴に四指を通す握り込み: 四指の幅は 81 mm (指腹の間隔 65.6 mm + 指の太さ 16 mm)、穴は約 28 x 43 mm。入らない |
 | handle+rim | 4-5指つまみ(掌なし) | **成立** | 順位 | 9 (0%) | 1/9 = 11% [2-44] | 100%/100%/0% | 0/0/0 → 0/0/1 | 0/0/- (+1; 1) | side:1 ; palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 348 |
 | handle+rim | 3指つまみ | **成立** | 順位 | 2 (0%) | 1/2 = 50% [9-91] | 100%/100%/100% | 0/0/0 → 0/0/1 | 0/0/- (+2; 1) | oblique:1 ; palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed1_single_diffusion__all_0c1d453.json rank 310 |
 | handle+rim | 横つまみ(親指腹と人差し指の側面) | **持ち上げのみ** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 0) |   |  |
-| handle+rim | 穴に指+親指(胴や側面を押さえる) | **持ち上げのみ** | 順位 | 4 (0%) | 1/4 = 25% [5-70] | 0%/100%/100% | 0/0/0 → 0/0/1 | 0/0/- (+0; 0) | oblique:1 ; palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed2_full_diffusion__all_0c1d453.json rank 328 |
-| rim | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 3285/120/0/120 = 0% [0-3] (+0; 0) |   |  |
+| handle+rim | 穴に指+親指(胴や側面を押さえる) | **成立** | 順位 | 4 (0%) | 1/4 = 25% [5-70] | 0%/100%/100% | 0/0/0 → 0/0/1 | 0/0/- (+1; 1) | oblique:1 ; palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/mug_seed2_full_diffusion__all_0c1d453.json rank 328 |
+| rim | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 3503/180/0/180 = 0% [0-2] (+0; 0) |   |  |
 | rim | 4-5指つまみ(掌なし) | **成立** |  | 8 (0%) | 4/8 = 50% [22-78] | 100%/100%/0% | 0/0/2 → 0/0/3 | 423/60/16/60 = 27% [17-39] (+4; 15) | top:2 oblique:2 ; palm down/thumb level:4 | [画像](examples/l20lite__mug__upright__rim__multi_tip.jpg) 2026-12-09_l20lite/trials/mug_seed2_full_diffusion__all_0c1d453.json rank 87 |
 | rim | 3指つまみ | **成立** | 順位 | 1 (0%) | 1/1 = 100% [21-100] | 100%/100%/0% | 0/0/0 → 0/0/1 | 200/60/4/60 = 7% [3-16] (+1; 3) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__mug__upright__rim__tripod.jpg) 2026-12-09_l20lite/trials/mug_seed0_single_diffusion__all_0c1d453.json rank 347 |
 | rim | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 267/120/0/120 = 0% [0-3] (+1; 1) |   |  |
@@ -135,22 +137,22 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20435/101/0/101 = 0% [0-4] (+0; 0) |   |  |
-| body | 4-5指つまみ(掌なし) | **成立** |  | 65 (16%) | 65/65 = 100% [94-100] | 97%/100%/100% | 0/5/24 → 1/7/59 | 1692/60/48/60 = 80% [68-88] (+161; 202) | top:30 oblique:18 side:17 ; palm sideways/thumb level:35 palm down/thumb level:29 palm down/thumb down:1 | [画像](examples/l20lite__mug__upside_down__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 3 |
+| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20707/161/5/161 = 3% [1-7] (+0; 4) |   | [画像](examples/l20lite__mug__upside_down__body__power.jpg)  |
+| body | 4-5指つまみ(掌なし) | **成立** |  | 65 (16%) | 65/65 = 100% [94-100] | 97%/100%/100% | 0/5/24 → 1/7/59 | 1692/60/48/60 = 80% [68-88] (+162; 203) | top:30 oblique:18 side:17 ; palm sideways/thumb level:35 palm down/thumb level:29 palm down/thumb down:1 | [画像](examples/l20lite__mug__upside_down__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 3 |
 | body | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1746/60/3/60 = 5% [2-14] (+6; 8) |   | [画像](examples/l20lite__mug__upside_down__body__tripod.jpg)  |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2139/120/2/120 = 2% [0-6] (+4; 4) |   | [画像](examples/l20lite__mug__upside_down__body__pinch_ti.jpg)  |
 | body | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2138/120/2/120 = 2% [0-6] (+0; 2) |   | [画像](examples/l20lite__mug__upside_down__body__pinch_tm.jpg)  |
 | body | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1747/60/1/60 = 2% [0-9] (+0; 1) |   | [画像](examples/l20lite__mug__upside_down__body__lateral.jpg)  |
-| body | 縁を外から挟む | **成立** |  | 13 (3%) | 11/13 = 85% [58-96] | 91%/100%/100% | 0/0/6 → 0/1/10 | 790/60/35/60 = 58% [46-70] (+443; 417) | top:6 side:4 oblique:1 ; palm down/thumb level:7 palm sideways/thumb level:4 | [画像](examples/l20lite__mug__upside_down__body__rim_outside.jpg) 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 14 |
+| body | 縁を外から挟む | **成立** |  | 13 (3%) | 11/13 = 85% [58-96] | 91%/100%/100% | 0/0/6 → 0/1/10 | 790/60/35/60 = 58% [46-70] (+444; 418) | top:6 side:4 oblique:1 ; palm down/thumb level:7 palm sideways/thumb level:4 | [画像](examples/l20lite__mug__upside_down__body__rim_outside.jpg) 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 14 |
 | body | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 6 (2%) | 4/6 = 67% [30-90] | 100%/100%/100% | 0/0/2 → 0/2/4 | 0/0/- (+16; 16) | top:4 ; palm down/thumb level:4 | 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 11 |
-| body+handle | 4-5指つまみ(掌なし) | **成立** |  | 4 (1%) | 2/4 = 50% [15-85] | 100%/100%/100% | 0/0/1 → 0/0/2 | 0/0/- (+16; 16) | top:2 ; palm down/thumb level:2 | 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 77 |
+| body+handle | 4-5指つまみ(掌なし) | **成立** |  | 4 (1%) | 2/4 = 50% [15-85] | 100%/100%/100% | 0/0/1 → 0/0/2 | 0/0/- (+17; 17) | top:2 ; palm down/thumb level:2 | 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 77 |
 | body+handle | 3指つまみ | **成立** | 順位 | 3 (1%) | 3/3 = 100% [44-100] | 100%/100%/100% | 0/0/0 → 0/0/3 | 0/0/- (+15; 12) | side:2 top:1 ; palm down/thumb level:1 palm sideways/thumb down:1 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 115 |
 | body+handle | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+13; 8) |   |  |
 | body+handle | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+5; 5) |   |  |
 | body+handle | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
-| body+handle | 穴に指+親指(胴や側面を押さえる) | **成立** | 順位 | 3 (1%) | 2/3 = 67% [21-94] | 100%/100%/100% | 0/0/0 → 0/0/1 | 0/0/- (+14; 13) | top:1 oblique:1 ; palm down/thumb level:1 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 310 |
+| body+handle | 穴に指+親指(胴や側面を押さえる) | **成立** | 順位 | 3 (1%) | 2/3 = 67% [21-94] | 100%/100%/100% | 0/0/0 → 0/0/1 | 0/0/- (+18; 16) | top:1 oblique:1 ; palm down/thumb level:1 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 310 |
 | body+rim | 縁を外から挟む | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+6; 6) |   |  |
 | handle | 握り込み(掌+親指+3指以上) | **成立** | 順位 | 1 (0%) | 1/1 = 100% [21-100] | 100%/100%/0% | 0/0/0 → 0/0/1 | 10274/60/10/60 = 17% [9-28] (+2; 12) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__mug__upside_down__handle__power.jpg) 2026-12-09_placements-l20lite/trials/mug@upside_down_seed0_full_diffusion__all_ab25541.json rank 157 |
 | handle | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 828/60/3/60 = 5% [2-14] (+10; 9) |   | [画像](examples/l20lite__mug__upside_down__handle__multi_tip.jpg)  |
@@ -166,7 +168,7 @@
 | handle | 穴に指+親指(胴や側面を押さえる) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21050/120/1/120 = 1% [0-5] (+28; 25) |   | [画像](examples/l20lite__mug__upside_down__handle__through_thumb.jpg)  |
 | handle | 穴に指+親指で取っ手を上から押さえる | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 18296/120/3/120 = 2% [1-7] (+3; 3) |   | [画像](examples/l20lite__mug__upside_down__handle__through_thumb_top.jpg)  |
 | handle | その他 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+3; 3) |   |  |
-| rim | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21345/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| rim | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 41345/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | rim | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 28425/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | rim | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 25063/66/0/66 = 0% [0-6] (+0; 0) |   |  |
 | rim | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 26816/80/0/80 = 0% [0-5] (+0; 0) |   |  |
@@ -180,14 +182,15 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/13/1/13 = 8% [1-33] (+2; 2) |   | [画像](examples/l20lite__bottle__lying__body__power.jpg)  |
-| body | 4-5指つまみ(掌なし) | **成立** |  | 25 (6%) | 19/25 = 76% [57-89] | 95%/100%/100% | 0/1/8 → 1/10/18 | 1505/60/43/60 = 72% [59-81] (+34; 49) | top:14 oblique:5 ; palm sideways/thumb level:11 palm down/thumb level:8 | [画像](examples/l20lite__bottle__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/bottle@lying_seed0_full_diffusion__all_ab25541.json rank 3 |
+| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/13/1/13 = 8% [1-33] (+3; 2) |   | [画像](examples/l20lite__bottle__lying__body__power.jpg)  |
+| body | 4-5指つまみ(掌なし) | **成立** |  | 25 (6%) | 19/25 = 76% [57-89] | 95%/100%/100% | 0/1/8 → 1/10/18 | 1505/60/43/60 = 72% [59-81] (+39; 53) | top:14 oblique:5 ; palm sideways/thumb level:11 palm down/thumb level:8 | [画像](examples/l20lite__bottle__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/bottle@lying_seed0_full_diffusion__all_ab25541.json rank 3 |
 | body | 3指つまみ | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 976/60/4/60 = 7% [3-16] (+3; 2) |   | [画像](examples/l20lite__bottle__lying__body__tripod.jpg)  |
 | body | 親指+人差し指 | **持ち上げのみ** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 1041/120/0/120 = 0% [0-3] (+1; 0) |   |  |
 | body | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1163/120/1/120 = 1% [0-5] (+0; 1) |   | [画像](examples/l20lite__bottle__lying__body__pinch_tm.jpg)  |
 | body | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1186/60/5/60 = 8% [4-18] (+0; 2) |   | [画像](examples/l20lite__bottle__lying__body__lateral.jpg)  |
 | body | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
+| body+cap | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+4; 3) |   |  |
 | body+cap | 4-5指つまみ(掌なし) | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 1) |   |  |
 | body+cap | 3指つまみ | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 0) |   |  |
 | body+cap+neck | 4-5指つまみ(掌なし) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 0) |   |  |
@@ -201,7 +204,7 @@
 | cap | 横つまみ(親指腹と人差し指の側面) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2352/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | cap | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | cap+neck | 4-5指つまみ(掌なし) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 0) |   |  |
-| neck | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20220/74/0/74 = 0% [0-5] (+0; 0) |   |  |
+| neck | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21065/134/0/134 = 0% [0-3] (+0; 0) |   |  |
 | neck | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1868/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | neck | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1231/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | neck | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 651/120/0/120 = 0% [0-3] (+0; 0) |   |  |
@@ -262,7 +265,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20195/72/2/72 = 3% [1-10] (+2; 4) |   | [画像](examples/l20lite__pillbottle__lying__body__power.jpg)  |
+| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20195/72/2/72 = 3% [1-10] (+3; 4) |   | [画像](examples/l20lite__pillbottle__lying__body__power.jpg)  |
 | body | 4-5指つまみ(掌なし) | **成立** |  | 23 (6%) | 23/23 = 100% [86-100] | 100%/100%/96% | 1/4/15 → 1/10/21 | 1338/60/57/60 = 95% [86-98] (+71; 125) | top:19 oblique:2 side:2 ; palm down/thumb level:12 palm sideways/thumb level:9 palm sideways/thumb up:2 | [画像](examples/l20lite__pillbottle__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/pillbottle@lying_seed0_full_diffusion__all_ab25541.json rank 0 |
 | body | 3指つまみ | **成立** | 順位 | 3 (1%) | 2/3 = 67% [21-94] | 100%/100%/50% | 0/0/0 → 0/0/2 | 1130/60/52/60 = 87% [76-93] (+3; 53) | top:1 side:1 ; palm sideways/thumb level:2 | [画像](examples/l20lite__pillbottle__lying__body__tripod.jpg) 2026-12-09_placements-l20lite/trials/pillbottle@lying_seed0_full_diffusion__all_ab25541.json rank 161 |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1099/60/41/60 = 68% [56-79] (+5; 35) |   | [画像](examples/l20lite__pillbottle__lying__body__pinch_ti.jpg)  |
@@ -270,10 +273,10 @@
 | body | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1496/60/33/60 = 55% [42-67] (+7; 36) |   | [画像](examples/l20lite__pillbottle__lying__body__lateral.jpg)  |
 | body | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| body+cap | 4-5指つまみ(掌なし) | **成立** | 順位 | 3 (1%) | 3/3 = 100% [44-100] | 100%/67%/100% | 0/0/0 → 0/0/3 | 0/0/- (+19; 19) | oblique:2 top:1 ; palm sideways/thumb level:3 | 2026-12-09_placements-l20lite/trials/pillbottle@lying_seed0_full_diffusion__all_ab25541.json rank 118 |
+| body+cap | 4-5指つまみ(掌なし) | **成立** | 順位 | 3 (1%) | 3/3 = 100% [44-100] | 100%/67%/100% | 0/0/0 → 0/0/3 | 0/0/- (+21; 21) | oblique:2 top:1 ; palm sideways/thumb level:3 | 2026-12-09_placements-l20lite/trials/pillbottle@lying_seed0_full_diffusion__all_ab25541.json rank 118 |
 | body+cap | 3指つまみ | **成立** | 順位 | 2 (0%) | 2/2 = 100% [34-100] | 50%/100%/100% | 0/0/0 → 0/0/2 | 0/0/- (+2; 2) | top:1 side:1 ; palm down/thumb level:1 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/pillbottle@lying_seed0_full_diffusion__all_ab25541.json rank 102 |
-| cap | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20809/80/0/80 = 0% [0-5] (+0; 0) |   |  |
-| cap | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2094/60/18/60 = 30% [20-43] (+31; 45) |   | [画像](examples/l20lite__pillbottle__lying__cap__multi_tip.jpg)  |
+| cap | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21226/140/1/140 = 1% [0-4] (+0; 1) |   | [画像](examples/l20lite__pillbottle__lying__cap__power.jpg)  |
+| cap | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2094/60/18/60 = 30% [20-43] (+35; 46) |   | [画像](examples/l20lite__pillbottle__lying__cap__multi_tip.jpg)  |
 | cap | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1897/60/16/60 = 27% [17-39] (+14; 29) |   | [画像](examples/l20lite__pillbottle__lying__cap__tripod.jpg)  |
 | cap | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1318/60/9/60 = 15% [8-26] (+5; 5) |   | [画像](examples/l20lite__pillbottle__lying__cap__pinch_ti.jpg)  |
 | cap | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1512/60/10/60 = 17% [9-28] (+2; 7) |   | [画像](examples/l20lite__pillbottle__lying__cap__pinch_tm.jpg)  |
@@ -313,8 +316,8 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20114/64/0/64 = 0% [0-6] (+0; 0) |   |  |
-| body | 4-5指つまみ(掌なし) | **成立** |  | 8 (2%) | 8/8 = 100% [68-100] | 100%/100%/88% | 0/0/3 → 1/4/8 | 1117/60/41/60 = 68% [56-79] (+49; 84) | top:8 ; palm down/thumb level:8 | [画像](examples/l20lite__can__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 51 |
+| body | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21082/124/12/124 = 10% [6-16] (+0; 7) |   | [画像](examples/l20lite__can__lying__body__power.jpg)  |
+| body | 4-5指つまみ(掌なし) | **成立** |  | 8 (2%) | 8/8 = 100% [68-100] | 100%/100%/88% | 0/0/3 → 1/4/8 | 1117/60/41/60 = 68% [56-79] (+51; 86) | top:8 ; palm down/thumb level:8 | [画像](examples/l20lite__can__lying__body__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 51 |
 | body | 3指つまみ | **成立** | 順位 | 3 (1%) | 1/3 = 33% [6-79] | 100%/100%/100% | 0/0/0 → 0/1/1 | 673/60/31/60 = 52% [39-64] (+11; 34) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__can__lying__body__tripod.jpg) 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 145 |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 668/60/21/60 = 35% [24-48] (+6; 16) |   | [画像](examples/l20lite__can__lying__body__pinch_ti.jpg)  |
 | body | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 771/60/22/60 = 37% [26-49] (+0; 10) |   | [画像](examples/l20lite__can__lying__body__pinch_tm.jpg)  |
@@ -322,9 +325,9 @@
 | body | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1304/60/9/60 = 15% [8-26] (+10; 17) |   | [画像](examples/l20lite__can__lying__body__lateral.jpg)  |
 | body | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body | その他 | **未確認** | 探索不足 | 2 (0%) | 0/2 = 0% [0-66] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| body+top | 4-5指つまみ(掌なし) | **成立** | 順位 | 7 (2%) | 6/7 = 86% [49-97] | 100%/100%/100% | 0/0/0 → 0/1/5 | 0/0/- (+56; 53) | top:5 oblique:1 ; palm down/thumb level:5 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 143 |
-| body+top | 3指つまみ | **成立** | 順位 | 5 (1%) | 5/5 = 100% [57-100] | 80%/100%/100% | 0/0/0 → 0/1/3 | 0/0/- (+8; 4) | top:4 side:1 ; palm down/thumb level:4 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 151 |
-| top | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20218/77/0/77 = 0% [0-5] (+0; 0) |   |  |
+| body+top | 4-5指つまみ(掌なし) | **成立** | 順位 | 7 (2%) | 6/7 = 86% [49-97] | 100%/100%/100% | 0/0/0 → 0/1/5 | 0/0/- (+58; 54) | top:5 oblique:1 ; palm down/thumb level:5 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 143 |
+| body+top | 3指つまみ | **成立** | 順位 | 5 (1%) | 5/5 = 100% [57-100] | 80%/100%/100% | 0/0/0 → 0/1/3 | 0/0/- (+9; 4) | top:4 side:1 ; palm down/thumb level:4 palm sideways/thumb level:1 | 2026-12-09_placements-l20lite/trials/can@lying_seed0_full_diffusion__all_ab25541.json rank 151 |
+| top | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21350/137/2/137 = 1% [0-5] (+0; 1) |   | [画像](examples/l20lite__can__lying__top__power.jpg)  |
 | top | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 816/60/16/60 = 27% [17-39] (+0; 13) |   | [画像](examples/l20lite__can__lying__top__multi_tip.jpg)  |
 | top | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 741/60/11/60 = 18% [11-30] (+0; 7) |   | [画像](examples/l20lite__can__lying__top__tripod.jpg)  |
 | top | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 556/60/15/60 = 25% [16-37] (+0; 10) |   | [画像](examples/l20lite__can__lying__top__pinch_ti.jpg)  |
@@ -367,7 +370,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| bottom | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20784/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| bottom | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20974/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | bottom | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/0/- (+0; 0) |   |  |
 | bottom | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/0/- (+0; 0) |   |  |
 | bottom | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/0/- (+0; 0) |   |  |
@@ -379,28 +382,29 @@
 | bottom+rim | 引っ掛け(3本以上) | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | bottom+rim+wall | 親指+人差し指 | **成立** | 順位 | 1 (0%) | 1/1 = 100% [21-100] | 100%/100%/100% | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) | top:1 ; palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/flat_cup_seed2_single_diffusion__all_0c1d453.json rank 290 |
 | bottom+wall | 3指つまみ | **成立** | 順位 | 1 (0%) | 1/1 = 100% [21-100] | 100%/100%/100% | 0/0/0 → 0/0/1 | 0/0/- (+0; 0) | top:1 ; palm sideways/thumb level:1 | 2026-12-09_l20lite/trials/flat_cup_seed2_full_diffusion__all_0c1d453.json rank 321 |
-| rim | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 13035/60/7/60 = 12% [6-22] (+0; 2) |   | [画像](examples/l20lite__flat_cup__upright__rim__power.jpg)  |
-| rim | 4-5指つまみ(掌なし) | **成立** |  | 37 (2%) | 48/57 = 84% [73-91] | 100%/100%/0% | 0/1/4 → 1/12/17 | 414/60/2/60 = 3% [1-11] (+14; 16) | top:40 oblique:6 side:2 ; palm down/thumb level:40 palm sideways/thumb level:8 | [画像](examples/l20lite__flat_cup__upright__rim__multi_tip.jpg) 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 171 |
+| rim | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 13035/60/7/60 = 12% [6-22] (+2; 4) |   | [画像](examples/l20lite__flat_cup__upright__rim__power.jpg)  |
+| rim | 4-5指つまみ(掌なし) | **成立** |  | 37 (2%) | 48/57 = 84% [73-91] | 100%/100%/0% | 0/1/4 → 1/12/17 | 414/60/2/60 = 3% [1-11] (+20; 20) | top:40 oblique:6 side:2 ; palm down/thumb level:40 palm sideways/thumb level:8 | [画像](examples/l20lite__flat_cup__upright__rim__multi_tip.jpg) 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 171 |
 | rim | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 187/60/5/60 = 8% [4-18] (+0; 3) |   | [画像](examples/l20lite__flat_cup__upright__rim__tripod.jpg)  |
 | rim | 親指+人差し指 | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 302/120/3/120 = 2% [1-7] (+1; 0) |   | [画像](examples/l20lite__flat_cup__upright__rim__pinch_ti.jpg)  |
 | rim | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 418/120/12/120 = 10% [6-17] (+1; 2) |   | [画像](examples/l20lite__flat_cup__upright__rim__pinch_tm.jpg)  |
 | rim | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | rim | 横つまみ(親指腹と人差し指の側面) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1114/120/0/120 = 0% [0-3] (+1; 0) |   |  |
-| rim | 縁を外から挟む | **成立** | 順位 | 9 (0%) | 1/9 = 11% [2-44] | 100%/100%/0% | 0/0/0 → 0/1/1 | 428/120/3/120 = 2% [1-7] (+26; 23) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__flat_cup__upright__rim__rim_outside.jpg) 2026-12-09_l20lite/trials/flat_cup_seed1_single_diffusion__all_0c1d453.json rank 122 |
+| rim | 縁を外から挟む | **成立** | 順位 | 9 (0%) | 1/9 = 11% [2-44] | 100%/100%/0% | 0/0/0 → 0/1/1 | 428/120/3/120 = 2% [1-7] (+27; 23) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__flat_cup__upright__rim__rim_outside.jpg) 2026-12-09_l20lite/trials/flat_cup_seed1_single_diffusion__all_0c1d453.json rank 122 |
 | rim | 引っ掛け(指2本) | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | rim | 引っ掛け(3本以上) | **未確認** | 探索不足 | 3 (0%) | 0/3 = 0% [0-56] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | rim | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | rim | その他 | **未確認** | 探索不足 | 8 (0%) | 0/8 = 0% [0-32] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| rim+wall | 4-5指つまみ(掌なし) | **成立** |  | 57 (2%) | 86/93 = 92% [85-96] | 100%/99%/33% | 1/2/6 → 5/26/42 | 0/0/- (+40; 37) | top:76 oblique:9 side:1 ; palm down/thumb level:78 palm sideways/thumb level:8 | 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 160 |
-| rim+wall | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+14; 9) |   |  |
+| rim+wall | 握り込み(掌+親指+3指以上) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 0) |   |  |
+| rim+wall | 4-5指つまみ(掌なし) | **成立** |  | 57 (2%) | 86/93 = 92% [85-96] | 100%/99%/33% | 1/2/6 → 5/26/42 | 0/0/- (+54; 50) | top:76 oblique:9 side:1 ; palm down/thumb level:78 palm sideways/thumb level:8 | 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 160 |
+| rim+wall | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+15; 9) |   |  |
 | rim+wall | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+36; 15) |   |  |
 | rim+wall | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+11; 3) |   |  |
 | rim+wall | 親指+薬指/小指 | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 0) |   |  |
 | rim+wall | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+41; 10) |   |  |
-| rim+wall | 縁を外から挟む | **成立** |  | 32 (1%) | 36/41 = 88% [74-95] | 94%/94%/36% | 0/0/1 → 0/12/21 | 0/0/- (+29; 22) | side:30 oblique:4 top:2 ; palm sideways/thumb level:31 palm down/thumb level:5 | 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 197 |
-| wall | 握り込み(掌+親指+3指以上) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20260/71/2/71 = 3% [1-10] (+0; 0) |   | [画像](examples/l20lite__flat_cup__upright__wall__power.jpg)  |
-| wall | 4-5指つまみ(掌なし) | **成立** | 順位 | 3 (0%) | 3/3 = 100% [44-100] | 100%/100%/0% | 0/0/0 → 0/2/2 | 806/60/23/60 = 38% [27-51] (+27; 49) | oblique:2 side:1 ; palm sideways/thumb level:3 | [画像](examples/l20lite__flat_cup__upright__wall__multi_tip.jpg) 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 164 |
-| wall | 3指つまみ | **成立** | 順位 | 2 (0%) | 2/2 = 100% [34-100] | 100%/100%/100% | 0/0/0 → 0/1/2 | 446/60/16/60 = 27% [17-39] (+30; 44) | top:1 oblique:1 ; palm sideways/thumb level:1 palm down/thumb level:1 | [画像](examples/l20lite__flat_cup__upright__wall__tripod.jpg) 2026-12-09_l20lite/trials/flat_cup_seed1_single_diffusion__all_0c1d453.json rank 149 |
+| rim+wall | 縁を外から挟む | **成立** |  | 32 (1%) | 36/41 = 88% [74-95] | 94%/94%/36% | 0/0/1 → 0/12/21 | 0/0/- (+30; 23) | side:30 oblique:4 top:2 ; palm sideways/thumb level:31 palm down/thumb level:5 | 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 197 |
+| wall | 握り込み(掌+親指+3指以上) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20631/131/2/131 = 2% [0-5] (+0; 0) |   | [画像](examples/l20lite__flat_cup__upright__wall__power.jpg)  |
+| wall | 4-5指つまみ(掌なし) | **成立** | 順位 | 3 (0%) | 3/3 = 100% [44-100] | 100%/100%/0% | 0/0/0 → 0/2/2 | 806/60/23/60 = 38% [27-51] (+28; 50) | oblique:2 side:1 ; palm sideways/thumb level:3 | [画像](examples/l20lite__flat_cup__upright__wall__multi_tip.jpg) 2026-12-09_l20lite/trials/flat_cup_seed0_full_diffusion__all_0c1d453.json rank 164 |
+| wall | 3指つまみ | **成立** | 順位 | 2 (0%) | 2/2 = 100% [34-100] | 100%/100%/100% | 0/0/0 → 0/1/2 | 446/60/16/60 = 27% [17-39] (+31; 45) | top:1 oblique:1 ; palm sideways/thumb level:1 palm down/thumb level:1 | [画像](examples/l20lite__flat_cup__upright__wall__tripod.jpg) 2026-12-09_l20lite/trials/flat_cup_seed1_single_diffusion__all_0c1d453.json rank 149 |
 | wall | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 321/60/22/60 = 37% [26-49] (+23; 35) |   | [画像](examples/l20lite__flat_cup__upright__wall__pinch_ti.jpg)  |
 | wall | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 524/60/33/60 = 55% [42-67] (+6; 23) |   | [画像](examples/l20lite__flat_cup__upright__wall__pinch_tm.jpg)  |
 | wall | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
@@ -413,7 +417,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| bottom | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 23719/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| bottom | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 23863/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | bottom | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/4/0/4 = 0% [0-49] (+0; 0) |   |  |
 | bottom | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/15/0/15 = 0% [0-20] (+0; 0) |   |  |
 | bottom | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/18/0/18 = 0% [0-18] (+0; 0) |   |  |
@@ -422,7 +426,7 @@
 | bottom | 横つまみ(親指腹と人差し指の側面) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/11/0/11 = 0% [0-26] (+0; 0) |   |  |
 | bottom | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | bottom | その他 | **未確認** | 探索不足 | 5 (1%) | 0/5 = 0% [0-43] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| rim | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21226/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| rim | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 41226/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | rim | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 24856/63/8/63 = 13% [7-23] (+0; 8) |   | [画像](examples/l20lite__flat_cup__upside_down__rim__multi_tip.jpg)  |
 | rim | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 24006/63/0/63 = 0% [0-6] (+0; 0) |   |  |
 | rim | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 24192/68/0/68 = 0% [0-5] (+0; 0) |   |  |
@@ -433,8 +437,8 @@
 | rim | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | rim+wall | 4-5指つまみ(掌なし) | **成立** | 順位 | 8 (2%) | 8/8 = 100% [68-100] | 100%/100%/38% | 0/0/0 → 0/2/8 | 0/0/- (+11; 11) | top:8 ; palm down/thumb level:8 | 2026-12-09_placements-l20lite/trials/flat_cup@upside_down_seed0_full_diffusion__all_ab25541.json rank 125 |
 | rim+wall | 縁を外から挟む | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+9; 9) |   |  |
-| wall | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20238/64/0/64 = 0% [0-6] (+0; 0) |   |  |
-| wall | 4-5指つまみ(掌なし) | **成立** | 順位 | 16 (4%) | 16/16 = 100% [81-100] | 100%/100%/38% | 0/0/0 → 0/4/14 | 1678/60/40/60 = 67% [54-77] (+122; 154) | top:12 oblique:3 side:1 ; palm down/thumb level:12 palm sideways/thumb level:4 | [画像](examples/l20lite__flat_cup__upside_down__wall__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/flat_cup@upside_down_seed0_full_diffusion__all_ab25541.json rank 126 |
+| wall | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20699/124/0/124 = 0% [0-3] (+0; 0) |   |  |
+| wall | 4-5指つまみ(掌なし) | **成立** | 順位 | 16 (4%) | 16/16 = 100% [81-100] | 100%/100%/38% | 0/0/0 → 0/4/14 | 1678/60/40/60 = 67% [54-77] (+134; 166) | top:12 oblique:3 side:1 ; palm down/thumb level:12 palm sideways/thumb level:4 | [画像](examples/l20lite__flat_cup__upside_down__wall__multi_tip.jpg) 2026-12-09_placements-l20lite/trials/flat_cup@upside_down_seed0_full_diffusion__all_ab25541.json rank 126 |
 | wall | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1707/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | wall | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1461/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | wall | 親指+中指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1822/120/0/120 = 0% [0-3] (+0; 0) |   |  |
@@ -448,7 +452,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20698/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21341/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 18 (1%) | 0/21 = 0% [0-15] | -/-/- | 0/0/0 → 0/0/0 | 23233/113/0/113 = 0% [0-3] (+0; 0) |   |  |
 | body | 3指つまみ | **未確認** | 探索不足 | 2 (0%) | 0/2 = 0% [0-66] | -/-/- | 0/0/0 → 0/0/0 | 20355/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | body | 親指+人差し指 | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 14337/120/0/120 = 0% [0-3] (+0; 0) |   |  |
@@ -485,18 +489,18 @@
 | body+spout | 親指+中指 | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body+spout | 引っ掛け(指2本) | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | body+spout | 引っ掛け(3本以上) | **未確認** | 探索不足 | 2 (0%) | 0/3 = 0% [0-56] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| handle | 握り込み(掌+親指+3指以上) | **成立** |  | 60 (2%) | 74/74 = 100% [95-100] | 96%/41%/70% | 0/0/15 → 0/1/22 | 7967/60/19/60 = 32% [21-44] (+6; 24) | side:41 top:17 oblique:15 below:1 ; palm sideways/thumb level:41 palm down/thumb level:19 palm down/thumb down:10 | [画像](examples/l20lite__teapot__upright__handle__power.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 39 |
-| handle | 4-5指つまみ(掌なし) | **成立** |  | 67 (3%) | 85/101 = 84% [76-90] | 94%/52%/76% | 0/1/25 → 1/3/40 | 1501/60/6/60 = 10% [5-20] (+13; 14) | side:34 top:27 oblique:24 ; palm sideways/thumb level:45 palm down/thumb level:24 palm sideways/thumb up:7 | [画像](examples/l20lite__teapot__upright__handle__multi_tip.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 19 |
+| handle | 握り込み(掌+親指+3指以上) | **成立** |  | 60 (2%) | 74/74 = 100% [95-100] | 96%/41%/70% | 0/0/15 → 0/1/22 | 7967/60/19/60 = 32% [21-44] (+8; 26) | side:41 top:17 oblique:15 below:1 ; palm sideways/thumb level:41 palm down/thumb level:19 palm down/thumb down:10 | [画像](examples/l20lite__teapot__upright__handle__power.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 39 |
+| handle | 4-5指つまみ(掌なし) | **成立** |  | 67 (3%) | 85/101 = 84% [76-90] | 94%/52%/76% | 0/1/25 → 1/3/40 | 1501/60/6/60 = 10% [5-20] (+15; 15) | side:34 top:27 oblique:24 ; palm sideways/thumb level:45 palm down/thumb level:24 palm sideways/thumb up:7 | [画像](examples/l20lite__teapot__upright__handle__multi_tip.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 19 |
 | handle | 3指つまみ | **成立** |  | 20 (1%) | 22/63 = 35% [24-47] | 91%/9%/64% | 0/0/8 → 0/1/11 | 1657/120/3/120 = 2% [1-7] (+58; 31) | top:9 oblique:6 side:6 below:1 ; palm down/thumb level:9 palm down/thumb down:5 palm sideways/thumb level:5 | [画像](examples/l20lite__teapot__upright__handle__tripod.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 28 |
-| handle | 親指+人差し指 | **成立** | 順位 | 4 (0%) | 3/6 = 50% [19-81] | 67%/0%/0% | 0/0/0 → 0/0/1 | 1485/120/3/120 = 2% [1-7] (+39; 13) | side:2 top:1 ; palm sideways/thumb up:1 palm down/thumb down:1 palm down/thumb level:1 | [画像](examples/l20lite__teapot__upright__handle__pinch_ti.jpg) 2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 147 |
+| handle | 親指+人差し指 | **成立** | 順位 | 4 (0%) | 3/6 = 50% [19-81] | 67%/0%/0% | 0/0/0 → 0/0/1 | 1485/120/3/120 = 2% [1-7] (+40; 13) | side:2 top:1 ; palm sideways/thumb up:1 palm down/thumb down:1 palm down/thumb level:1 | [画像](examples/l20lite__teapot__upright__handle__pinch_ti.jpg) 2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 147 |
 | handle | 親指+中指 | **成立** | 生成 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 2269/120/5/120 = 4% [2-9] (+3; 1) |   | [画像](examples/l20lite__teapot__upright__handle__pinch_tm.jpg)  |
 | handle | 親指+薬指/小指 | **未確認** | 探索不足 | 2 (0%) | 0/2 = 0% [0-66] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | handle | 横つまみ(親指腹と人差し指の側面) | **成立** |  | 4 (0%) | 3/12 = 25% [9-53] | 67%/0%/0% | 0/0/1 → 0/0/2 | 3602/120/3/120 = 2% [1-7] (+8; 2) | side:1 oblique:1 top:1 ; palm sideways/thumb level:2 palm down/thumb level:1 | [画像](examples/l20lite__teapot__upright__handle__lateral.jpg) 2026-12-09_l20lite/trials/teapot_seed1_full_diffusion__all_0c1d453.json rank 84 |
 | handle | 引っ掛け(指1本) | **持ち上げのみ** | 生成 | 0 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 4828/120/6/120 = 5% [2-10] (+5; 0) |   | [画像](examples/l20lite__teapot__upright__handle__hook1.jpg)  |
 | handle | 引っ掛け(指2本) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 10788/60/3/60 = 5% [2-14] (+9; 3) |   | [画像](examples/l20lite__teapot__upright__handle__hook2.jpg)  |
 | handle | 引っ掛け(3本以上) | **成立** | 生成 | 0 (0%) | 0/3 = 0% [0-56] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 1) |   |  |
-| handle | 指と掌で挟む(親指なし) | **成立** |  | 2 (0%) | 3/4 = 75% [30-95] | 67%/33%/100% | 0/0/0 → 0/0/0 | 0/0/- (+2; 0) | side:2 top:1 ; palm sideways/thumb level:1 palm sideways/thumb down:1 palm down/thumb level:1 | 2026-12-09_l20lite/trials/teapot_seed2_single_diffusion__all_0c1d453.json rank 115 |
-| handle | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 30 (1%) | 46/50 = 92% [81-97] | 91%/52%/74% | 0/1/7 → 0/2/8 | 5458/60/2/60 = 3% [1-11] (+18; 16) | top:24 side:11 oblique:10 below:1 ; palm down/thumb level:20 palm sideways/thumb level:13 palm down/thumb down:6 | [画像](examples/l20lite__teapot__upright__handle__through_thumb.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 74 |
+| handle | 指と掌で挟む(親指なし) | **成立** |  | 2 (0%) | 3/4 = 75% [30-95] | 67%/33%/100% | 0/0/0 → 0/0/0 | 0/0/- (+3; 0) | side:2 top:1 ; palm sideways/thumb level:1 palm sideways/thumb down:1 palm down/thumb level:1 | 2026-12-09_l20lite/trials/teapot_seed2_single_diffusion__all_0c1d453.json rank 115 |
+| handle | 穴に指+親指(胴や側面を押さえる) | **成立** |  | 30 (1%) | 46/50 = 92% [81-97] | 91%/52%/74% | 0/1/7 → 0/2/8 | 5458/60/2/60 = 3% [1-11] (+21; 18) | top:24 side:11 oblique:10 below:1 ; palm down/thumb level:20 palm sideways/thumb level:13 palm down/thumb down:6 | [画像](examples/l20lite__teapot__upright__handle__through_thumb.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 74 |
 | handle | 穴に指+親指で取っ手を上から押さえる | **成立** |  | 12 (0%) | 16/20 = 80% [58-92] | 94%/31%/88% | 0/1/3 → 0/0/2 | 3788/60/1/60 = 2% [0-9] (+3; 2) | side:6 top:6 oblique:3 below:1 ; palm sideways/thumb up:6 palm down/thumb level:6 palm sideways/thumb level:2 | [画像](examples/l20lite__teapot__upright__handle__through_thumb_top.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 139 |
 | handle | その他 | **持ち上げのみ** | 生成 | 14 (1%) | 0/50 = 0% [0-7] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 0) |   |  |
 | handle | through_4f | **不可能** | 手の機構 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   | 取っ手の穴に四指を通す握り込み: 四指の幅 81 mm に対し穴の高さは約 50 mm。入らない |
@@ -523,7 +527,7 @@
 | lid+spout | 親指+人差し指 | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | lid+spout | 引っ掛け(3本以上) | **未確認** | 探索不足 | 1 (0%) | 0/2 = 0% [0-66] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | lid+spout | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 1 (0%) | 0/1 = 0% [0-79] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| spout | 握り込み(掌+親指+3指以上) | **成立** |  | 16 (1%) | 14/22 = 64% [43-80] | 64%/86%/86% | 0/1/5 → 0/1/6 | 7599/60/19/60 = 32% [21-44] (+0; 9) | side:10 below:4 ; palm down/thumb down:6 palm up/thumb up:3 palm sideways/thumb level:3 | [画像](examples/l20lite__teapot__upright__spout__power.jpg) 2026-12-09_l20lite/trials/teapot_seed1_single_diffusion__all_0c1d453.json rank 8 |
+| spout | 握り込み(掌+親指+3指以上) | **成立** |  | 16 (1%) | 14/22 = 64% [43-80] | 64%/86%/86% | 0/1/5 → 0/1/6 | 7599/60/19/60 = 32% [21-44] (+1; 9) | side:10 below:4 ; palm down/thumb down:6 palm up/thumb up:3 palm sideways/thumb level:3 | [画像](examples/l20lite__teapot__upright__spout__power.jpg) 2026-12-09_l20lite/trials/teapot_seed1_single_diffusion__all_0c1d453.json rank 8 |
 | spout | 4-5指つまみ(掌なし) | **成立** |  | 84 (4%) | 8/121 = 7% [3-13] | 50%/75%/88% | 0/2/5 → 0/2/6 | 2550/120/1/120 = 1% [0-5] (+1; 1) | side:6 oblique:2 ; palm sideways/thumb up:4 palm sideways/thumb down:1 palm up/thumb up:1 | [画像](examples/l20lite__teapot__upright__spout__multi_tip.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 82 |
 | spout | 3指つまみ | **成立** |  | 134 (6%) | 35/187 = 19% [14-25] | 29%/80%/89% | 1/3/14 → 1/5/15 | 1970/120/1/120 = 1% [0-5] (+6; 2) | side:25 below:4 oblique:3 top:3 ; palm sideways/thumb level:14 palm down/thumb down:9 palm sideways/thumb down:5 | [画像](examples/l20lite__teapot__upright__spout__tripod.jpg) 2026-12-09_l20lite/trials/teapot_seed0_full_diffusion__all_0c1d453.json rank 3 |
 | spout | 親指+人差し指 | **持ち上げのみ** | 生成 | 9 (0%) | 0/11 = 0% [0-26] | -/-/- | 0/0/0 → 0/0/0 | 1523/120/0/120 = 0% [0-3] (+1; 0) |   |  |
@@ -538,7 +542,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20074/65/0/65 = 0% [0-6] (+0; 0) |   |  |
+| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40074/65/0/65 = 0% [0-6] (+0; 0) |   |  |
 | head | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20290/66/0/66 = 0% [0-6] (+0; 0) |   |  |
 | head | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20114/76/0/76 = 0% [0-5] (+0; 0) |   |  |
 | head | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 19009/120/0/120 = 0% [0-3] (+0; 0) |   |  |
@@ -546,7 +550,7 @@
 | head | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | head | 横つまみ(親指腹と人差し指の側面) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21462/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | head | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20067/65/0/65 = 0% [0-6] (+0; 0) |   |  |
+| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40067/65/0/65 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20514/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20190/78/0/78 = 0% [0-5] (+0; 0) |   |  |
 | shaft | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20126/99/0/99 = 0% [0-4] (+0; 0) |   |  |
@@ -559,7 +563,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20127/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40127/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | head | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20376/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20118/92/0/92 = 0% [0-4] (+0; 0) |   |  |
 | head | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 13354/120/0/120 = 0% [0-3] (+0; 0) |   |  |
@@ -567,7 +571,7 @@
 | head | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | head | 横つまみ(親指腹と人差し指の側面) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20922/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20094/61/0/61 = 0% [0-6] (+0; 0) |   |  |
+| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40094/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 8478/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | shaft | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2597/120/0/120 = 0% [0-3] (+3; 3) |   |  |
 | shaft | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1713/60/5/60 = 8% [4-18] (+63; 57) |   | [画像](examples/l20lite__stemfie_screw_short__standing__shaft__pinch_ti.jpg)  |
@@ -582,7 +586,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20076/61/0/61 = 0% [0-6] (+0; 0) |   |  |
+| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40076/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20329/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20126/72/0/72 = 0% [0-5] (+0; 0) |   |  |
 | head | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20111/100/0/100 = 0% [0-4] (+0; 0) |   |  |
@@ -590,7 +594,7 @@
 | head | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | head | 横つまみ(親指腹と人差し指の側面) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 21548/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20077/65/0/65 = 0% [0-6] (+0; 0) |   |  |
+| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40077/65/0/65 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20656/63/0/63 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20270/64/0/64 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20132/92/0/92 = 0% [0-4] (+0; 0) |   |  |
@@ -620,7 +624,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20062/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40062/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20293/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | body | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20088/63/0/63 = 0% [0-6] (+0; 0) |   |  |
 | body | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20069/85/0/85 = 0% [0-4] (+0; 0) |   |  |
@@ -634,7 +638,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20067/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40067/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20585/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | body | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20252/62/0/62 = 0% [0-6] (+0; 0) |   |  |
 | body | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20148/70/0/70 = 0% [0-5] (+0; 0) |   |  |
@@ -648,7 +652,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| end | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20144/61/0/61 = 0% [0-6] (+0; 0) |   |  |
+| end | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40144/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | end | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 6911/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | end | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1595/60/1/60 = 2% [0-9] (+1; 2) |   | [画像](examples/l20lite__stemfie_beam__lying__end__tripod.jpg)  |
 | end | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1018/60/10/60 = 17% [9-28] (+11; 15) |   | [画像](examples/l20lite__stemfie_beam__lying__end__pinch_ti.jpg)  |
@@ -660,7 +664,7 @@
 | end+middle | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+3; 3) |   |  |
 | end+middle | 親指+中指 | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 0) |   |  |
 | end+middle | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 1) |   |  |
-| middle | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20194/61/0/61 = 0% [0-6] (+0; 0) |   |  |
+| middle | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40194/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | middle | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 7290/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | middle | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2468/60/5/60 = 8% [4-18] (+3; 6) |   | [画像](examples/l20lite__stemfie_beam__lying__middle__tripod.jpg)  |
 | middle | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1372/60/12/60 = 20% [12-32] (+6; 15) |   | [画像](examples/l20lite__stemfie_beam__lying__middle__pinch_ti.jpg)  |
@@ -674,7 +678,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20135/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40135/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 10103/120/0/120 = 0% [0-3] (+1; 1) |   |  |
 | body | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2554/60/3/60 = 5% [2-14] (+9; 7) |   | [画像](examples/l20lite__nist_peg_round__lying__body__tripod.jpg)  |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1916/60/16/60 = 27% [17-39] (+13; 18) |   | [画像](examples/l20lite__nist_peg_round__lying__body__pinch_ti.jpg)  |
@@ -688,7 +692,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20137/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40137/60/0/60 = 0% [0-6] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 10270/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | body | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2237/60/1/60 = 2% [0-9] (+0; 1) |   | [画像](examples/l20lite__nist_peg_square__lying__body__tripod.jpg)  |
 | body | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1123/60/12/60 = 20% [12-32] (+4; 6) |   | [画像](examples/l20lite__nist_peg_square__lying__body__pinch_ti.jpg)  |
@@ -702,7 +706,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20155/61/0/61 = 0% [0-6] (+0; 0) |   |  |
+| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40155/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 3527/60/3/60 = 5% [2-14] (+0; 2) |   | [画像](examples/l20lite__nist_bolt_m16__lying__head__multi_tip.jpg)  |
 | head | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1355/60/2/60 = 3% [1-11] (+3; 3) |   | [画像](examples/l20lite__nist_bolt_m16__lying__head__tripod.jpg)  |
 | head | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 957/60/24/60 = 40% [29-53] (+20; 40) |   | [画像](examples/l20lite__nist_bolt_m16__lying__head__pinch_ti.jpg)  |
@@ -716,7 +720,7 @@
 | head+shaft | 親指+中指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+12; 7) |   |  |
 | head+shaft | 親指+薬指/小指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+4; 3) |   |  |
 | head+shaft | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+9; 3) |   |  |
-| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20165/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| shaft | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40165/62/0/62 = 0% [0-6] (+0; 0) |   |  |
 | shaft | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 4064/60/5/60 = 8% [4-18] (+0; 4) |   | [画像](examples/l20lite__nist_bolt_m16__lying__shaft__multi_tip.jpg)  |
 | shaft | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1814/60/11/60 = 18% [11-30] (+4; 13) |   | [画像](examples/l20lite__nist_bolt_m16__lying__shaft__tripod.jpg)  |
 | shaft | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1290/60/18/60 = 30% [20-43] (+4; 20) |   | [画像](examples/l20lite__nist_bolt_m16__lying__shaft__pinch_ti.jpg)  |
@@ -730,7 +734,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20127/60/0/60 = 0% [0-6] (+0; 0) |   |  |
+| head | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40127/61/0/61 = 0% [0-6] (+0; 0) |   |  |
 | head | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2526/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | head | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 639/60/14/60 = 23% [14-35] (+3; 15) |   | [画像](examples/l20lite__nist_bolt_m16__standing__head__tripod.jpg)  |
 | head | 親指+人差し指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 387/60/39/60 = 65% [52-76] (+6; 43) |   | [画像](examples/l20lite__nist_bolt_m16__standing__head__pinch_ti.jpg)  |
@@ -739,15 +743,15 @@
 | head | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 9454/120/0/120 = 0% [0-3] (+1; 1) |   |  |
 | head | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | head | その他 | **未確認** | 探索不足 | 20 (1%) | 0/20 = 0% [0-16] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| head+shaft | 3指つまみ | **成立** |  | 12 (0%) | 18/18 = 100% [82-100] | 94%/100%/100% | 1/1/6 → 1/7/12 | 0/0/- (+28; 23) | side:18 ; palm sideways/thumb level:18 | 2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 0 |
+| head+shaft | 3指つまみ | **成立** |  | 12 (0%) | 18/18 = 100% [82-100] | 94%/100%/100% | 1/1/6 → 1/7/12 | 0/0/- (+54; 49) | side:18 ; palm sideways/thumb level:18 | 2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 0 |
 | head+shaft | 親指+人差し指 | **成立** | 生成 | 4 (0%) | 0/4 = 0% [0-49] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+34; 25) |   |  |
 | head+shaft | 親指+中指 | **成立** | 生成 | 2 (0%) | 0/2 = 0% [0-66] | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+46; 33) |   |  |
 | head+shaft | 親指+薬指/小指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+6; 5) |   |  |
 | head+shaft | 横つまみ(親指腹と人差し指の側面) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+2; 2) |   |  |
-| head+shaft | 指と掌で挟む(親指なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+1; 1) |   |  |
-| shaft | 握り込み(掌+親指+3指以上) | **持ち上げのみ** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 9858/120/1/120 = 1% [0-5] (+0; 0) |   | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__power.jpg)  |
+| head+shaft | 指と掌で挟む(親指なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+9; 9) |   |  |
+| shaft | 握り込み(掌+親指+3指以上) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 29858/163/2/163 = 1% [0-4] (+0; 1) |   | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__power.jpg)  |
 | shaft | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 481/120/1/120 = 1% [0-5] (+0; 1) |   | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__multi_tip.jpg)  |
-| shaft | 3指つまみ | **成立** |  | 44 (2%) | 55/55 = 100% [93-100] | 100%/89%/89% | 0/0/14 → 1/10/44 | 296/60/11/60 = 18% [11-30] (+44; 42) | side:49 oblique:3 top:3 ; palm sideways/thumb level:51 palm down/thumb level:4 | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__tripod.jpg) 2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 26 |
+| shaft | 3指つまみ | **成立** |  | 44 (2%) | 55/55 = 100% [93-100] | 100%/89%/89% | 0/0/14 → 1/10/44 | 296/60/11/60 = 18% [11-30] (+51; 49) | side:49 oblique:3 top:3 ; palm sideways/thumb level:51 palm down/thumb level:4 | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__tripod.jpg) 2026-12-09_l20lite/trials/nist_bolt_m16_seed0_full_diffusion__all_0c1d453.json rank 26 |
 | shaft | 親指+人差し指 | **成立** |  | 16 (1%) | 10/20 = 50% [30-70] | 100%/20%/30% | 0/0/3 → 0/4/7 | 250/60/36/60 = 60% [47-71] (+104; 118) | side:6 oblique:4 ; palm sideways/thumb level:10 | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__pinch_ti.jpg) 2026-12-09_l20lite/trials/nist_bolt_m16_seed0_single_diffusion__all_0c1d453.json rank 33 |
 | shaft | 親指+中指 | **成立** | 順位 | 18 (1%) | 9/20 = 45% [26-66] | 100%/100%/100% | 0/0/0 → 0/0/9 | 406/60/32/60 = 53% [41-65] (+72; 82) | top:8 oblique:1 ; palm down/thumb level:9 | [画像](examples/l20lite__nist_bolt_m16__standing__shaft__pinch_tm.jpg) 2026-12-09_l20lite/trials/nist_bolt_m16_seed0_single_diffusion__all_0c1d453.json rank 184 |
 | shaft | 親指+薬指/小指 | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+12; 11) |   |  |
@@ -760,7 +764,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20147/62/0/62 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40147/62/0/62 = 0% [0-6] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 3445/120/0/120 = 0% [0-3] (+0; 0) |   |  |
 | body | 3指つまみ | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 1042/60/2/60 = 3% [1-11] (+15; 11) |   | [画像](examples/l20lite__nist_nut_m16__flat__body__tripod.jpg)  |
 | body | 親指+人差し指 | **成立** |  | 1 (0%) | 1/1 = 100% [21-100] | 0%/100%/100% | 0/0/1 → 0/1/1 | 530/60/18/60 = 30% [20-43] (+14; 22) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__nist_nut_m16__flat__body__pinch_ti.jpg) 2026-12-09_l20lite/trials/nist_nut_m16_seed2_single_diffusion__all_0c1d453.json rank 72 |
@@ -774,7 +778,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20200/61/0/61 = 0% [0-6] (+0; 0) |   |  |
+| body | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40200/80/0/80 = 0% [0-5] (+0; 0) |   |  |
 | body | 4-5指つまみ(掌なし) | **成立** | 生成 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 2229/60/6/60 = 10% [5-20] (+5; 11) |   | [画像](examples/l20lite__nist_gear_medium__flat__body__multi_tip.jpg)  |
 | body | 3指つまみ | **成立** | 順位 | 1 (0%) | 1/1 = 100% [21-100] | 100%/100%/100% | 0/0/0 → 0/1/1 | 906/60/6/60 = 10% [5-20] (+25; 24) | side:1 ; palm sideways/thumb level:1 | [画像](examples/l20lite__nist_gear_medium__flat__body__tripod.jpg) 2026-12-09_l20lite/trials/nist_gear_medium_seed2_single_diffusion__all_0c1d453.json rank 339 |
 | body | 親指+人差し指 | **成立** | 順位 | 3 (0%) | 2/3 = 67% [21-94] | 100%/100%/100% | 0/0/0 → 0/2/2 | 541/60/19/60 = 32% [21-44] (+8; 19) | side:2 ; palm sideways/thumb level:2 | [画像](examples/l20lite__nist_gear_medium__flat__body__pinch_ti.jpg) 2026-12-09_l20lite/trials/nist_gear_medium_seed0_single_diffusion__all_0c1d453.json rank 358 |
@@ -846,7 +850,7 @@
 
 | 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| end | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/0/- (+0; 0) |   |  |
+| end | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/0/- (+0; 0) |   |  |
 | end | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/1/0/1 = 0% [0-79] (+0; 0) |   |  |
 | end | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/2/0/2 = 0% [0-66] (+0; 0) |   |  |
 | end | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/26/0/26 = 0% [0-13] (+0; 0) |   |  |
@@ -854,7 +858,7 @@
 | end | 親指+薬指/小指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
 | end | 横つまみ(親指腹と人差し指の側面) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/0/- (+0; 0) |   |  |
 | end | 指と掌で挟む(親指なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 0/0/- (+0; 0) |   |  |
-| middle | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/0/- (+0; 0) |   |  |
+| middle | 握り込み(掌+親指+3指以上) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 40000/0/- (+0; 0) |   |  |
 | middle | 4-5指つまみ(掌なし) | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/0/- (+0; 0) |   |  |
 | middle | 3指つまみ | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/7/0/7 = 0% [0-35] (+0; 0) |   |  |
 | middle | 親指+人差し指 | **未確認** | 探索不足 | 0 (0%) | - | -/-/- | 0/0/0 → 0/0/0 | 20000/27/0/27 = 0% [0-12] (+0; 0) |   |  |
@@ -867,14 +871,12 @@
 
 | 物体 (置き方) | 部位 | 型 | 生成候補の保持率 | 探索の保持率 |
 |---|---|---|---|---|
-| mug (lying) | body | 握り込み(掌+親指+3指以上) | - | 0/78 = 0% [0-5] (+1) |
 | mug (lying) | body+rim | 親指+薬指/小指 | - | - (+1) |
 | mug (upright) | body+handle | 横つまみ(親指腹と人差し指の側面) | 0/1 = 0% [0-79] | - (+1) |
 | mug (upright) | body+handle+rim | 指と掌で挟む(親指なし) | 1/1 = 100% [21-100] | - (+0) |
 | mug (upright) | handle | 親指+薬指/小指 | - | - (+2) |
 | mug (upright) | handle | 引っ掛け(指1本) | - | 5/120 = 4% [2-9] (+0) |
 | mug (upright) | handle+rim | 横つまみ(親指腹と人差し指の側面) | 0/1 = 0% [0-79] | - (+2) |
-| mug (upright) | handle+rim | 穴に指+親指(胴や側面を押さえる) | 1/4 = 25% [5-70] | - (+0) |
 | mug (upright) | rim | 親指+薬指/小指 | - | - (+1) |
 | mug (upright) | rim | 横つまみ(親指腹と人差し指の側面) | - | 1/120 = 1% [0-5] (+0) |
 | mug (upside_down) | handle | 引っ掛け(指2本) | - | 0/65 = 0% [0-6] (+1) |
@@ -892,8 +894,9 @@
 | can (standing) | body+top | 親指+薬指/小指 | - | - (+1) |
 | flat_cup (upright) | rim | 親指+人差し指 | - | 3/120 = 2% [1-7] (+1) |
 | flat_cup (upright) | rim | 横つまみ(親指腹と人差し指の側面) | - | 0/120 = 0% [0-3] (+1) |
+| flat_cup (upright) | rim+wall | 握り込み(掌+親指+3指以上) | - | - (+1) |
 | flat_cup (upright) | rim+wall | 親指+薬指/小指 | - | - (+2) |
-| flat_cup (upright) | wall | 握り込み(掌+親指+3指以上) | - | 2/71 = 3% [1-10] (+0) |
+| flat_cup (upright) | wall | 握り込み(掌+親指+3指以上) | - | 2/131 = 2% [0-5] (+0) |
 | teapot (upright) | body+handle | 親指+薬指/小指 | 0/4 = 0% [0-49] | - (+1) |
 | teapot (upright) | body+handle | 引っ掛け(指1本) | - | - (+1) |
 | teapot (upright) | body+handle+lid | 3指つまみ | 1/3 = 33% [6-79] | - (+0) |
@@ -903,7 +906,6 @@
 | teapot (upright) | spout | 親指+人差し指 | 0/11 = 0% [0-26] | 0/120 = 0% [0-3] (+1) |
 | teapot (upright) | spout | 横つまみ(親指腹と人差し指の側面) | 0/29 = 0% [0-12] | 1/120 = 1% [0-5] (+1) |
 | stemfie_beam (lying) | end+middle | 親指+中指 | - | - (+2) |
-| nist_bolt_m16 (standing) | shaft | 握り込み(掌+親指+3指以上) | - | 1/120 = 1% [0-5] (+0) |
 | screwdriver (lying) | shaft | その他 | 0/5 = 0% [0-43] | - (+1) |
 | screwdriver (standing) | handle+shaft | 横つまみ(親指腹と人差し指の側面) | 1/2 = 50% [9-91] | - (+1) |
 
@@ -973,7 +975,7 @@
 | 順位 | screwdriver (standing) | shaft | 横つまみ(親指腹と人差し指の側面) | 生成候補で成功 1/6 = 17% [3-56]、上位100(確信度)に 0 |
 | 順位 | screwdriver (standing) | shaft | 指と掌で挟む(親指なし) | 生成候補で成功 8/15 = 53% [30-75]、上位100(確信度)に 0 |
 | 順位 | screwdriver (standing) | shaft | その他 | 生成候補で成功 4/39 = 10% [4-24]、上位100(確信度)に 0 |
-| 生成 | mug (lying) | body | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 0/78 = 0% [0-5] |
+| 生成 | mug (lying) | body | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 7/138 = 5% [2-10] |
 | 生成 | mug (lying) | body | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で 18/60 = 30% [20-43] |
 | 生成 | mug (lying) | body | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 9/60 = 15% [8-26] |
 | 生成 | mug (lying) | body | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 11/60 = 18% [11-30] |
@@ -985,11 +987,13 @@
 | 生成 | mug (lying) | body+handle | 穴に指+親指(胴や側面を押さえる) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+handle+rim | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+handle+rim | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で - |
+| 生成 | mug (lying) | body+rim | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+rim | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+rim | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+rim | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+rim | 親指+薬指/小指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+rim | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
+| 生成 | mug (lying) | body+rim | 指と掌で挟む(親指なし) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | body+rim | 穴に指+親指(胴や側面を押さえる) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (lying) | handle | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 1)、探索で 9/35 = 26% [14-42] |
 | 生成 | mug (lying) | handle | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で 6/60 = 10% [5-20] |
@@ -1027,6 +1031,7 @@
 | 生成 | mug (upright) | rim | 親指+薬指/小指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | mug (upright) | rim | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で 1/120 = 1% [0-5] |
 | 生成 | mug (upright) | rim | 縁を外から挟む | 生成候補の成功 0 (閉じた候補 0)、探索で 10/60 = 17% [9-28] |
+| 生成 | mug (upside_down) | body | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 5/161 = 3% [1-7] |
 | 生成 | mug (upside_down) | body | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で 3/60 = 5% [2-14] |
 | 生成 | mug (upside_down) | body | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 2/120 = 2% [0-6] |
 | 生成 | mug (upside_down) | body | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 2/120 = 2% [0-6] |
@@ -1049,6 +1054,7 @@
 | 生成 | bottle (lying) | body | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 1)、探索で 0/120 = 0% [0-3] |
 | 生成 | bottle (lying) | body | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 1/120 = 1% [0-5] |
 | 生成 | bottle (lying) | body | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で 5/60 = 8% [4-18] |
+| 生成 | bottle (lying) | body+cap | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | bottle (lying) | body+cap | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 1)、探索で - |
 | 生成 | bottle (lying) | body+cap | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | bottle (lying) | body+cap+neck | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
@@ -1073,6 +1079,7 @@
 | 生成 | pillbottle (lying) | body | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 41/60 = 68% [56-79] |
 | 生成 | pillbottle (lying) | body | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 45/60 = 75% [63-84] |
 | 生成 | pillbottle (lying) | body | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で 33/60 = 55% [42-67] |
+| 生成 | pillbottle (lying) | cap | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 1/140 = 1% [0-4] |
 | 生成 | pillbottle (lying) | cap | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 0)、探索で 18/60 = 30% [20-43] |
 | 生成 | pillbottle (lying) | cap | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で 16/60 = 27% [17-39] |
 | 生成 | pillbottle (lying) | cap | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 9/60 = 15% [8-26] |
@@ -1086,9 +1093,11 @@
 | 生成 | pillbottle (standing) | cap | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 1)、探索で 34/60 = 57% [44-68] |
 | 生成 | pillbottle (standing) | cap | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 40/60 = 67% [54-77] |
 | 生成 | pillbottle (standing) | cap | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 1)、探索で 16/60 = 27% [17-39] |
+| 生成 | can (lying) | body | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 12/124 = 10% [6-16] |
 | 生成 | can (lying) | body | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 21/60 = 35% [24-48] |
 | 生成 | can (lying) | body | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 22/60 = 37% [26-49] |
 | 生成 | can (lying) | body | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で 9/60 = 15% [8-26] |
+| 生成 | can (lying) | top | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 2/137 = 1% [0-5] |
 | 生成 | can (lying) | top | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 0)、探索で 16/60 = 27% [17-39] |
 | 生成 | can (lying) | top | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で 11/60 = 18% [11-30] |
 | 生成 | can (lying) | top | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 15/60 = 25% [16-37] |
@@ -1110,12 +1119,13 @@
 | 生成 | flat_cup (upright) | rim | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 3/120 = 2% [1-7] |
 | 生成 | flat_cup (upright) | rim | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 12/120 = 10% [6-17] |
 | 生成 | flat_cup (upright) | rim | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で 0/120 = 0% [0-3] |
+| 生成 | flat_cup (upright) | rim+wall | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | flat_cup (upright) | rim+wall | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | flat_cup (upright) | rim+wall | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | flat_cup (upright) | rim+wall | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | flat_cup (upright) | rim+wall | 親指+薬指/小指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | flat_cup (upright) | rim+wall | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
-| 生成 | flat_cup (upright) | wall | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 2/71 = 3% [1-10] |
+| 生成 | flat_cup (upright) | wall | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 2/131 = 2% [0-5] |
 | 生成 | flat_cup (upright) | wall | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 22/60 = 37% [26-49] |
 | 生成 | flat_cup (upright) | wall | 親指+中指 | 生成候補の成功 0 (閉じた候補 0)、探索で 33/60 = 55% [42-67] |
 | 生成 | flat_cup (upright) | wall | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で 1/120 = 1% [0-5] |
@@ -1196,7 +1206,7 @@
 | 生成 | nist_bolt_m16 (standing) | head+shaft | 親指+薬指/小指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | nist_bolt_m16 (standing) | head+shaft | 横つまみ(親指腹と人差し指の側面) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | nist_bolt_m16 (standing) | head+shaft | 指と掌で挟む(親指なし) | 生成候補の成功 0 (閉じた候補 0)、探索で - |
-| 生成 | nist_bolt_m16 (standing) | shaft | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 1/120 = 1% [0-5] |
+| 生成 | nist_bolt_m16 (standing) | shaft | 握り込み(掌+親指+3指以上) | 生成候補の成功 0 (閉じた候補 0)、探索で 2/163 = 1% [0-4] |
 | 生成 | nist_bolt_m16 (standing) | shaft | 4-5指つまみ(掌なし) | 生成候補の成功 0 (閉じた候補 0)、探索で 1/120 = 1% [0-5] |
 | 生成 | nist_bolt_m16 (standing) | shaft | 親指+薬指/小指 | 生成候補の成功 0 (閉じた候補 0)、探索で - |
 | 生成 | nist_nut_m16 (flat) | body | 3指つまみ | 生成候補の成功 0 (閉じた候補 0)、探索で 2/60 = 3% [1-11] |
@@ -1228,7 +1238,7 @@
 | 生成 | screwdriver (standing) | shaft | 親指+人差し指 | 生成候補の成功 0 (閉じた候補 0)、探索で 15/60 = 25% [16-37] |
 | 探索不足 | mug (lying) | body | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (lying) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | mug (lying) | handle | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20873)、成功 0 |
+| 探索不足 | mug (lying) | handle | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 120 (探索の試行 21755)、成功 0 |
 | 探索不足 | mug (lying) | handle | 親指+中指 | 閉じるまで進んだ姿勢 120 (探索の試行 6835)、成功 0 |
 | 探索不足 | mug (lying) | handle | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (lying) | handle | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 109 (探索の試行 23156)、成功 0 |
@@ -1241,24 +1251,23 @@
 | 探索不足 | mug (lying) | handle+rim | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (lying) | rim | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (lying) | rim | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | mug (upright) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 120 (探索の試行 16302)、成功 0 |
+| 探索不足 | mug (upright) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 180 (探索の試行 16628)、成功 0 |
 | 探索不足 | mug (upright) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | body | その他 | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | body+rim | 引っ掛け(3本以上) | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | handle | 引っ掛け(3本以上) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | handle | その他 | 閉じるまで進んだ姿勢 3 (探索の試行 0)、成功 0 |
-| 探索不足 | mug (upright) | rim | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 120 (探索の試行 3285)、成功 0 |
+| 探索不足 | mug (upright) | rim | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 180 (探索の試行 3503)、成功 0 |
 | 探索不足 | mug (upright) | rim | 引っ掛け(指1本) | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | rim | 引っ掛け(3本以上) | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | rim | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upright) | rim | その他 | 閉じるまで進んだ姿勢 3 (探索の試行 0)、成功 0 |
-| 探索不足 | mug (upside_down) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 101 (探索の試行 20435)、成功 0 |
 | 探索不足 | mug (upside_down) | body | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upside_down) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upside_down) | handle | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | mug (upside_down) | handle | 引っ掛け(指1本) | 閉じるまで進んだ姿勢 120 (探索の試行 6746)、成功 0 |
 | 探索不足 | mug (upside_down) | handle | 引っ掛け(3本以上) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | mug (upside_down) | rim | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 21345)、成功 0 |
+| 探索不足 | mug (upside_down) | rim | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 41345)、成功 0 |
 | 探索不足 | mug (upside_down) | rim | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 60 (探索の試行 28425)、成功 0 |
 | 探索不足 | mug (upside_down) | rim | 3指つまみ | 閉じるまで進んだ姿勢 66 (探索の試行 25063)、成功 0 |
 | 探索不足 | mug (upside_down) | rim | 親指+人差し指 | 閉じるまで進んだ姿勢 80 (探索の試行 26816)、成功 0 |
@@ -1274,7 +1283,7 @@
 | 探索不足 | bottle (lying) | cap | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | bottle (lying) | cap | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 120 (探索の試行 2352)、成功 0 |
 | 探索不足 | bottle (lying) | cap | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | bottle (lying) | neck | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 74 (探索の試行 20220)、成功 0 |
+| 探索不足 | bottle (lying) | neck | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 134 (探索の試行 21065)、成功 0 |
 | 探索不足 | bottle (lying) | neck | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 1868)、成功 0 |
 | 探索不足 | bottle (lying) | neck | 3指つまみ | 閉じるまで進んだ姿勢 120 (探索の試行 1231)、成功 0 |
 | 探索不足 | bottle (lying) | neck | 親指+人差し指 | 閉じるまで進んだ姿勢 120 (探索の試行 651)、成功 0 |
@@ -1300,7 +1309,6 @@
 | 探索不足 | bottle (standing) | neck | その他 | 閉じるまで進んだ姿勢 10 (探索の試行 0)、成功 0 |
 | 探索不足 | pillbottle (lying) | body | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | pillbottle (lying) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | pillbottle (lying) | cap | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 80 (探索の試行 20809)、成功 0 |
 | 探索不足 | pillbottle (lying) | cap | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | pillbottle (lying) | cap | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | pillbottle (standing) | body | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
@@ -1310,11 +1318,9 @@
 | 探索不足 | pillbottle (standing) | cap | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | pillbottle (standing) | cap | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | pillbottle (standing) | cap | その他 | 閉じるまで進んだ姿勢 34 (探索の試行 0)、成功 0 |
-| 探索不足 | can (lying) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 64 (探索の試行 20114)、成功 0 |
 | 探索不足 | can (lying) | body | 親指+薬指/小指 | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
 | 探索不足 | can (lying) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | can (lying) | body | その他 | 閉じるまで進んだ姿勢 2 (探索の試行 0)、成功 0 |
-| 探索不足 | can (lying) | top | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 77 (探索の試行 20218)、成功 0 |
 | 探索不足 | can (lying) | top | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | can (lying) | top | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 120 (探索の試行 2715)、成功 0 |
 | 探索不足 | can (lying) | top | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
@@ -1324,7 +1330,7 @@
 | 探索不足 | can (standing) | top | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | can (standing) | top | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | can (standing) | top | その他 | 閉じるまで進んだ姿勢 16 (探索の試行 0)、成功 0 |
-| 探索不足 | flat_cup (upright) | bottom | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20784)、成功 0 |
+| 探索不足 | flat_cup (upright) | bottom | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 120 (探索の試行 20974)、成功 0 |
 | 探索不足 | flat_cup (upright) | bottom | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 0 (探索の試行 40000)、成功 0 |
 | 探索不足 | flat_cup (upright) | bottom | 3指つまみ | 閉じるまで進んだ姿勢 0 (探索の試行 40000)、成功 0 |
 | 探索不足 | flat_cup (upright) | bottom | 親指+人差し指 | 閉じるまで進んだ姿勢 0 (探索の試行 40000)、成功 0 |
@@ -1342,7 +1348,7 @@
 | 探索不足 | flat_cup (upright) | wall | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | flat_cup (upright) | wall | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | flat_cup (upright) | wall | その他 | 閉じるまで進んだ姿勢 2 (探索の試行 0)、成功 0 |
-| 探索不足 | flat_cup (upside_down) | bottom | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 23719)、成功 0 |
+| 探索不足 | flat_cup (upside_down) | bottom | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 120 (探索の試行 23863)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | bottom | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 4 (探索の試行 40000)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | bottom | 3指つまみ | 閉じるまで進んだ姿勢 15 (探索の試行 40000)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | bottom | 親指+人差し指 | 閉じるまで進んだ姿勢 18 (探索の試行 40000)、成功 0 |
@@ -1351,14 +1357,14 @@
 | 探索不足 | flat_cup (upside_down) | bottom | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 11 (探索の試行 40000)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | bottom | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | bottom | その他 | 閉じるまで進んだ姿勢 5 (探索の試行 0)、成功 0 |
-| 探索不足 | flat_cup (upside_down) | rim | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 21226)、成功 0 |
+| 探索不足 | flat_cup (upside_down) | rim | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 41226)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | rim | 3指つまみ | 閉じるまで進んだ姿勢 63 (探索の試行 24006)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | rim | 親指+人差し指 | 閉じるまで進んだ姿勢 68 (探索の試行 24192)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | rim | 親指+中指 | 閉じるまで進んだ姿勢 70 (探索の試行 23156)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | rim | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | rim | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 52 (探索の試行 40000)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | rim | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | flat_cup (upside_down) | wall | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 64 (探索の試行 20238)、成功 0 |
+| 探索不足 | flat_cup (upside_down) | wall | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 124 (探索の試行 20699)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | wall | 3指つまみ | 閉じるまで進んだ姿勢 120 (探索の試行 1707)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | wall | 親指+人差し指 | 閉じるまで進んだ姿勢 120 (探索の試行 1461)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | wall | 親指+中指 | 閉じるまで進んだ姿勢 120 (探索の試行 1822)、成功 0 |
@@ -1366,7 +1372,7 @@
 | 探索不足 | flat_cup (upside_down) | wall | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 120 (探索の試行 3745)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | wall | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | flat_cup (upside_down) | wall | その他 | 閉じるまで進んだ姿勢 3 (探索の試行 0)、成功 0 |
-| 探索不足 | teapot (upright) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20698)、成功 0 |
+| 探索不足 | teapot (upright) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 120 (探索の試行 21341)、成功 0 |
 | 探索不足 | teapot (upright) | body | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 134 (探索の試行 23233)、成功 0 |
 | 探索不足 | teapot (upright) | body | 3指つまみ | 閉じるまで進んだ姿勢 122 (探索の試行 20355)、成功 0 |
 | 探索不足 | teapot (upright) | body | 親指+人差し指 | 閉じるまで進んだ姿勢 121 (探索の試行 14337)、成功 0 |
@@ -1404,7 +1410,7 @@
 | 探索不足 | teapot (upright) | spout | 親指+薬指/小指 | 閉じるまで進んだ姿勢 3 (探索の試行 0)、成功 0 |
 | 探索不足 | teapot (upright) | spout | 引っ掛け(指1本) | 閉じるまで進んだ姿勢 11 (探索の試行 0)、成功 0 |
 | 探索不足 | teapot (upright) | spout | その他 | 閉じるまで進んだ姿勢 59 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_screw_short (lying) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 65 (探索の試行 20074)、成功 0 |
+| 探索不足 | stemfie_screw_short (lying) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 65 (探索の試行 40074)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | head | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 66 (探索の試行 20290)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | head | 3指つまみ | 閉じるまで進んだ姿勢 76 (探索の試行 20114)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | head | 親指+人差し指 | 閉じるまで進んだ姿勢 120 (探索の試行 19009)、成功 0 |
@@ -1412,7 +1418,7 @@
 | 探索不足 | stemfie_screw_short (lying) | head | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | head | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 60 (探索の試行 21462)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | head | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_screw_short (lying) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 65 (探索の試行 20067)、成功 0 |
+| 探索不足 | stemfie_screw_short (lying) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 65 (探索の試行 40067)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | shaft | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 60 (探索の試行 20514)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | shaft | 3指つまみ | 閉じるまで進んだ姿勢 78 (探索の試行 20190)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | shaft | 親指+人差し指 | 閉じるまで進んだ姿勢 99 (探索の試行 20126)、成功 0 |
@@ -1420,7 +1426,7 @@
 | 探索不足 | stemfie_screw_short (lying) | shaft | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | shaft | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 61 (探索の試行 21129)、成功 0 |
 | 探索不足 | stemfie_screw_short (lying) | shaft | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_screw_short (standing) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20127)、成功 0 |
+| 探索不足 | stemfie_screw_short (standing) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 40127)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | head | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 61 (探索の試行 20376)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | head | 3指つまみ | 閉じるまで進んだ姿勢 92 (探索の試行 20118)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | head | 親指+人差し指 | 閉じるまで進んだ姿勢 120 (探索の試行 13354)、成功 0 |
@@ -1428,12 +1434,12 @@
 | 探索不足 | stemfie_screw_short (standing) | head | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | head | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 61 (探索の試行 20922)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | head | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_screw_short (standing) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 20094)、成功 0 |
+| 探索不足 | stemfie_screw_short (standing) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 40094)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | shaft | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 8478)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | shaft | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | shaft | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_short (standing) | shaft | その他 | 閉じるまで進んだ姿勢 3 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_screw_long (lying) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 20076)、成功 0 |
+| 探索不足 | stemfie_screw_long (lying) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 40076)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | head | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 61 (探索の試行 20329)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | head | 3指つまみ | 閉じるまで進んだ姿勢 72 (探索の試行 20126)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | head | 親指+人差し指 | 閉じるまで進んだ姿勢 100 (探索の試行 20111)、成功 0 |
@@ -1441,7 +1447,7 @@
 | 探索不足 | stemfie_screw_long (lying) | head | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | head | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 61 (探索の試行 21548)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | head | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_screw_long (lying) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 65 (探索の試行 20077)、成功 0 |
+| 探索不足 | stemfie_screw_long (lying) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 65 (探索の試行 40077)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | shaft | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 63 (探索の試行 20656)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | shaft | 3指つまみ | 閉じるまで進んだ姿勢 64 (探索の試行 20270)、成功 0 |
 | 探索不足 | stemfie_screw_long (lying) | shaft | 親指+人差し指 | 閉じるまで進んだ姿勢 92 (探索の試行 20132)、成功 0 |
@@ -1461,7 +1467,7 @@
 | 探索不足 | stemfie_screw_long (standing) | shaft | 親指+人差し指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_long (standing) | shaft | 親指+中指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_screw_long (standing) | shaft | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_nut (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20062)、成功 0 |
+| 探索不足 | stemfie_nut (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 40062)、成功 0 |
 | 探索不足 | stemfie_nut (flat) | body | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 60 (探索の試行 20293)、成功 0 |
 | 探索不足 | stemfie_nut (flat) | body | 3指つまみ | 閉じるまで進んだ姿勢 63 (探索の試行 20088)、成功 0 |
 | 探索不足 | stemfie_nut (flat) | body | 親指+人差し指 | 閉じるまで進んだ姿勢 85 (探索の試行 20069)、成功 0 |
@@ -1470,7 +1476,7 @@
 | 探索不足 | stemfie_nut (flat) | body | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 60 (探索の試行 21388)、成功 0 |
 | 探索不足 | stemfie_nut (flat) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_nut (flat) | body | その他 | 閉じるまで進んだ姿勢 14 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_washer (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20067)、成功 0 |
+| 探索不足 | stemfie_washer (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 40067)、成功 0 |
 | 探索不足 | stemfie_washer (flat) | body | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 60 (探索の試行 20585)、成功 0 |
 | 探索不足 | stemfie_washer (flat) | body | 3指つまみ | 閉じるまで進んだ姿勢 62 (探索の試行 20252)、成功 0 |
 | 探索不足 | stemfie_washer (flat) | body | 親指+人差し指 | 閉じるまで進んだ姿勢 70 (探索の試行 20148)、成功 0 |
@@ -1479,39 +1485,39 @@
 | 探索不足 | stemfie_washer (flat) | body | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 60 (探索の試行 21803)、成功 0 |
 | 探索不足 | stemfie_washer (flat) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_washer (flat) | body | その他 | 閉じるまで進んだ姿勢 11 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_beam (lying) | end | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 20144)、成功 0 |
+| 探索不足 | stemfie_beam (lying) | end | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 40144)、成功 0 |
 | 探索不足 | stemfie_beam (lying) | end | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 6911)、成功 0 |
 | 探索不足 | stemfie_beam (lying) | end | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_beam (lying) | middle | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 20194)、成功 0 |
+| 探索不足 | stemfie_beam (lying) | middle | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 40194)、成功 0 |
 | 探索不足 | stemfie_beam (lying) | middle | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 7290)、成功 0 |
 | 探索不足 | stemfie_beam (lying) | middle | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_beam (lying) | middle | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_beam (lying) | middle | その他 | 閉じるまで進んだ姿勢 19 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_peg_round (lying) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20135)、成功 0 |
+| 探索不足 | nist_peg_round (lying) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 40135)、成功 0 |
 | 探索不足 | nist_peg_round (lying) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_peg_round (lying) | body | その他 | 閉じるまで進んだ姿勢 9 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_peg_square (lying) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20137)、成功 0 |
+| 探索不足 | nist_peg_square (lying) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 40137)、成功 0 |
 | 探索不足 | nist_peg_square (lying) | body | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 10270)、成功 0 |
 | 探索不足 | nist_peg_square (lying) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_peg_square (lying) | body | その他 | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_bolt_m16 (lying) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 20155)、成功 0 |
+| 探索不足 | nist_bolt_m16 (lying) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 40155)、成功 0 |
 | 探索不足 | nist_bolt_m16 (lying) | head | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_bolt_m16 (lying) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20165)、成功 0 |
+| 探索不足 | nist_bolt_m16 (lying) | shaft | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 62 (探索の試行 40165)、成功 0 |
 | 探索不足 | nist_bolt_m16 (lying) | shaft | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_bolt_m16 (lying) | shaft | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_bolt_m16 (lying) | shaft | その他 | 閉じるまで進んだ姿勢 2 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_bolt_m16 (standing) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 60 (探索の試行 20127)、成功 0 |
+| 探索不足 | nist_bolt_m16 (standing) | head | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 40127)、成功 0 |
 | 探索不足 | nist_bolt_m16 (standing) | head | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 2526)、成功 0 |
 | 探索不足 | nist_bolt_m16 (standing) | head | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_bolt_m16 (standing) | head | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_bolt_m16 (standing) | head | その他 | 閉じるまで進んだ姿勢 20 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_bolt_m16 (standing) | shaft | 引っ掛け(指1本) | 閉じるまで進んだ姿勢 20 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_bolt_m16 (standing) | shaft | その他 | 閉じるまで進んだ姿勢 264 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_nut_m16 (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 62 (探索の試行 20147)、成功 0 |
+| 探索不足 | nist_nut_m16 (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 62 (探索の試行 40147)、成功 0 |
 | 探索不足 | nist_nut_m16 (flat) | body | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 120 (探索の試行 3445)、成功 0 |
 | 探索不足 | nist_nut_m16 (flat) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_nut_m16 (flat) | body | その他 | 閉じるまで進んだ姿勢 16 (探索の試行 0)、成功 0 |
-| 探索不足 | nist_gear_medium (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 61 (探索の試行 20200)、成功 0 |
+| 探索不足 | nist_gear_medium (flat) | body | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 80 (探索の試行 40200)、成功 0 |
 | 探索不足 | nist_gear_medium (flat) | body | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | nist_gear_medium (flat) | body | その他 | 閉じるまで進んだ姿勢 35 (探索の試行 0)、成功 0 |
 | 探索不足 | screwdriver (lying) | handle | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
@@ -1524,7 +1530,7 @@
 | 探索不足 | screwdriver (lying) | shaft | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | screwdriver (standing) | handle | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | screwdriver (standing) | handle | その他 | 閉じるまで進んだ姿勢 1 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_brace (lying) | end | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 0 (探索の試行 20000)、成功 0 |
+| 探索不足 | stemfie_brace (lying) | end | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 0 (探索の試行 40000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | end | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 1 (探索の試行 20000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | end | 3指つまみ | 閉じるまで進んだ姿勢 2 (探索の試行 20000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | end | 親指+人差し指 | 閉じるまで進んだ姿勢 26 (探索の試行 20000)、成功 0 |
@@ -1532,7 +1538,7 @@
 | 探索不足 | stemfie_brace (lying) | end | 親指+薬指/小指 | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | end | 横つまみ(親指腹と人差し指の側面) | 閉じるまで進んだ姿勢 0 (探索の試行 20000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | end | 指と掌で挟む(親指なし) | 閉じるまで進んだ姿勢 0 (探索の試行 0)、成功 0 |
-| 探索不足 | stemfie_brace (lying) | middle | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 0 (探索の試行 20000)、成功 0 |
+| 探索不足 | stemfie_brace (lying) | middle | 握り込み(掌+親指+3指以上) | 閉じるまで進んだ姿勢 0 (探索の試行 40000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | middle | 4-5指つまみ(掌なし) | 閉じるまで進んだ姿勢 0 (探索の試行 20000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | middle | 3指つまみ | 閉じるまで進んだ姿勢 7 (探索の試行 20000)、成功 0 |
 | 探索不足 | stemfie_brace (lying) | middle | 親指+人差し指 | 閉じるまで進んだ姿勢 27 (探索の試行 20000)、成功 0 |

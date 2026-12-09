@@ -1,0 +1,32 @@
+[
+ {
+  "cell": "l20lite__can__lying__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__can__lying__top__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__lying__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upside_down__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__nist_bolt_m16__standing__shaft__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__pillbottle__lying__cap__power",
+  "recorded": "success",
+  "rendered": "success"
+ }
+]

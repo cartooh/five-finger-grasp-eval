@@ -1,0 +1,65 @@
+{
+ "N_SAMPLE": 20000,
+ "N_SIM": 60,
+ "seed": 3,
+ "gripper": "linkerhand_l10",
+ "sampler": "round 3",
+ "sampler_params": {
+  "modes": [
+   "press",
+   "side"
+  ],
+  "press_nz": 0.7,
+  "side_nz_min": -0.2,
+  "p_press": 0.5,
+  "normal_jitter_deg": 10.0,
+  "p_across": 0.8,
+  "across_jitter_deg": 15.0,
+  "axis_ratio": 1.5,
+  "palm_offset_finger": [
+   0.02,
+   0.07
+  ],
+  "palm_offset_lateral": [
+   -0.02,
+   0.02
+  ],
+  "flex": [
+   0.0,
+   0.85
+  ],
+  "flex_steps": 18,
+  "thumb_pitch": [
+   0.0,
+   0.5
+  ],
+  "thumb_shapes": 300,
+  "gap": [
+   -0.001,
+   0.003
+  ],
+  "gap_iters": 4,
+  "gap_tol": 0.0015,
+  "table_pen_max": 0.004,
+  "object_pen_max": 0.003,
+  "close_test": true,
+  "close_steps": 16,
+  "close_table_pen": 0.003,
+  "min_fingers": 3,
+  "wrap_dot": -1.0,
+  "wrap_dot_thumb": -1.0,
+  "candidates": 8
+ },
+ "selection": "power cells of the coverage table whose verdict is not 'feasible'",
+ "cells_selected": 37,
+ "cells_excluded_by_geometry": {
+  "teapot:upright:body+lid": "not a single labelled part (cannot be aimed at)",
+  "stemfie_screw_long:standing:head": "placement not stable",
+  "stemfie_screw_long:standing:shaft": "placement not stable",
+  "stemfie_nut:flat:body": "object too small for three fingers: largest distance between two surface points 12.7 mm, clearance between the outer two of three neighbouring fingers >= 14.3 mm",
+  "stemfie_washer:flat:body": "object too small for three fingers: largest distance between two surface points 12.7 mm, clearance between the outer two of three neighbouring fingers >= 14.3 mm"
+ },
+ "cells_searched": 32,
+ "cells_done": 32,
+ "cells_not_run": []
+}

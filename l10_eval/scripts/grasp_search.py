@@ -103,7 +103,9 @@ def preshapes(hand, kin, kind, n=40000, seed=0):
     return [e for b in sorted(out) for e in out[b]]
 
 
-def _init(hand_label):
+def _init(hand_label, r3=None):
+    if r3:  # round 3 only: sampler constants changed on the command line (--r3-set)
+        R3.update(r3)
     hand = H.load_hand()
     _S.update(hand=hand, kin=ik.HandKinematics(hand), sp=scene.SimParams(), cfg=objects.load_config(), sims={}, lib={}, label=hand_label)
     g = geomfilter.OpenHandGeometry(hand, n_dirs=48)
@@ -384,6 +386,376 @@ def _opposition_round2(rng, typ, ctx):
     return (T, q, ("thumb_cmc_pitch",) + tuple(f + "_mcp_pitch" for f in fs), False), gap
 
 
+# ---- round 3: palm-first sampling for `power` (option --round3) ---------------------------------
+# Rounds 1 and 2 build `power` from a fingertip opposition and then move the hand towards the object;
+# on lying / low objects the fingertips reach the table while the palm is still 3-4 cm away.  Round 3
+# starts from the palm: the palm face is put on a surface point of the part (from above = "press",
+# from the side / obliquely = "side"), the fingers start flexed by a random amount, the hand is moved
+# along the palm normal until the palm hull is within a few mm of the object, and the pose is kept
+# only if a kinematic closing sweep (object fixed) brings the thumb and >= 3 fingers onto the object
+# before they reach the table.  Type definitions, static-check thresholds and the trial are unchanged.
+R3 = dict(
+    modes=("press", "side"),  # press: surface normal within 45 deg of straight up; side: the rest (not facing down)
+    press_nz=0.7, side_nz_min=-0.2,  # limits of the surface normal's z for the two modes
+    p_press=0.5,  # probability of "press" when the part has points for both modes
+    normal_jitter_deg=10.0,  # palm normal = -(surface normal), tilted by ~ N(0, sigma)
+    p_across=0.8, across_jitter_deg=15.0,  # fingers laid across the object's long axis (else: any turn about the palm normal)
+    axis_ratio=1.5,  # the object has a "long axis" if its largest principal extent is this many times the second
+    palm_offset_finger=(0.020, 0.070), palm_offset_lateral=(-0.020, 0.020),  # contact point on the palm face relative to the palm centre [m] (finger direction: towards the knuckles)
+    flex=(0.0, 0.85), flex_steps=18,  # four-finger pre-shape flexion as a fraction of the range, on a grid ((0, 0) = open fingers)
+    thumb_pitch=(0.0, 0.5), thumb_shapes=300,  # thumb pre-shape flexion as a fraction of the range; this many random thumb shapes (roll and yaw over their range)
+    gap=(-0.001, 0.003),  # palm hull - object distance aimed at [m] (negative: pressed in; static-check limit is 3 mm)
+    gap_iters=4, gap_tol=0.0015,  # moves along the palm normal to reach it, and the accepted error
+    table_pen_max=0.004, object_pen_max=0.003,  # pre-shaped hand: deeper than this in the table / object -> candidate dropped
+    close_test=True, close_steps=16, close_table_pen=0.003,  # kinematic closing sweep; a finger deeper than this in the table is blocked
+    min_fingers=3,  # the sweep must bring the thumb and at least this many fingers onto the object
+    wrap_dot=-1.0, wrap_dot_thumb=-1.0,  # optional: their first contacts must face away from the palm at least this much (see _kinematic_close; -1 = no condition, the default)
+    candidates=8,  # candidates drawn per sample; the first that passes is the sample
+)
+FOUR = ("index", "middle", "ring", "pinky")
+
+
+def _hand_axes():
+    """Palm normal, finger direction (wrist -> knuckles, in the palm plane) and lateral axis in the grasp frame."""
+    if "axes" not in _S:
+        m = _S["palm_n"] / np.linalg.norm(_S["palm_n"])
+        kin, hand = _S["kin"], _S["hand"]
+        fk = kin.fk(np.eye(4), hand.config["open"])
+        f = fk["middle"][0] - _S["palm_p"]
+        f = f - (f @ m) * m
+        f /= np.linalg.norm(f)
+        _S["axes"] = (m, f, np.cross(m, f))
+    return _S["axes"]
+
+
+def _r3_library():
+    """Pre-shapes of round 3, each with the hull points of its links in the grasp frame (to test them against the table
+    without a collision call): the four fingers at R3["flex_steps"] flexions over the range R3["flex"], the thumb at
+    R3["thumb_shapes"] random roll / yaw / flexion settings, and the palm link.  The test is slightly optimistic (extreme points
+    along 300 directions); the exact collision check follows in _palm_candidate."""
+    if "r3_lib" not in _S:
+        hand = _S["hand"]
+        rng = np.random.default_rng(0)
+        k = np.arange(300) + 0.5  # 300 directions spread over the sphere; a link set is represented by its extreme points along them
+        z_, a_ = 1 - 2 * k / 300, np.pi * (1 + 5 ** 0.5) * k
+        D = np.column_stack([np.sqrt(1 - z_ ** 2) * np.cos(a_), np.sqrt(1 - z_ ** 2) * np.sin(a_), z_])
+        from scipy.spatial import ConvexHull
+
+        def hull(V):
+            V = V[ConvexHull(V).vertices]
+            return V[np.unique((V @ D.T).argmax(0))]
+
+        fingers, thumb = [], []
+        for th in np.linspace(R3["flex"][0], R3["flex"][1], R3["flex_steps"]):
+            q = {fg + "_mcp_pitch": float(th * flex_hi(hand, fg + "_mcp_pitch")) for fg in FOUR}
+            V = _link_vertices(dict(hand.config["open"], **q))
+            fingers.append((q, hull(np.vstack([V[fg] for fg in FOUR]))))
+        for _ in range(R3["thumb_shapes"]):
+            q = {j: float(rng.uniform(hand.limits[j][0], flex_hi(hand, j))) for j in ("thumb_cmc_roll", "thumb_cmc_yaw")}
+            q["thumb_cmc_pitch"] = float(rng.uniform(*R3["thumb_pitch"])) * flex_hi(hand, "thumb_cmc_pitch")
+            thumb.append((q, hull(_link_vertices(dict(hand.config["open"], **q))["thumb"])))
+        lib_ = dict(fingers=[e[0] for e in fingers], thumb=[e[0] for e in thumb], palm=hull(_link_vertices(hand.config["open"])["palm"]))
+        for k, ent in (("fingers", fingers), ("thumb", thumb)):  # all points of all entries in one array, with the start index of each entry
+            lib_[k + "_pts"] = np.vstack([e[1] for e in ent])
+            lib_[k + "_start"] = np.cumsum([0] + [len(e[1]) for e in ent[:-1]])
+        _S["r3_lib"] = lib_
+    return _S["r3_lib"]
+
+
+def _long_axis(ctx):
+    """World direction of the object's long axis, or straight up if it has none (cached in ctx)."""
+    if "axis" not in ctx:
+        P = ctx["Pw"] - ctx["Pw"].mean(0)
+        w, v = np.linalg.eigh(P.T @ P / len(P))
+        ctx["axis"] = v[:, 2] if np.sqrt(w[2] / max(w[1], 1e-12)) >= R3["axis_ratio"] else np.array([0.0, 0.0, 1.0])
+    return ctx["axis"]
+
+
+def _tilted(rng, v, sigma_deg):
+    """Unit vector v turned by ~ N(0, sigma) about a random axis perpendicular to it."""
+    a = np.cross(v, rng.normal(size=3))
+    if np.linalg.norm(a) < 1e-9 or sigma_deg <= 0:
+        return v
+    return Rotation.from_rotvec(a / np.linalg.norm(a) * np.radians(rng.normal(0, sigma_deg))).as_matrix() @ v
+
+
+def _place_kinematic(sim, T, q, pos, quat):
+    """Put hand and object at the given poses and update the geometry only (no collision detection; for distance queries)."""
+    import mujoco
+
+    m, d = sim.m, sim.d
+    m.jnt_range[:] = sim._jnt_range0
+    m.body_pos[sim.mount_id] = T[:3, 3]
+    m.body_quat[sim.root_id] = trial.mat_to_quat(T[:3, :3])
+    mujoco.mj_resetData(m, d)
+    d.qpos[sim.obj_qadr:sim.obj_qadr + 3] = pos
+    d.qpos[sim.obj_qadr + 3:sim.obj_qadr + 7] = quat
+    for k, v in sim.hand.full_joint_cfg(q).items():
+        d.qpos[sim.jq[k]] = v
+    mujoco.mj_kinematics(m, d)
+
+
+def _contacts_kinematic(sim, T, q, pos, quat):
+    """Contacts of the kinematically placed scene: [(kind a, kind b, dist, normal from a to b)].  Collision detection only;
+    the same contacts as GraspSim.static_penetration finds, without the dynamics computed there."""
+    import mujoco
+
+    _place_kinematic(sim, T, q, pos, quat)
+    mujoco.mj_collision(sim.m, sim.d)
+    out = []
+    for i in range(sim.d.ncon):
+        c = sim.d.contact[i]
+        ka, kb = sim.geom_kind.get(int(c.geom[0])), sim.geom_kind.get(int(c.geom[1]))
+        if ka is not None and kb is not None:
+            out.append((ka, kb, float(c.dist), np.array(c.frame[:3])))
+    return out
+
+
+def _penetration_kinematic(sim, T, q, pos, quat):
+    """As GraspSim.static_penetration (deepest hand-table and hand-object penetration [m]), from collision detection only."""
+    pen = {"table": 0.0, "object": 0.0}
+    for ka, kb, dist, _ in _contacts_kinematic(sim, T, q, pos, quat):
+        kinds = {ka, kb}
+        if "object" in kinds and "table" in kinds:
+            continue
+        for k in ("table", "object"):
+            if k in kinds and (kinds - {k}):
+                pen[k] = max(pen[k], -dist)
+    return pen
+
+
+def _kinematic_close(sim, T, q, flex, pos, quat):
+    """Close the flex joints towards their limits with the object fixed (no dynamics).
+    Returns {finger: (what, dot)}: what the finger meets first ("object" | "table" | "none") and, for the object,
+    dot = (outward surface normal at that contact) . (direction the palm faces).  dot > 0: the finger has come round
+    the object and pushes it towards the palm; dot < 0: it pushes the object away from the palm."""
+    hand = _S["hand"]
+    mw = T[:3, :3] @ _hand_axes()[0]
+    first = {}
+    for k in range(1, R3["close_steps"] + 1):
+        s = k / R3["close_steps"]
+        qs = dict(q)
+        for j in flex:
+            qs[j] = q[j] + s * (hand.limits[j][1] - q[j])
+        hit = {}
+        for ka, kb, dist, nrm in _contacts_kinematic(sim, T, qs, pos, quat):
+            if ka == kb:
+                continue
+            fg = kb if ka in ("object", "table") else ka
+            if "object" in (ka, kb) and "table" not in (ka, kb):
+                nrm = nrm * (1.0 if ka == "object" else -1.0)  # outward normal of the object surface
+                if hit.get(fg, ("", 0))[0] != "table" and (fg not in hit or dist < hit[fg][2]):
+                    hit[fg] = ("object", float(nrm @ mw), dist)  # deepest contact of this finger at this step
+            elif "table" in (ka, kb) and "object" not in (ka, kb) and -dist > R3["close_table_pen"]:
+                hit[fg] = ("table", 0.0, 0.0)  # the table blocks the finger even if it also touches the object
+        for fg, v in hit.items():
+            if fg != "palm":
+                first.setdefault(fg, v[:2])
+        if len(first) == 5:
+            break
+    return {fg: first.get(fg, ("none", 0.0)) for fg in H.FINGERS}
+
+
+def _palm_candidate(rng, ctx):
+    """One round-3 candidate: (T, cfg, flex joints, hook flag) or None.  See R3 and sample_round3."""
+    hand = _S["hand"]
+    sim, pos, quat = ctx["sim"], ctx["pos"], ctx["quat"]
+    Pw, Nw, idx = ctx["Pw"], ctx["Nw"], ctx["idx"]
+    if "r3_idx" not in ctx:
+        nz = Nw[idx][:, 2]
+        ctx["r3_idx"] = {"press": idx[nz >= R3["press_nz"]], "side": idx[(nz < R3["press_nz"]) & (nz >= R3["side_nz_min"])]}
+    avail = [mo for mo in R3["modes"] if len(ctx["r3_idx"][mo])]
+    if not avail:
+        _count(ctx, "no surface point for the modes")
+        return None
+    mode = avail[0] if len(avail) == 1 else ("press" if rng.random() < R3["p_press"] else "side")
+    i = int(rng.choice(ctx["r3_idx"][mode]))
+    p, n = Pw[i], Nw[i]
+    m, f, lat = _hand_axes()
+    mw = _tilted(rng, -n, R3["normal_jitter_deg"])
+    mw /= np.linalg.norm(mw)
+    fw = np.cross(_long_axis(ctx), mw)
+    if np.linalg.norm(fw) > 0.3 and rng.random() < R3["p_across"]:
+        fw = fw / np.linalg.norm(fw) * (1 if rng.random() < 0.5 else -1)
+        fw = Rotation.from_rotvec(mw * np.radians(rng.normal(0, R3["across_jitter_deg"]))).as_matrix() @ fw
+    else:
+        fw = np.cross(mw, rng.normal(size=3))
+        fw /= np.linalg.norm(fw)
+    T = np.eye(4)
+    T[:3, :3] = np.column_stack([mw, fw, np.cross(mw, fw)]) @ np.column_stack([m, f, lat]).T
+    c = _S["palm_p"] + f * float(rng.uniform(*R3["palm_offset_finger"])) + lat * float(rng.uniform(*R3["palm_offset_lateral"]))
+    T[:3, 3] = p - T[:3, :3] @ c  # palm point on the surface point; the distance of the palm hull is set below
+    L = _r3_library()
+    lim = -R3["table_pen_max"]
+    if (L["palm"] @ T[2, :3]).min() + T[2, 3] < lim - 0.006:  # far in the table: the moves along the palm normal will not free it
+        _count(ctx, "palm link in the table")
+        return None
+    # move along the palm normal until the palm hull is at the aimed distance from the object (the fingers play no part in this)
+    q = dict(hand.config["open"])
+    target = float(rng.uniform(*R3["gap"]))
+    for it in range(R3["gap_iters"] + 1):
+        _place_kinematic(sim, T, q, pos, quat)
+        gap = _palm_object_gap(sim)
+        if abs(gap - target) <= R3["gap_tol"]:
+            break
+        if it == R3["gap_iters"]:
+            _count(ctx, "palm does not reach the object")
+            return None
+        T[:3, 3] += mw * (gap - target)
+    # pre-shape: drawn among the library entries (see _r3_library) whose links stay out of the table at this pose
+    rz, tz = T[2, :3], T[2, 3]
+    if (L["palm"] @ rz).min() + tz < lim:
+        _count(ctx, "palm link in the table")
+        return None
+    height = lambda P: P[:, 0] * rz[0] + P[:, 1] * rz[1] + P[:, 2] * rz[2]  # noqa: E731  (written out: a large matrix product would start BLAS threads)
+    okf = np.nonzero(np.minimum.reduceat(height(L["fingers_pts"]), L["fingers_start"]) + tz >= lim)[0]
+    okt = np.nonzero(np.minimum.reduceat(height(L["thumb_pts"]), L["thumb_start"]) + tz >= lim)[0]
+    if not len(okf) or not len(okt):
+        _count(ctx, "no pre-shape keeps the fingers out of the table" if not len(okf) else "no pre-shape keeps the thumb out of the table")
+        return None
+    q.update(L["fingers"][int(okf[int(rng.integers(len(okf)))])])
+    q.update(L["thumb"][int(okt[int(rng.integers(len(okt)))])])
+    pen = _penetration_kinematic(sim, T, q, pos, quat)
+    if pen["table"] > R3["table_pen_max"] + 0.001:
+        _count(ctx, "hand in the table")
+        return None
+    if pen["object"] > R3["object_pen_max"]:
+        _count(ctx, "fingers or thumb in the object")
+        return None
+    flex = ("thumb_cmc_pitch",) + tuple(fg + "_mcp_pitch" for fg in FOUR)
+    if R3["close_test"]:
+        first = _kinematic_close(sim, T, q, flex, pos, quat)
+        if first["thumb"][0] != "object":
+            _count(ctx, "closing sweep: thumb misses the object")
+            return None
+        if sum(first[fg][0] == "object" for fg in FOUR) < R3["min_fingers"]:
+            _count(ctx, "closing sweep: fewer than 3 fingers reach the object")
+            return None
+        if first["thumb"][1] < R3["wrap_dot_thumb"] or sum(first[fg][0] == "object" and first[fg][1] >= R3["wrap_dot"] for fg in FOUR) < R3["min_fingers"]:
+            _count(ctx, "closing sweep: thumb or fingers do not come round the object")
+            return None
+    return T, q, flex, False
+
+
+def sample_round3(rng, typ, ctx):
+    """Round-3 pose (power only; other types fall back to round 2): same return value as sample().
+
+      * the palm face (a random point of it between the palm centre and the knuckles) is put on a surface point of the part,
+        palm normal against the surface normal: from above ("press") or from the side / obliquely ("side");
+      * the fingers lie across the object's long axis in most samples;
+      * the four fingers start flexed by a random amount, the thumb at a random roll / yaw / flexion, both drawn
+        among the pre-shapes that stay out of the table at this pose;
+      * the hand is moved along the palm normal until the palm hull is within -1 .. 3 mm of the object;
+      * the pose is dropped if the pre-shaped hand is in the table (> 4 mm) or the object (> 3 mm), or if a
+        kinematic closing sweep with the object fixed does not bring the thumb and >= 3 fingers onto the object
+        before the table stops them.
+    Up to R3["candidates"] candidates are drawn per sample (one sample of the budget = at most one returned pose)."""
+    if typ != "power":
+        return sample_round2(rng, typ, ctx)
+    for _ in range(R3["candidates"]):
+        c = _palm_candidate(rng, ctx)
+        if c is not None:
+            return c
+    return None
+
+
+def _link_vertices(q):
+    """{hand geom kind: mesh vertices in the grasp frame} for the actuated-joint configuration q."""
+    kin = _S["kin"]
+    kin.fk(np.eye(4), q)
+    import mujoco
+
+    out = {}
+    for g in range(kin.m.ngeom):
+        name = mujoco.mj_id2name(kin.m, mujoco.mjtObj.mjOBJ_GEOM, g) or ""
+        mid = kin.m.geom_dataid[g]
+        if not name.startswith("g_") or mid < 0:
+            continue
+        v = kin.m.mesh_vert[kin.m.mesh_vertadr[mid]:kin.m.mesh_vertadr[mid] + kin.m.mesh_vertnum[mid]]
+        w = v @ kin.d.geom_xmat[g].reshape(3, 3).T + kin.d.geom_xpos[g]
+        k = _S["hand"].finger_of(name[2:]) or "palm"
+        out[k] = np.vstack([out[k], w]) if k in out else w
+    return out
+
+
+def hand_geometry():
+    """Numbers of the hand used in the geometric pre-check of round 3 (all in mm, from the link meshes):
+
+    three_finger_gap  smallest lateral clearance between the two outer fingers of three neighbouring fingers,
+                      over all flexions and side-swing (roll) settings.  An object whose largest dimension is
+                      smaller cannot touch three fingers at once, whatever the pose.
+    curl_depth        list of (pre-shape flexion fraction, depth): how far in front of the palm face the four
+                      fingers come while closing from that pre-shape to the joint limit.
+    palm_half_width / palm_to_wrist   lateral half-width of the palm link and distance palm centre -> wrist end,
+                      both measured from the palm centre along the palm face."""
+    hand = _S["hand"]
+    m, f, lat = _hand_axes()
+    rng_l = {fg: [np.inf, -np.inf] for fg in FOUR}
+    grid = np.linspace(0, 1, 21)
+    depth = np.zeros(len(grid))
+    rolls = [j for j in hand.actuated if j.endswith("_mcp_roll")]
+    for r in (0, 1):
+        for a, s in enumerate(grid):
+            q = dict(hand.config["open"])
+            for j in rolls:
+                q[j] = hand.limits[j][r]
+            for fg in FOUR:
+                q[fg + "_mcp_pitch"] = s * hand.limits[fg + "_mcp_pitch"][1]
+            V = _link_vertices(q)
+            for fg in FOUR:
+                l = (V[fg] - _S["palm_p"]) @ lat
+                rng_l[fg] = [min(rng_l[fg][0], l.min()), max(rng_l[fg][1], l.max())]
+                if r == 0:
+                    depth[a] = max(depth[a], float(((V[fg] - _S["palm_p"]) @ m).max()))
+    order = sorted(FOUR, key=lambda fg: rng_l[fg][0])
+    gaps = [rng_l[order[k + 2]][0] - rng_l[order[k]][1] for k in range(len(order) - 2)]
+    V = _link_vertices(hand.config["open"])["palm"] - _S["palm_p"]
+    curl = [(round(float(grid[a]), 2), round(float(depth[a:].max()) * 1000, 1)) for a in range(0, len(grid), 2)]
+    return dict(three_finger_gap=round(float(min(gaps)) * 1000, 1), curl_depth=curl,
+                palm_half_width=round(float(np.abs(V @ lat).max()) * 1000, 1), palm_to_wrist=round(float(-(V @ f).min()) * 1000, 1),
+                palm_to_knuckle=round(float((V @ f).max()) * 1000, 1))
+
+
+def geometry_cell(job):
+    """Geometric pre-check of one `power` cell (no simulation): sizes of the object and the part against the hand numbers.
+    excluded = a reason why palm + thumb + three fingers cannot touch the object at once, or "" (= not excluded, which is
+    not a statement that the grasp exists)."""
+    oid, placement, part = job[:3]
+    c = context(oid, placement)
+    hg = _S.setdefault("hand_geometry", hand_geometry())
+    out = dict(object=oid, placement=placement, part=part, type="power", stable=bool(c["stable"]), excluded="")
+    names = list(c["obj"]["label_names"])
+    if not c["stable"]:
+        out["excluded"] = "placement not stable"
+        return out
+    if part not in names:
+        out["excluded"] = "not a single labelled part (cannot be aimed at)"
+        return out
+    P = c["Pw"]
+    Q = P[c["obj"]["labels"] == names.index(part)]
+
+    def longest(X):  # largest extent along a principal direction
+        Y = X - X.mean(0)
+        _, v = np.linalg.eigh(Y.T @ Y / len(Y))
+        return float(np.ptp(Y @ v, axis=0).max())
+
+    from scipy.spatial import ConvexHull
+    from scipy.spatial.distance import pdist
+
+    hv = P[ConvexHull(P).vertices]
+    lo, diag = longest(P), float(pdist(hv[np.linspace(0, len(hv) - 1, min(len(hv), 3000)).astype(int)]).max())  # diag: largest distance between two surface points
+    out.update(object_top_mm=round(float(P[:, 2].max()) * 1000, 1), part_top_mm=round(float(Q[:, 2].max()) * 1000, 1),
+               part_bottom_mm=round(float(Q[:, 2].min()) * 1000, 1), object_longest_mm=round(lo * 1000, 1), object_diameter_mm=round(diag * 1000, 1),
+               part_longest_mm=round(longest(Q) * 1000, 1), three_finger_gap_mm=hg["three_finger_gap"],
+               open_curl_depth_mm=hg["curl_depth"][0][1])
+    # fingers closing from the open pre-shape under a palm resting on the part's top reach the table before they are fully curled
+    out["fingers_reach_table_from_open"] = bool(out["part_top_mm"] < hg["curl_depth"][0][1])
+    if diag * 1000 < hg["three_finger_gap"]:
+        out["excluded"] = (f"object too small for three fingers: largest distance between two surface points {out['object_diameter_mm']} mm, "
+                           f"clearance between the outer two of three neighbouring fingers >= {hg['three_finger_gap']} mm")
+    return out
+
+
 def context(oid, placement):
     key = (oid, placement)
     if key not in _S["sims"]:
@@ -414,6 +786,10 @@ def choose_approach(sim, T, q, pos, quat, extra, dist):
 
 def run_cell_round2(job):
     return run_cell(job, sampler=sample_round2, source="pose search, round 2")
+
+
+def run_cell_round3(job):
+    return run_cell(job, sampler=sample_round3, source="pose search, round 3")
 
 
 def run_cell(job, sampler=None, source="pose search"):
@@ -506,7 +882,9 @@ def diagnose_cell(job):
     out["part_extent_mm"] = [round(float(v) * 1000, 1) for v in P.max(0) - P.min(0)]
     rng = np.random.default_rng(seed)
     cnt, who, pal = collections.Counter(), collections.Counter(), collections.Counter()
-    fn = sample_round2 if r2 else sample
+    fn = sample_round3 if r2 == 3 else (sample_round2 if r2 else sample)
+    if r2 == 3:
+        out["round3"] = True
     for _ in range(n):
         s = fn(rng, typ, ctx)
         if s is None:
@@ -620,6 +998,72 @@ def main_round2(a):
     dump()
 
 
+def r3_overrides(a):
+    out = {}
+    for kv in a.r3_set or []:
+        k, v = kv.split("=", 1)
+        if k not in R3:
+            raise SystemExit(f"--r3-set: unknown key {k}")
+        v = json.loads(v)
+        out[k] = tuple(v) if isinstance(v, list) else v
+    return out
+
+
+def round3_cells(a):
+    """Power cells for round 3: given with --cells, or the power rows of the coverage table whose verdict is not 'feasible'."""
+    if a.cells:
+        return [tuple(c.split(":"))[:3] + ("power",) for c in a.cells]
+    import csv
+
+    with open(a.coverage, newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r["type"] == "power" and r["verdict"] != "feasible"]
+    return [(r["object"], r["placement"], r["part"], "power") for r in rows if not a.objects or r["object"] in a.objects]
+
+
+def main_round3(a):
+    ov = r3_overrides(a)
+    R3.update(ov)
+    cells_ = round3_cells(a)
+    os.makedirs(a.out, exist_ok=True)
+    with mp.Pool(a.workers, initializer=_init, initargs=(a.hand, ov)) as pool:
+        geo = pool.map(geometry_cell, cells_, chunksize=1)
+        hg = pool.apply(hand_geometry)
+        json.dump({"hand": hg, "cells": geo}, open(os.path.join(a.out, f"geometry_{a.hand}{a.tag}.json"), "w"), indent=1)
+        for g in geo:
+            print("geometry", g["object"], g["placement"], g["part"], "EXCLUDED: " + g["excluded"] if g["excluded"] else "ok", flush=True)
+        if a.geometry_only:
+            return
+        excl = {(g["object"], g["placement"], g["part"]): g["excluded"] for g in geo if g["excluded"]}
+        todo = [c for c in cells_ if c[:3] not in excl]
+        jobs = [c + (a.seed * 100003 + 70000 + cells_.index(c),) for c in todo]  # the seed of a cell does not depend on which other cells are excluded
+        recs, by = [], {}
+
+        def dump():
+            out = list(recs)
+            for (o, p, part, typ), n in by.items():
+                out.append(dict(object=o, placement=p, part=part, type=typ, source="pose search, round 3 (by-product of other cells)", n_tried=0, n_static_ok=0,
+                                n_sim=0, n_lift=n["n_success"], n_success=n["n_success"], n_shake=n["n_shake"], n_tilt_ok=n["n_tilt_ok"], n_strict=n["n_strict"], example="", example_pose=None))
+            out.sort(key=lambda r: (r["object"], r["placement"], r["part"], r["type"], r["source"]))
+            tmp = os.path.join(a.out, f"search_{a.hand}{a.tag}.json.tmp")
+            json.dump(out, open(tmp, "w"), indent=0)
+            os.replace(tmp, os.path.join(a.out, f"search_{a.hand}{a.tag}.json"))
+            done = {(r["object"], r["placement"], r["part"], r["type"]) for r in recs}
+            json.dump({"N_SAMPLE": N_SAMPLE, "N_SIM": N_SIM, "seed": a.seed, "gripper": H.GRIPPER_NAME, "sampler": "round 3", "sampler_params": R3,
+                       "selection": "given with --cells" if a.cells else "power cells of the coverage table whose verdict is not 'feasible'",
+                       "cells_selected": len(cells_), "cells_excluded_by_geometry": {":".join(k): v for k, v in excl.items()},
+                       "cells_searched": len(jobs), "cells_done": len(recs), "cells_not_run": [":".join(c) for c in todo if c not in done]},
+                      open(os.path.join(a.out, f"search_{a.hand}{a.tag}_params.json"), "w"), indent=1)
+
+        for k, (rec, b) in enumerate(pool.imap(run_cell_round3, jobs, chunksize=1)):
+            recs.append(rec)
+            for (part, typ, fld), n in b.items():
+                by.setdefault((rec["object"], rec["placement"], part, typ), collections.Counter())[fld] += n
+            print(f"[{k + 1}/{len(jobs)}] {rec['object']}@{rec['placement']} {rec['part']} {rec['type']}: tried {rec['n_tried']} static-ok {rec['n_static_ok']} "
+                  f"sim {rec['n_sim']} lift {rec['n_lift']} conform {rec['n_success']} strict {rec['n_strict']}", flush=True)
+            dump()
+        dump()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hand", required=True)
@@ -634,19 +1078,27 @@ def main():
     ap.add_argument("--diagnose-n", type=int, default=2000)
     ap.add_argument("--round2", action="store_true", help="use the round-2 sampler (see sample_round2); needs --first")
     ap.add_argument("--first", default=None, help="round 2: search_<hand>.json of the first round; only its direct cells with n_strict == 0 are searched")
+    ap.add_argument("--round3", action="store_true", help="use the round-3 sampler for power (see sample_round3); needs --coverage or --cells")
+    ap.add_argument("--coverage", default=None, help="round 3: coverage_<hand>.csv; its power cells whose verdict is not 'feasible' are searched")
+    ap.add_argument("--cells", nargs="*", default=None, metavar="OBJECT:PLACEMENT:PART", help="round 3: search these power cells instead of the --coverage selection")
+    ap.add_argument("--r3-set", nargs="*", default=None, metavar="KEY=JSON", help="round 3: change sampler constants of R3, e.g. modes='[\"press\"]' flex='[0,0]'")
+    ap.add_argument("--geometry-only", action="store_true", help="round 3: write the geometric pre-check (geometry_<hand>.json) and stop")
+    ap.add_argument("--tag", default="", help="round 3: suffix of the output file names (search_<hand><tag>.json)")
     a = ap.parse_args()
     if a.diagnose is not None:
-        jobs = [tuple(c.split(":")) + (a.seed, a.diagnose_n, a.round2) for c in a.diagnose]
-        with mp.Pool(min(a.workers, len(jobs)), initializer=_init, initargs=(a.hand,)) as pool:
+        jobs = [tuple(c.split(":")) + (a.seed, a.diagnose_n, 3 if a.round3 else a.round2) for c in a.diagnose]
+        with mp.Pool(min(a.workers, len(jobs)), initializer=_init, initargs=(a.hand, r3_overrides(a))) as pool:
             res = pool.map(diagnose_cell, jobs, chunksize=1)
         if a.out:
             os.makedirs(a.out, exist_ok=True)
-            json.dump(res, open(os.path.join(a.out, f"diagnose_{a.hand}{'_round2' if a.round2 else ''}.json"), "w"), indent=1)
+            json.dump(res, open(os.path.join(a.out, f"diagnose_{a.hand}{'_round3' if a.round3 else ('_round2' if a.round2 else '')}.json"), "w"), indent=1)
         for r in res:
             print(json.dumps(r, ensure_ascii=False))
         return
     if a.render:
         return render(a.render, a.hand, a.out or os.path.join(os.path.dirname(a.render), "examples"))
+    if a.round3:
+        return main_round3(a)
     if a.round2:
         return main_round2(a)
     cfg = objects.load_config()
