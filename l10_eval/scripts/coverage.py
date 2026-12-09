@@ -55,6 +55,7 @@ def main():
     ap.add_argument("--planners", nargs="*", default=["diffusion", "moe_topandside"])
     ap.add_argument("--evidence", nargs="*", default=[])
     ap.add_argument("--impossible", default=None)
+    ap.add_argument("--stress", default=None, help="stress_<hand>.csv from stress_examples.py (replay of the stored examples)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -121,6 +122,18 @@ def main():
         for r in yaml.safe_load(open(a.impossible)) or []:
             imp[(r["object"], r["placement"], r["part"], r["type"])] = r
 
+    # stress replay of the stored examples: per cell and condition, does any nominal-strict example stay strict
+    stress = {}
+    if a.stress and os.path.exists(a.stress):
+        conds = (("mass_x2", "質量×2"), ("fric_x0.5", "摩擦×0.5"), ("selfcol_b", "指の衝突"))
+        for r in csv.DictReader(open(a.stress)):
+            if r["nominal_strict"] != "True":
+                continue
+            c = stress.setdefault((r["object"], r["placement"], r["part"], r["type"]), {k: False for k, _ in conds})
+            for k, _ in conds:
+                c[k] = c[k] or r.get(k + "_strict", r.get("selfcol_strict")) == "True"
+        stress = {k: " ".join(f"{ja}:{'○' if c[kk] else '×'}" for kk, ja in conds) for k, c in stress.items()}
+
     # ---- row universe -------------------------------------------------------------
     rows = set(cell) | set(evid) | set(imp)
     for (oid, placement, _), _n in list(n_gen.items()):
@@ -176,6 +189,7 @@ def main():
             "poses_closed_total": tried,
             "approaches_ok": " ".join(f"{k}:{v}" for k, v in seen[key]["approach"].most_common()) if key in seen else "",
             "wrist_ok": " ".join(f"{k}:{v}" for k, v in seen[key]["wrist"].most_common(3)) if key in seen else "",
+            "example_under_stress": stress.get(key, ""),
             "example": (f"[画像](examples/{a.hand}__{oid}__{placement}__{part}__{typ}.jpg) " if any(r.get("example_pose") for r in ev) else "")
             + (example.get(key) or next((r["example"] for r in ev if r.get("example")), "")),
         })
@@ -198,6 +212,7 @@ def main():
     C = {"": "", "ranking": "順位", "generation": "生成", "mechanism": "手の機構", "search budget": "探索不足"}
     L = [f"# 網羅表 / Coverage table: hand `{a.hand}`\n",
          "判定: **成立** = 持ち上げ・揺すり・傾き 30° 未満をすべて満たし、狙った型と部位で保持した例が 1 本以上 (生成候補または探索)。**持ち上げのみ** = 持ち上がるが、揺すりで落ちるか 30° 以上傾く例しかない。**未確認** = 試した姿勢で成功 0 (試行数を併記)。**不可能** = 計算で示せたもの (理由を併記)。",
+         "最後の列の「質量×2 / 摩擦×0.5 / 指の衝突」は、探索の代表例を条件を 1 つ変えて再生した結果 (○ = 厳しい条件のまま成立、× = 外れる)。代表例のあるセルだけで、記号が無いセルは確かめていない。判定には使っていない。",
          "成功率は「閉じるところまで進んだ姿勢」に対する割合で、[ ] は Wilson の 95% 信頼区間。順位の 3 つ組は 上位1/10/100 本に入った成功数 (全シーン合計)。",
          "把持の型は閉じた後の接触から判定するので、机や物体に衝突した候補は型の数に入らない (接近方向ごとの生成数は `generation_%s.csv`)。\n" % a.hand]
     cnt = collections.Counter(r["verdict"] for r in out_rows)
@@ -211,7 +226,7 @@ def main():
                   "| 部位 | 型 | 判定 | 足りない原因 | 生成(拡散): 本数 (全候補比) | 生成候補の保持率 | 揺すり/傾き/狙い部位 | 成功が入る順位: 確信度 → 選別後 | 探索: 試行/シミュ/保持率 (+別セル探索での成功数; 揺すり・傾きも可の数) | 成功した接近・手首 | 理由・代表例 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
         L.append(f"| {r['part']} | {r['type_ja']} | **{V[r['verdict']]}** | {C[r['missing_cause']]} | {r['gen_diffusion_closed']} ({r['gen_diffusion_share']}) | {r['hold_generated']} | "
                  f"{r['shake_ok']}/{r['tilt_ok']}/{r['aimed_part_ok']} | {r['success_in_conf_top1/10/100']} → {r['success_in_screen_top1/10/100']} | "
-                 f"{r['search_poses_tried']}/{r['search_simulated']}/{r['hold_search']} (+{r['byproduct_successes']}; {r['search_shake_and_tilt_ok']}) | {r['approaches_ok']} {('; ' + r['wrist_ok']) if r['wrist_ok'] else ''} | {r['reason'] or r['example']} |")
+                 f"{r['search_poses_tried']}/{r['search_simulated']}/{r['hold_search']} (+{r['byproduct_successes']}; {r['search_shake_and_tilt_ok']}) | {r['approaches_ok']} {('; ' + r['wrist_ok']) if r['wrist_ok'] else ''} | {r['reason'] or r['example']}{(' / ' + r['example_under_stress']) if r['example_under_stress'] else ''} |")
     miss = [r for r in out_rows if r["verdict"] != "feasible" or r["missing_cause"]]
     lo = [r for r in out_rows if r["verdict"] == "lift_only"]
     L += ["\n## 持ち上げのみ (揺すりで落ちる、または 30° 以上傾く)\n", "| 物体 (置き方) | 部位 | 型 | 生成候補の保持率 | 探索の保持率 |", "|---|---|---|---|---|"]
