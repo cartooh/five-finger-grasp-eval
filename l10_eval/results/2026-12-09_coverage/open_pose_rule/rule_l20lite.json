@@ -1,0 +1,217 @@
+{
+ "hand": "l20lite",
+ "roll_range": [
+  0.0,
+  1.03
+ ],
+ "thumb_yaw": 1.4,
+ "grid_points": 21,
+ "thumb_pitch_limit": 0.52,
+ "finger_pitch_limit": 1.3283582089552237,
+ "selected_roll": 0.0515,
+ "selected_distance_mm": 1.190792554375816,
+ "grid": [
+  {
+   "roll": 0.0,
+   "distance_mm": 4.395566685325757,
+   "thumb_pitch": 0.33333333333333337,
+   "finger_pitch": 0.923096382494308,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.051500000000000004,
+   "distance_mm": 1.190792554375816,
+   "thumb_pitch": 0.3466666666666667,
+   "finger_pitch": 0.923096382494308,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.10300000000000001,
+   "distance_mm": 5.366091156965965,
+   "thumb_pitch": 0.3466666666666667,
+   "finger_pitch": 0.923096382494308,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.15450000000000003,
+   "distance_mm": 10.078840865222654,
+   "thumb_pitch": 0.3466666666666667,
+   "finger_pitch": 0.923096382494308,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.20600000000000002,
+   "distance_mm": 14.760568941846094,
+   "thumb_pitch": 0.3466666666666667,
+   "finger_pitch": 0.9456109284088033,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.2575,
+   "distance_mm": 19.428382099938283,
+   "thumb_pitch": 0.3466666666666667,
+   "finger_pitch": 0.9456109284088033,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.30900000000000005,
+   "distance_mm": 24.031602716413122,
+   "thumb_pitch": 0.36000000000000004,
+   "finger_pitch": 0.9681254743232987,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.36050000000000004,
+   "distance_mm": 28.577918391344976,
+   "thumb_pitch": 0.36000000000000004,
+   "finger_pitch": 0.9681254743232987,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.41200000000000003,
+   "distance_mm": 33.04889480315955,
+   "thumb_pitch": 0.37333333333333335,
+   "finger_pitch": 0.990640020237794,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.4635,
+   "distance_mm": 37.409326400607725,
+   "thumb_pitch": 0.37333333333333335,
+   "finger_pitch": 1.0131545661522892,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.515,
+   "distance_mm": 41.14802290479476,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.5665,
+   "distance_mm": 44.33831345963266,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.6180000000000001,
+   "distance_mm": 47.58985931871387,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.6695000000000001,
+   "distance_mm": 50.88313268904811,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.7210000000000001,
+   "distance_mm": 54.202597324405936,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.7725000000000001,
+   "distance_mm": 57.535683082697346,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.8240000000000001,
+   "distance_mm": 60.87204151047289,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.8755000000000001,
+   "distance_mm": 64.20300495203726,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.927,
+   "distance_mm": 67.52119157846406,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 0.9785,
+   "distance_mm": 70.82021488129635,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 1.03,
+   "distance_mm": 74.09446820741027,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  }
+ ],
+ "extra": [
+  {
+   "roll": 0.0,
+   "distance_mm": 4.395566685325757,
+   "thumb_pitch": 0.33333333333333337,
+   "finger_pitch": 0.923096382494308,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.2015,
+   "distance_mm": 14.352937343353236,
+   "thumb_pitch": 0.3466666666666667,
+   "finger_pitch": 0.9456109284088033,
+   "thumb_at_limit": false,
+   "fingers_at_limit": false
+  },
+  {
+   "roll": 0.5,
+   "distance_mm": 40.23374418429451,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  },
+  {
+   "roll": 1.0,
+   "distance_mm": 72.19044721459666,
+   "thumb_pitch": 0.52,
+   "finger_pitch": 1.3283582089552237,
+   "thumb_at_limit": true,
+   "fingers_at_limit": true
+  }
+ ]
+}
