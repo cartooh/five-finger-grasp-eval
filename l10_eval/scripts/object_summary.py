@@ -35,7 +35,7 @@ def main():
     ap.add_argument("--hand", required=True)
     ap.add_argument("--planners", nargs="+", default=["diffusion", "moe_topandside"])
     ap.add_argument("--tag", default="all")
-    ap.add_argument("--search", default=None)
+    ap.add_argument("--search", nargs="*", default=[], help="pose search result files (rounds are pooled)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     kin = ik.HandKinematics(H.load_hand())
@@ -72,8 +72,8 @@ def main():
                     S[k]["pattern"].add((part, typ, t["approach"], *wrist))
                     bytype[k][typ] += 1
                     N[k]["appr_" + t["approach"]] += 1
-    if a.search:
-        for r in json.load(open(a.search)):
+    for sf in a.search:
+        for r in json.load(open(sf)):
             k = (r["object"], r["placement"])
             if r["n_success"] > 0:
                 strict = r.get("n_strict", min(r["n_shake"], r["n_tilt_ok"]) if r["n_sim"] else None)

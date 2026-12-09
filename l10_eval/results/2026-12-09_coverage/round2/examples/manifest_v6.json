@@ -1,0 +1,197 @@
+[
+ {
+  "cell": "v6__bottle__lying__body__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__bottle__lying__cap__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__bottle__lying__neck__multi_tip",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__bottle__standing__cap__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__bottle__standing__neck__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__flat_cup__upright__rim__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__flat_cup__upright__rim__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__flat_cup__upside_down__rim__multi_tip",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__lying__body__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__lying__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__lying__handle__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__lying__handle__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__lying__rim__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__lying__rim__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__handle__hook1",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__handle__hook2",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__handle__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__handle__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__handle__through_thumb_top",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__rim__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upright__rim__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upside_down__body__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upside_down__handle__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upside_down__handle__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upside_down__handle__through_thumb_top",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__mug__upside_down__rim__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__nist_bolt_m16__lying__shaft__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__nist_nut_m16__flat__body__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__nist_peg_round__lying__body__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__pillbottle__lying__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__screwdriver__lying__shaft__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__screwdriver__standing__shaft__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__stemfie_beam__lying__end__tripod",
+  "recorded": "success",
+  "rendered": "dropped"
+ },
+ {
+  "cell": "v6__stemfie_beam__lying__middle__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__teapot__upright__handle__hook1",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__teapot__upright__handle__hook2",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__teapot__upright__handle__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__teapot__upright__lid__multi_tip",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "v6__teapot__upright__lid__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ }
+]

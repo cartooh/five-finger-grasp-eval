@@ -1,0 +1,441 @@
+[
+ {
+  "object": "bottle",
+  "placement": "lying",
+  "part": "body",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 71.3,
+  "part_extent_mm": [
+   208.6,
+   70.6,
+   71.4
+  ],
+  "counts": {
+   "table+object": 1739,
+   "object": 62,
+   "table": 164,
+   "sampler gave up": 31,
+   "approach path": 1,
+   "passes": 3
+  },
+  "sampler": {
+   "no pre-shape for width": 31
+  },
+  "table_deepest_link": {
+   "index": 179,
+   "middle": 147,
+   "palm": 933,
+   "ring": 72,
+   "thumb": 340,
+   "pinky": 232
+  },
+  "table_palm_facing": {
+   "up": 521,
+   "down": 481,
+   "sideways": 901
+  }
+ },
+ {
+  "object": "can",
+  "placement": "lying",
+  "part": "body",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 49.2,
+  "part_extent_mm": [
+   88.5,
+   49.0,
+   48.9
+  ],
+  "counts": {
+   "table+object": 1533,
+   "table": 403,
+   "sampler gave up": 58,
+   "passes": 3,
+   "object": 3
+  },
+  "sampler": {
+   "no pre-shape for width": 58
+  },
+  "table_deepest_link": {
+   "thumb": 329,
+   "palm": 1077,
+   "pinky": 196,
+   "index": 131,
+   "ring": 73,
+   "middle": 130
+  },
+  "table_palm_facing": {
+   "down": 507,
+   "sideways": 889,
+   "up": 540
+  }
+ },
+ {
+  "object": "mug",
+  "placement": "upright",
+  "part": "body",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 67.4,
+  "part_extent_mm": [
+   77.7,
+   73.9,
+   67.5
+  ],
+  "counts": {
+   "sampler gave up": 1406,
+   "table+object": 515,
+   "table": 19,
+   "object": 49,
+   "approach path": 2,
+   "passes": 9
+  },
+  "sampler": {
+   "no pre-shape for width": 1406
+  },
+  "table_deepest_link": {
+   "thumb": 70,
+   "palm": 318,
+   "index": 55,
+   "ring": 11,
+   "pinky": 54,
+   "middle": 26
+  },
+  "table_palm_facing": {
+   "down": 140,
+   "sideways": 227,
+   "up": 167
+  }
+ },
+ {
+  "object": "screwdriver",
+  "placement": "lying",
+  "part": "handle",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 29.8,
+  "part_extent_mm": [
+   100.0,
+   30.0,
+   30.0
+  ],
+  "counts": {
+   "table+object": 1404,
+   "sampler gave up": 136,
+   "table": 459,
+   "object": 1
+  },
+  "sampler": {
+   "no pre-shape for width": 136
+  },
+  "table_deepest_link": {
+   "palm": 1200,
+   "thumb": 281,
+   "index": 124,
+   "ring": 65,
+   "pinky": 118,
+   "middle": 75
+  },
+  "table_palm_facing": {
+   "sideways": 870,
+   "down": 471,
+   "up": 522
+  }
+ },
+ {
+  "object": "nist_peg_round",
+  "placement": "lying",
+  "part": "body",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 15.9,
+  "part_extent_mm": [
+   50.0,
+   16.0,
+   16.0
+  ],
+  "counts": {
+   "table+object": 789,
+   "table": 952,
+   "sampler gave up": 259
+  },
+  "sampler": {
+   "no pre-shape for width": 259
+  },
+  "table_deepest_link": {
+   "palm": 1187,
+   "thumb": 250,
+   "pinky": 87,
+   "middle": 61,
+   "index": 99,
+   "ring": 57
+  },
+  "table_palm_facing": {
+   "sideways": 805,
+   "up": 501,
+   "down": 435
+  }
+ },
+ {
+  "object": "stemfie_beam",
+  "placement": "lying",
+  "part": "middle",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 12.5,
+  "part_extent_mm": [
+   38.0,
+   12.5,
+   12.5
+  ],
+  "counts": {
+   "table": 349,
+   "sampler gave up": 1232,
+   "table+object": 419
+  },
+  "sampler": {
+   "no pre-shape for width": 1175,
+   "no opposite surface": 57
+  },
+  "table_deepest_link": {
+   "palm": 481,
+   "thumb": 135,
+   "pinky": 36,
+   "index": 51,
+   "middle": 45,
+   "ring": 20
+  },
+  "table_palm_facing": {
+   "up": 240,
+   "down": 217,
+   "sideways": 311
+  }
+ },
+ {
+  "object": "nist_gear_medium",
+  "placement": "flat",
+  "part": "body",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 19.9,
+  "part_extent_mm": [
+   42.5,
+   42.5,
+   20.0
+  ],
+  "counts": {
+   "table+object": 578,
+   "sampler gave up": 852,
+   "table": 570
+  },
+  "sampler": {
+   "no pre-shape for width": 655,
+   "no opposite surface": 197
+  },
+  "table_deepest_link": {
+   "index": 102,
+   "palm": 675,
+   "thumb": 181,
+   "ring": 43,
+   "middle": 62,
+   "pinky": 85
+  },
+  "table_palm_facing": {
+   "sideways": 404,
+   "up": 379,
+   "down": 365
+  }
+ },
+ {
+  "object": "flat_cup",
+  "placement": "upside_down",
+  "part": "rim",
+  "type": "power",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 6.4,
+  "part_extent_mm": [
+   88.6,
+   88.5,
+   6.4
+  ],
+  "counts": {
+   "table+object": 314,
+   "sampler gave up": 1628,
+   "table": 58
+  },
+  "sampler": {
+   "no pre-shape for width": 1628
+  },
+  "table_deepest_link": {
+   "palm": 259,
+   "pinky": 17,
+   "thumb": 58,
+   "index": 13,
+   "middle": 12,
+   "ring": 13
+  },
+  "table_palm_facing": {
+   "down": 95,
+   "sideways": 162,
+   "up": 115
+  }
+ },
+ {
+  "object": "stemfie_screw_long",
+  "placement": "lying",
+  "part": "shaft",
+  "type": "lateral",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   42.5,
+   10.4,
+   5.0
+  ],
+  "counts": {
+   "table": 1018,
+   "table+object": 633,
+   "sampler gave up": 349
+  },
+  "sampler": {
+   "no opposite surface": 349
+  },
+  "table_deepest_link": {
+   "middle": 130,
+   "palm": 735,
+   "pinky": 138,
+   "ring": 137,
+   "thumb": 418,
+   "index": 93
+  },
+  "table_palm_facing": {
+   "sideways": 794,
+   "up": 436,
+   "down": 421
+  }
+ },
+ {
+  "object": "stemfie_washer",
+  "placement": "flat",
+  "part": "body",
+  "type": "lateral",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 3.1,
+  "part_extent_mm": [
+   12.5,
+   12.5,
+   3.1
+  ],
+  "counts": {
+   "table": 1624,
+   "sampler gave up": 334,
+   "table+object": 42
+  },
+  "sampler": {
+   "no opposite surface": 334
+  },
+  "table_deepest_link": {
+   "palm": 518,
+   "thumb": 921,
+   "ring": 44,
+   "index": 102,
+   "pinky": 38,
+   "middle": 43
+  },
+  "table_palm_facing": {
+   "up": 539,
+   "sideways": 563,
+   "down": 564
+  }
+ },
+ {
+  "object": "flat_cup",
+  "placement": "upright",
+  "part": "bottom",
+  "type": "lateral",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 7.9,
+  "part_extent_mm": [
+   59.3,
+   59.2,
+   7.8
+  ],
+  "counts": {
+   "table+object": 1971,
+   "table": 29
+  },
+  "sampler": {},
+  "table_deepest_link": {
+   "thumb": 1429,
+   "palm": 473,
+   "index": 96,
+   "ring": 1,
+   "pinky": 1
+  },
+  "table_palm_facing": {
+   "down": 746,
+   "up": 756,
+   "sideways": 498
+  }
+ },
+ {
+  "object": "stemfie_screw_short",
+  "placement": "lying",
+  "part": "shaft",
+  "type": "multi_tip",
+  "round2": false,
+  "n": 2000,
+  "stable": true,
+  "part_top_mm": 5.0,
+  "part_extent_mm": [
+   17.5,
+   10.1,
+   5.0
+  ],
+  "counts": {
+   "table": 616,
+   "sampler gave up": 1384
+  },
+  "sampler": {
+   "no opposite surface": 302,
+   "no pre-shape for width": 1082
+  },
+  "table_deepest_link": {
+   "palm": 152,
+   "index": 101,
+   "middle": 48,
+   "thumb": 177,
+   "pinky": 105,
+   "ring": 33
+  },
+  "table_palm_facing": {
+   "up": 145,
+   "sideways": 320,
+   "down": 151
+  }
+ }
+]

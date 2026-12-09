@@ -1,0 +1,64 @@
+{
+ "round": 2,
+ "N_SAMPLE": 20000,
+ "N_SIM": 60,
+ "seed": 2,
+ "source": "pose search, round 2",
+ "sampler_params": {
+  "p_horizontal": 0.85,
+  "aperture_margin": [
+   0.004,
+   0.045
+  ],
+  "side_min_height": 0.035,
+  "p_side": 0.4,
+  "down_sigma_deg": 20.0,
+  "down_max_deg": 45.0,
+  "p_oblique": 0.35,
+  "oblique_deg": [
+   15.0,
+   75.0
+  ],
+  "side_deg": [
+   -10.0,
+   20.0
+  ],
+  "power_push_max": 0.09,
+  "power_table_pen": [
+   0.0,
+   0.004
+  ],
+  "power_push_frac": [
+   0.3,
+   1.0
+  ],
+  "power_backoff": 0.6,
+  "power_backoff_steps": 3,
+  "power_refine_steps": 2,
+  "power_candidates": 6,
+  "power_palm_gap": 0.01,
+  "table_lift_from": 0.004,
+  "table_lift_to": [
+   0.001,
+   0.004
+  ],
+  "table_lift_max": 0.012
+ },
+ "selection": "first-round direct cells with n_strict == 0, stable placement",
+ "workers_per_hand": 2,
+ "hands": {
+  "v6": {
+   "gripper": "linkerhand_l10",
+   "cells_selected": 198,
+   "cells_done": 198,
+   "cells_not_run": []
+  },
+  "l20lite": {
+   "gripper": "linkerhand_l20lite",
+   "cells_selected": 185,
+   "cells_done": 185,
+   "cells_not_run": []
+  }
+ },
+ "note": "power: one sample of the budget may draw up to power_candidates candidate poses (see README)"
+}

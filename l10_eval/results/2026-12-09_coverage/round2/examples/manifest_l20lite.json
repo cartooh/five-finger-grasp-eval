@@ -1,0 +1,137 @@
+[
+ {
+  "cell": "l20lite__bottle__lying__body__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__bottle__lying__cap__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__flat_cup__upright__rim__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__flat_cup__upright__rim__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__flat_cup__upright__rim__rim_outside",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__flat_cup__upside_down__rim__multi_tip",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__lying__body__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__lying__rim__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__lying__rim__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upright__handle__hook1",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upright__handle__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upright__rim__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upside_down__body__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upside_down__body__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upside_down__handle__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upside_down__handle__pinch_ti",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__mug__upside_down__handle__through_thumb_top",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__nist_bolt_m16__standing__shaft__multi_tip",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__pillbottle__lying__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__pillbottle__standing__body__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__screwdriver__lying__shaft__power",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__teapot__upright__handle__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__teapot__upright__handle__pinch_tm",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__teapot__upright__handle__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__teapot__upright__spout__lateral",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__teapot__upright__spout__multi_tip",
+  "recorded": "success",
+  "rendered": "success"
+ },
+ {
+  "cell": "l20lite__teapot__upright__spout__tripod",
+  "recorded": "success",
+  "rendered": "success"
+ }
+]
