@@ -1,0 +1,452 @@
+[
+ {
+  "video": "slipped/slipped__bottle_seed0_full_diffusion_rank040.mp4",
+  "object": "bottle",
+  "trial_file": "bottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 40,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 85.3
+ },
+ {
+  "video": "shake_fail/shake_fail__bottle_seed0_full_diffusion_rank094.mp4",
+  "object": "bottle",
+  "trial_file": "bottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 94,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 11.7
+ },
+ {
+  "video": "no_contact/no_contact__bottle_seed0_full_diffusion_rank193.mp4",
+  "object": "bottle",
+  "trial_file": "bottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 193,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "not_lifted/not_lifted__bottle_seed0_full_diffusion_rank314.mp4",
+  "object": "bottle",
+  "trial_file": "bottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 314,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 2.6
+ },
+ {
+  "video": "tilt_fail/tilt_fail__bottle_seed2_single_diffusion_rank311.mp4",
+  "object": "bottle",
+  "trial_file": "bottle_seed2_single_diffusion__all_5cb45ba.json",
+  "rank": 311,
+  "recorded": "tilt_fail",
+  "rendered": "tilt_fail",
+  "tilt_deg": 31.0
+ },
+ {
+  "video": "shake_fail/shake_fail__can_seed0_full_diffusion_rank048.mp4",
+  "object": "can",
+  "trial_file": "can_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 48,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 17.1
+ },
+ {
+  "video": "no_contact/no_contact__can_seed0_full_diffusion_rank077.mp4",
+  "object": "can",
+  "trial_file": "can_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 77,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "slipped/slipped__can_seed0_full_diffusion_rank085.mp4",
+  "object": "can",
+  "trial_file": "can_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 85,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 83.0
+ },
+ {
+  "video": "not_lifted/not_lifted__can_seed0_full_diffusion_rank247.mp4",
+  "object": "can",
+  "trial_file": "can_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 247,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 68.1
+ },
+ {
+  "video": "tilt_fail/tilt_fail__can_seed0_single_diffusion_rank267.mp4",
+  "object": "can",
+  "trial_file": "can_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 267,
+  "recorded": "tilt_fail",
+  "rendered": "tilt_fail",
+  "tilt_deg": 33.5
+ },
+ {
+  "video": "not_lifted/not_lifted__flat_cup_seed0_full_diffusion_rank163.mp4",
+  "object": "flat_cup",
+  "trial_file": "flat_cup_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 163,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 4.6
+ },
+ {
+  "video": "no_contact/no_contact__flat_cup_seed0_full_diffusion_rank182.mp4",
+  "object": "flat_cup",
+  "trial_file": "flat_cup_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 182,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "shake_fail/shake_fail__flat_cup_seed0_full_diffusion_rank187.mp4",
+  "object": "flat_cup",
+  "trial_file": "flat_cup_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 187,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 6.0
+ },
+ {
+  "video": "tilt_fail/tilt_fail__flat_cup_seed0_full_diffusion_rank335.mp4",
+  "object": "flat_cup",
+  "trial_file": "flat_cup_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 335,
+  "recorded": "tilt_fail",
+  "rendered": "tilt_fail",
+  "tilt_deg": 38.5
+ },
+ {
+  "video": "slipped/slipped__flat_cup_seed0_full_diffusion_rank352.mp4",
+  "object": "flat_cup",
+  "trial_file": "flat_cup_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 352,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 75.0
+ },
+ {
+  "video": "not_lifted/not_lifted__mug_seed0_full_diffusion_rank019.mp4",
+  "object": "mug",
+  "trial_file": "mug_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 19,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 23.8
+ },
+ {
+  "video": "shake_fail/shake_fail__mug_seed0_full_diffusion_rank036.mp4",
+  "object": "mug",
+  "trial_file": "mug_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 36,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 7.7
+ },
+ {
+  "video": "tilt_fail/tilt_fail__mug_seed0_full_diffusion_rank055.mp4",
+  "object": "mug",
+  "trial_file": "mug_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 55,
+  "recorded": "tilt_fail",
+  "rendered": "tilt_fail",
+  "tilt_deg": 52.3
+ },
+ {
+  "video": "slipped/slipped__mug_seed0_full_diffusion_rank115.mp4",
+  "object": "mug",
+  "trial_file": "mug_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 115,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 45.5
+ },
+ {
+  "video": "no_contact/no_contact__mug_seed0_single_diffusion_rank153.mp4",
+  "object": "mug",
+  "trial_file": "mug_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 153,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "shake_fail/shake_fail__nist_bolt_m16_seed0_full_diffusion_rank050.mp4",
+  "object": "nist_bolt_m16",
+  "trial_file": "nist_bolt_m16_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 50,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 19.1
+ },
+ {
+  "video": "no_contact/no_contact__nist_bolt_m16_seed0_full_diffusion_rank077.mp4",
+  "object": "nist_bolt_m16",
+  "trial_file": "nist_bolt_m16_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 77,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "not_lifted/not_lifted__nist_bolt_m16_seed0_full_diffusion_rank231.mp4",
+  "object": "nist_bolt_m16",
+  "trial_file": "nist_bolt_m16_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 231,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 163.5
+ },
+ {
+  "video": "slipped/slipped__nist_bolt_m16_seed0_single_diffusion_rank114.mp4",
+  "object": "nist_bolt_m16",
+  "trial_file": "nist_bolt_m16_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 114,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 110.0
+ },
+ {
+  "video": "no_contact/no_contact__nist_gear_medium_seed0_full_diffusion_rank195.mp4",
+  "object": "nist_gear_medium",
+  "trial_file": "nist_gear_medium_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 195,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "not_lifted/not_lifted__nist_gear_medium_seed1_full_diffusion_rank241.mp4",
+  "object": "nist_gear_medium",
+  "trial_file": "nist_gear_medium_seed1_full_diffusion__all_5cb45ba.json",
+  "rank": 241,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 27.8
+ },
+ {
+  "video": "no_contact/no_contact__nist_nut_m16_seed0_full_diffusion_rank010.mp4",
+  "object": "nist_nut_m16",
+  "trial_file": "nist_nut_m16_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 10,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "no_contact/no_contact__nist_peg_round_seed0_full_diffusion_rank121.mp4",
+  "object": "nist_peg_round",
+  "trial_file": "nist_peg_round_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 121,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "not_lifted/not_lifted__nist_peg_round_seed0_full_diffusion_rank231.mp4",
+  "object": "nist_peg_round",
+  "trial_file": "nist_peg_round_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 231,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 8.6
+ },
+ {
+  "video": "not_lifted/not_lifted__nist_peg_square_seed0_full_diffusion_rank115.mp4",
+  "object": "nist_peg_square",
+  "trial_file": "nist_peg_square_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 115,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 7.4
+ },
+ {
+  "video": "no_contact/no_contact__nist_peg_square_seed0_full_diffusion_rank116.mp4",
+  "object": "nist_peg_square",
+  "trial_file": "nist_peg_square_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 116,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "shake_fail/shake_fail__pillbottle_seed0_full_diffusion_rank121.mp4",
+  "object": "pillbottle",
+  "trial_file": "pillbottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 121,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 1.1
+ },
+ {
+  "video": "no_contact/no_contact__pillbottle_seed0_full_diffusion_rank131.mp4",
+  "object": "pillbottle",
+  "trial_file": "pillbottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 131,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "slipped/slipped__pillbottle_seed0_full_diffusion_rank142.mp4",
+  "object": "pillbottle",
+  "trial_file": "pillbottle_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 142,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 86.1
+ },
+ {
+  "video": "not_lifted/not_lifted__pillbottle_seed0_single_diffusion_rank050.mp4",
+  "object": "pillbottle",
+  "trial_file": "pillbottle_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 50,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 7.6
+ },
+ {
+  "video": "no_contact/no_contact__screwdriver_seed0_full_diffusion_rank112.mp4",
+  "object": "screwdriver",
+  "trial_file": "screwdriver_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 112,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "slipped/slipped__screwdriver_seed0_full_diffusion_rank238.mp4",
+  "object": "screwdriver",
+  "trial_file": "screwdriver_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 238,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 94.1
+ },
+ {
+  "video": "not_lifted/not_lifted__screwdriver_seed0_single_diffusion_rank085.mp4",
+  "object": "screwdriver",
+  "trial_file": "screwdriver_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 85,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 52.6
+ },
+ {
+  "video": "tilt_fail/tilt_fail__screwdriver_seed0_single_diffusion_rank243.mp4",
+  "object": "screwdriver",
+  "trial_file": "screwdriver_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 243,
+  "recorded": "tilt_fail",
+  "rendered": "tilt_fail",
+  "tilt_deg": 83.0
+ },
+ {
+  "video": "no_contact/no_contact__stemfie_beam_seed0_full_diffusion_rank060.mp4",
+  "object": "stemfie_beam",
+  "trial_file": "stemfie_beam_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 60,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "not_lifted/not_lifted__stemfie_beam_seed1_full_diffusion_rank300.mp4",
+  "object": "stemfie_beam",
+  "trial_file": "stemfie_beam_seed1_full_diffusion__all_5cb45ba.json",
+  "rank": 300,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 16.3
+ },
+ {
+  "video": "no_contact/no_contact__stemfie_nut_seed1_single_diffusion_rank014.mp4",
+  "object": "stemfie_nut",
+  "trial_file": "stemfie_nut_seed1_single_diffusion__all_5cb45ba.json",
+  "rank": 14,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "no_contact/no_contact__stemfie_screw_long_seed0_single_diffusion_rank054.mp4",
+  "object": "stemfie_screw_long",
+  "trial_file": "stemfie_screw_long_seed0_single_diffusion__all_5cb45ba.json",
+  "rank": 54,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "no_contact/no_contact__stemfie_screw_short_seed0_full_diffusion_rank012.mp4",
+  "object": "stemfie_screw_short",
+  "trial_file": "stemfie_screw_short_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 12,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "no_contact/no_contact__stemfie_washer_seed1_full_diffusion_rank101.mp4",
+  "object": "stemfie_washer",
+  "trial_file": "stemfie_washer_seed1_full_diffusion__all_5cb45ba.json",
+  "rank": 101,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "not_lifted/not_lifted__teapot_seed0_full_diffusion_rank001.mp4",
+  "object": "teapot",
+  "trial_file": "teapot_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 1,
+  "recorded": "not_lifted",
+  "rendered": "not_lifted",
+  "tilt_deg": 19.6
+ },
+ {
+  "video": "slipped/slipped__teapot_seed0_full_diffusion_rank002.mp4",
+  "object": "teapot",
+  "trial_file": "teapot_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 2,
+  "recorded": "slipped",
+  "rendered": "slipped",
+  "tilt_deg": 8.3
+ },
+ {
+  "video": "no_contact/no_contact__teapot_seed0_full_diffusion_rank029.mp4",
+  "object": "teapot",
+  "trial_file": "teapot_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 29,
+  "recorded": "no_contact",
+  "rendered": "no_contact",
+  "tilt_deg": null
+ },
+ {
+  "video": "tilt_fail/tilt_fail__teapot_seed0_full_diffusion_rank034.mp4",
+  "object": "teapot",
+  "trial_file": "teapot_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 34,
+  "recorded": "tilt_fail",
+  "rendered": "tilt_fail",
+  "tilt_deg": 37.4
+ },
+ {
+  "video": "shake_fail/shake_fail__teapot_seed0_full_diffusion_rank049.mp4",
+  "object": "teapot",
+  "trial_file": "teapot_seed0_full_diffusion__all_5cb45ba.json",
+  "rank": 49,
+  "recorded": "shake_fail",
+  "rendered": "shake_fail",
+  "tilt_deg": 30.3
+ }
+]

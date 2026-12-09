@@ -12,6 +12,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -63,6 +64,7 @@
 -0.654907468710032
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -85,6 +87,7 @@
 "n_success": 38,
 "n_shake": 31,
 "n_tilt_ok": 37,
+"n_strict": 31,
 "example": "",
 "example_pose": {
 "T": [
@@ -139,6 +142,7 @@
 -0.9268869695926677
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -159,8 +163,9 @@
 "n_sim": 0,
 "n_lift": 42,
 "n_success": 42,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 38,
+"n_tilt_ok": 42,
+"n_strict": 38,
 "example": "",
 "example_pose": null
 },
@@ -177,6 +182,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -197,7 +203,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -214,6 +221,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -235,6 +243,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -255,6 +264,7 @@
 "n_success": 6,
 "n_shake": 1,
 "n_tilt_ok": 6,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -307,6 +317,7 @@
 -0.3102226654849837
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -327,8 +338,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 5,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -343,8 +355,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -361,6 +374,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -377,6 +391,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -397,6 +412,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -417,6 +433,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -437,6 +454,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -457,6 +475,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -479,6 +498,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -498,7 +518,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -515,6 +536,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -536,6 +558,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -590,6 +613,7 @@
 -1.0
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -611,6 +635,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -630,6 +655,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -649,6 +675,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -670,6 +697,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -689,6 +717,7 @@
 "n_success": 14,
 "n_shake": 12,
 "n_tilt_ok": 13,
+"n_strict": 11,
 "example": "",
 "example_pose": {
 "T": [
@@ -740,6 +769,7 @@
 0.3277013803919603
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -760,8 +790,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 7,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -778,6 +809,7 @@
 "n_success": 48,
 "n_shake": 44,
 "n_tilt_ok": 48,
+"n_strict": 44,
 "example": "",
 "example_pose": {
 "T": [
@@ -832,6 +864,7 @@
 -0.11540639780957355
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -851,8 +884,9 @@
 "n_sim": 0,
 "n_lift": 65,
 "n_success": 65,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 63,
+"n_tilt_ok": 65,
+"n_strict": 63,
 "example": "",
 "example_pose": null
 },
@@ -868,7 +902,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -885,6 +920,7 @@
 "n_success": 27,
 "n_shake": 12,
 "n_tilt_ok": 27,
+"n_strict": 12,
 "example": "",
 "example_pose": {
 "T": [
@@ -936,6 +972,7 @@
 -0.12895889930869378
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -955,8 +992,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 6,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -973,6 +1011,7 @@
 "n_success": 19,
 "n_shake": 8,
 "n_tilt_ok": 19,
+"n_strict": 8,
 "example": "",
 "example_pose": {
 "T": [
@@ -1024,6 +1063,7 @@
 0.2872370521693453
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -1045,6 +1085,7 @@
 "n_success": 13,
 "n_shake": 13,
 "n_tilt_ok": 13,
+"n_strict": 13,
 "example": "",
 "example_pose": {
 "T": [
@@ -1099,6 +1140,7 @@
 0.24936900120462532
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -1116,8 +1158,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 7,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -1134,6 +1177,7 @@
 "n_success": 37,
 "n_shake": 30,
 "n_tilt_ok": 37,
+"n_strict": 30,
 "example": "",
 "example_pose": {
 "T": [
@@ -1186,6 +1230,7 @@
 0.22531272211001302
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -1205,8 +1250,9 @@
 "n_sim": 0,
 "n_lift": 18,
 "n_success": 18,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 15,
+"n_tilt_ok": 18,
+"n_strict": 15,
 "example": "",
 "example_pose": null
 },
@@ -1222,7 +1268,8 @@
 "n_lift": 4,
 "n_success": 4,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 3,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1237,8 +1284,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -1253,8 +1301,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1270,7 +1319,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1285,8 +1335,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 8,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -1301,8 +1352,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1317,8 +1369,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -1333,8 +1386,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1350,7 +1404,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1365,8 +1420,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1383,6 +1439,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -1434,6 +1491,7 @@
 -0.6785840687025044
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -1454,8 +1512,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -1472,6 +1531,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -1526,6 +1586,7 @@
 0.4583579114106081
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "below"
 },
 "outcomes": {
@@ -1546,8 +1607,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -1563,7 +1625,8 @@
 "n_lift": 2,
 "n_success": 2,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -1580,6 +1643,7 @@
 "n_success": 8,
 "n_shake": 1,
 "n_tilt_ok": 8,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -1631,6 +1695,7 @@
 0.3189563427352055
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -1651,8 +1716,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 4,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -1669,6 +1735,7 @@
 "n_success": 6,
 "n_shake": 3,
 "n_tilt_ok": 6,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -1720,6 +1787,7 @@
 0.5567442213821889
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "below"
 },
 "outcomes": {
@@ -1740,8 +1808,9 @@
 "n_sim": 0,
 "n_lift": 10,
 "n_success": 10,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 10,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -1758,6 +1827,7 @@
 "n_success": 9,
 "n_shake": 8,
 "n_tilt_ok": 9,
+"n_strict": 8,
 "example": "",
 "example_pose": {
 "T": [
@@ -1812,6 +1882,7 @@
 -0.10095094142868756
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -1832,8 +1903,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -1850,6 +1922,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -1902,6 +1975,7 @@
 0.10459361687685372
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -1922,8 +1996,9 @@
 "n_sim": 0,
 "n_lift": 21,
 "n_success": 21,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 21,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -1938,8 +2013,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -1954,8 +2030,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -1972,6 +2049,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -1994,6 +2072,7 @@
 "n_success": 7,
 "n_shake": 4,
 "n_tilt_ok": 7,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -2048,6 +2127,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -2070,6 +2150,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -2091,6 +2172,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -2112,26 +2194,27 @@
 "n_success": 4,
 "n_shake": 4,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
 [
--0.02024,
-0.40993,
-0.91189,
--0.13065
+-0.94857,
+0.17998,
+0.26043,
+-0.01036
 ],
 [
-0.96712,
--0.22323,
-0.12182,
--0.02848
+0.2706,
+0.03405,
+0.96209,
+-0.14482
 ],
 [
-0.2535,
-0.88438,
--0.39193,
-0.24077
+0.16429,
+0.98308,
+-0.081,
+0.1925
 ],
 [
 0.0,
@@ -2141,16 +2224,16 @@
 ]
 ],
 "open_cfg": {
-"thumb_cmc_roll": 0.5190913627966617,
-"thumb_cmc_yaw": 0.40749178263788166,
-"thumb_cmc_pitch": 0.07116390072047032,
+"thumb_cmc_roll": 0.11107465052953303,
+"thumb_cmc_yaw": 0.6735501277180247,
+"thumb_cmc_pitch": 0.14291162969853646,
 "index_mcp_roll": 0.0,
-"index_mcp_pitch": 0.264077679566775,
-"middle_mcp_pitch": 0.264077679566775,
+"index_mcp_pitch": 0.4423339802559435,
+"middle_mcp_pitch": 0.4423339802559435,
 "ring_mcp_roll": 0.0,
-"ring_mcp_pitch": 0.264077679566775,
+"ring_mcp_pitch": 0.4423339802559435,
 "pinky_mcp_roll": 0.0,
-"pinky_mcp_pitch": 0.264077679566775
+"pinky_mcp_pitch": 0.4423339802559435
 },
 "flex": [
 "thumb_cmc_pitch",
@@ -2161,11 +2244,12 @@
 ],
 "hook": false,
 "approach": [
-0.911893546210616,
-0.12182086118137807,
--0.39193090993241997
+0.26043008070301726,
+0.9620890524188964,
+-0.08099893999757056
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -2187,6 +2271,7 @@
 "n_success": 5,
 "n_shake": 0,
 "n_tilt_ok": 5,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -2239,6 +2324,7 @@
 -0.3764862894498598
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -2260,6 +2346,7 @@
 "n_success": 5,
 "n_shake": 3,
 "n_tilt_ok": 5,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -2311,6 +2398,7 @@
 -0.46876381637007725
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -2331,8 +2419,9 @@
 "n_sim": 0,
 "n_lift": 13,
 "n_success": 13,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 10,
+"n_tilt_ok": 13,
+"n_strict": 10,
 "example": "",
 "example_pose": null
 },
@@ -2349,6 +2438,7 @@
 "n_success": 21,
 "n_shake": 19,
 "n_tilt_ok": 21,
+"n_strict": 19,
 "example": "",
 "example_pose": {
 "T": [
@@ -2403,6 +2493,7 @@
 -0.7996883758199379
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -2423,8 +2514,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -2440,7 +2532,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -2457,6 +2550,7 @@
 "n_success": 22,
 "n_shake": 12,
 "n_tilt_ok": 22,
+"n_strict": 12,
 "example": "",
 "example_pose": {
 "T": [
@@ -2508,6 +2602,7 @@
 -0.6338522065893581
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -2528,8 +2623,9 @@
 "n_sim": 0,
 "n_lift": 8,
 "n_success": 8,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 8,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -2546,6 +2642,7 @@
 "n_success": 27,
 "n_shake": 12,
 "n_tilt_ok": 26,
+"n_strict": 11,
 "example": "",
 "example_pose": {
 "T": [
@@ -2597,6 +2694,7 @@
 -0.8913108316760073
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -2617,8 +2715,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -2635,6 +2734,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -2655,6 +2755,7 @@
 "n_success": 36,
 "n_shake": 36,
 "n_tilt_ok": 36,
+"n_strict": 36,
 "example": "",
 "example_pose": {
 "T": [
@@ -2707,6 +2808,7 @@
 -0.27239596831248575
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -2727,8 +2829,9 @@
 "n_sim": 0,
 "n_lift": 27,
 "n_success": 27,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 24,
+"n_tilt_ok": 27,
+"n_strict": 24,
 "example": "",
 "example_pose": null
 },
@@ -2743,8 +2846,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 5,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -2759,8 +2863,9 @@
 "n_sim": 0,
 "n_lift": 39,
 "n_success": 39,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 39,
+"n_tilt_ok": 39,
+"n_strict": 39,
 "example": "",
 "example_pose": null
 },
@@ -2775,8 +2880,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -2791,8 +2897,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -2807,8 +2914,9 @@
 "n_sim": 0,
 "n_lift": 14,
 "n_success": 14,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 14,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -2825,6 +2933,7 @@
 "n_success": 4,
 "n_shake": 3,
 "n_tilt_ok": 4,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -2876,6 +2985,7 @@
 -0.24704643304637905
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -2898,6 +3008,7 @@
 "n_success": 25,
 "n_shake": 24,
 "n_tilt_ok": 25,
+"n_strict": 24,
 "example": "",
 "example_pose": {
 "T": [
@@ -2952,6 +3063,7 @@
 -0.9824738367120798
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -2974,6 +3086,7 @@
 "n_success": 17,
 "n_shake": 14,
 "n_tilt_ok": 17,
+"n_strict": 14,
 "example": "",
 "example_pose": {
 "T": [
@@ -3025,6 +3138,7 @@
 -0.9724152534293814
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -3047,6 +3161,7 @@
 "n_success": 29,
 "n_shake": 25,
 "n_tilt_ok": 29,
+"n_strict": 25,
 "example": "",
 "example_pose": {
 "T": [
@@ -3098,6 +3213,7 @@
 -0.8074940915148666
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -3120,6 +3236,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -3174,6 +3291,7 @@
 -0.4856904911265244
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3195,6 +3313,7 @@
 "n_success": 25,
 "n_shake": 23,
 "n_tilt_ok": 25,
+"n_strict": 23,
 "example": "",
 "example_pose": {
 "T": [
@@ -3247,6 +3366,7 @@
 -0.15963034836481996
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3269,6 +3389,7 @@
 "n_success": 8,
 "n_shake": 6,
 "n_tilt_ok": 7,
+"n_strict": 5,
 "example": "",
 "example_pose": {
 "T": [
@@ -3320,6 +3441,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3340,8 +3462,9 @@
 "n_sim": 0,
 "n_lift": 15,
 "n_success": 15,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 14,
+"n_strict": 13,
 "example": "",
 "example_pose": null
 },
@@ -3358,6 +3481,7 @@
 "n_success": 28,
 "n_shake": 27,
 "n_tilt_ok": 28,
+"n_strict": 27,
 "example": "",
 "example_pose": {
 "T": [
@@ -3412,6 +3536,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3432,8 +3557,9 @@
 "n_sim": 0,
 "n_lift": 34,
 "n_success": 34,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 33,
+"n_tilt_ok": 33,
+"n_strict": 32,
 "example": "",
 "example_pose": null
 },
@@ -3450,6 +3576,7 @@
 "n_success": 41,
 "n_shake": 40,
 "n_tilt_ok": 41,
+"n_strict": 40,
 "example": "",
 "example_pose": {
 "T": [
@@ -3501,6 +3628,7 @@
 -0.8549215394944938
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -3521,8 +3649,9 @@
 "n_sim": 0,
 "n_lift": 20,
 "n_success": 20,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 17,
+"n_tilt_ok": 20,
+"n_strict": 17,
 "example": "",
 "example_pose": null
 },
@@ -3539,6 +3668,7 @@
 "n_success": 50,
 "n_shake": 48,
 "n_tilt_ok": 49,
+"n_strict": 47,
 "example": "",
 "example_pose": {
 "T": [
@@ -3590,6 +3720,7 @@
 -0.3064097669458481
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3609,8 +3740,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 9,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -3627,6 +3759,7 @@
 "n_success": 28,
 "n_shake": 26,
 "n_tilt_ok": 28,
+"n_strict": 26,
 "example": "",
 "example_pose": {
 "T": [
@@ -3681,6 +3814,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3700,8 +3834,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -3718,6 +3853,7 @@
 "n_success": 36,
 "n_shake": 34,
 "n_tilt_ok": 36,
+"n_strict": 34,
 "example": "",
 "example_pose": {
 "T": [
@@ -3770,6 +3906,7 @@
 0.045990256169991035
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3788,8 +3925,9 @@
 "n_sim": 0,
 "n_lift": 29,
 "n_success": 29,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 29,
+"n_tilt_ok": 29,
+"n_strict": 29,
 "example": "",
 "example_pose": null
 },
@@ -3804,8 +3942,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -3820,8 +3959,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -3836,8 +3976,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 4,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -3852,8 +3993,9 @@
 "n_sim": 0,
 "n_lift": 18,
 "n_success": 18,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 12,
+"n_tilt_ok": 18,
+"n_strict": 12,
 "example": "",
 "example_pose": null
 },
@@ -3870,6 +4012,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -3890,8 +4033,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 3,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -3908,6 +4052,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -3962,6 +4107,7 @@
 0.03944527335783964
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -3982,8 +4128,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -4000,6 +4147,7 @@
 "n_success": 16,
 "n_shake": 6,
 "n_tilt_ok": 16,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -4051,6 +4199,7 @@
 -0.8268283328175116
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -4071,8 +4220,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 7,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -4089,6 +4239,7 @@
 "n_success": 19,
 "n_shake": 9,
 "n_tilt_ok": 19,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -4140,6 +4291,7 @@
 -0.8900455436789457
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -4160,8 +4312,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 6,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -4178,6 +4331,7 @@
 "n_success": 9,
 "n_shake": 9,
 "n_tilt_ok": 9,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -4232,6 +4386,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -4254,6 +4409,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -4306,6 +4462,7 @@
 -0.876787134445616
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -4327,7 +4484,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -4344,6 +4502,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -4361,6 +4520,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -4378,6 +4538,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -4395,6 +4556,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -4412,6 +4574,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -4429,6 +4592,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -4446,6 +4610,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -4497,6 +4662,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -4519,6 +4685,7 @@
 "n_success": 7,
 "n_shake": 6,
 "n_tilt_ok": 7,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -4573,6 +4740,7 @@
 -0.5504606230686306
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -4593,8 +4761,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -4611,26 +4780,27 @@
 "n_success": 5,
 "n_shake": 4,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
 [
-0.43056,
--0.41669,
--0.80062,
-0.16004
+0.40717,
+0.63826,
+0.65333,
+-0.16036
 ],
 [
--0.58111,
--0.80671,
-0.10734,
--0.03369
+0.89252,
+-0.12612,
+-0.43302,
+0.04081
 ],
 [
--0.6906,
-0.41903,
--0.58948,
-0.14333
+-0.19398,
+0.75942,
+-0.62101,
+0.13687
 ],
 [
 0.0,
@@ -4640,16 +4810,16 @@
 ]
 ],
 "open_cfg": {
-"thumb_cmc_roll": 0.4444504367916676,
-"thumb_cmc_yaw": 0.28077038185468667,
-"thumb_cmc_pitch": 0.1500414611207027,
+"thumb_cmc_roll": 0.6772857641191109,
+"thumb_cmc_yaw": 0.11448853168183776,
+"thumb_cmc_pitch": 0.06555447752718427,
 "index_mcp_roll": 0.0,
-"index_mcp_pitch": 0.5383552239367756,
+"index_mcp_pitch": 0.4802921425646807,
 "middle_mcp_pitch": 1.3,
 "ring_mcp_roll": 0.0,
 "ring_mcp_pitch": 0.0,
 "pinky_mcp_roll": 0.0,
-"pinky_mcp_pitch": 1.3
+"pinky_mcp_pitch": 0.0
 },
 "flex": [
 "thumb_cmc_pitch",
@@ -4657,11 +4827,12 @@
 ],
 "hook": false,
 "approach": [
--0.8006157221250539,
-0.10734438074954859,
--0.5894842232050612
+0.6533327327249354,
+-0.4330201825978384,
+-0.6210071350742298
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -4684,6 +4855,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -4705,7 +4877,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -4722,6 +4895,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -4776,6 +4950,7 @@
 -0.3109478546710861
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -4796,6 +4971,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -4847,6 +5023,7 @@
 -0.19754938737515682
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -4867,8 +5044,9 @@
 "n_sim": 0,
 "n_lift": 25,
 "n_success": 25,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 22,
+"n_tilt_ok": 25,
+"n_strict": 22,
 "example": "",
 "example_pose": null
 },
@@ -4885,6 +5063,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -4906,7 +5085,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -4921,8 +5101,9 @@
 "n_sim": 0,
 "n_lift": 18,
 "n_success": 18,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 18,
+"n_tilt_ok": 18,
+"n_strict": 18,
 "example": "",
 "example_pose": null
 },
@@ -4937,8 +5118,9 @@
 "n_sim": 0,
 "n_lift": 21,
 "n_success": 21,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 15,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -4953,8 +5135,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
+"n_shake": 3,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -4969,8 +5152,9 @@
 "n_sim": 0,
 "n_lift": 68,
 "n_success": 68,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 60,
+"n_tilt_ok": 68,
+"n_strict": 60,
 "example": "",
 "example_pose": null
 },
@@ -4986,7 +5170,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -5003,6 +5188,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5023,8 +5209,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -5041,6 +5228,7 @@
 "n_success": 29,
 "n_shake": 28,
 "n_tilt_ok": 29,
+"n_strict": 28,
 "example": "",
 "example_pose": {
 "T": [
@@ -5095,6 +5283,7 @@
 -0.9353007348240453
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -5115,8 +5304,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -5133,6 +5323,7 @@
 "n_success": 13,
 "n_shake": 12,
 "n_tilt_ok": 10,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -5184,6 +5375,7 @@
 -0.8953308989778408
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -5204,8 +5396,9 @@
 "n_sim": 0,
 "n_lift": 18,
 "n_success": 18,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 17,
+"n_tilt_ok": 9,
+"n_strict": 9,
 "example": "",
 "example_pose": null
 },
@@ -5222,6 +5415,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -5273,6 +5467,7 @@
 -0.538781544104802
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -5293,8 +5488,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
+"n_shake": 2,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -5311,6 +5507,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5330,6 +5527,7 @@
 "n_success": 25,
 "n_shake": 25,
 "n_tilt_ok": 24,
+"n_strict": 24,
 "example": "",
 "example_pose": {
 "T": [
@@ -5381,6 +5579,7 @@
 -0.7633164143239758
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -5401,8 +5600,9 @@
 "n_sim": 0,
 "n_lift": 42,
 "n_success": 42,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 39,
+"n_tilt_ok": 41,
+"n_strict": 38,
 "example": "",
 "example_pose": null
 },
@@ -5419,6 +5619,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5439,8 +5640,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -5457,6 +5659,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5477,6 +5680,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5496,6 +5700,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5515,6 +5720,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5534,6 +5740,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -5551,6 +5758,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5570,6 +5778,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5590,6 +5799,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5609,6 +5819,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5629,6 +5840,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5649,6 +5861,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -5666,6 +5879,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -5718,6 +5932,7 @@
 -0.8826252085348715
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -5738,6 +5953,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5755,8 +5971,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -5773,6 +5990,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5795,6 +6013,7 @@
 "n_success": 42,
 "n_shake": 40,
 "n_tilt_ok": 42,
+"n_strict": 40,
 "example": "",
 "example_pose": {
 "T": [
@@ -5849,6 +6068,7 @@
 -0.9192197371348796
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -5867,8 +6087,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 11,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -5885,6 +6106,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5905,6 +6127,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5926,6 +6149,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -5945,6 +6169,7 @@
 "n_success": 55,
 "n_shake": 54,
 "n_tilt_ok": 55,
+"n_strict": 54,
 "example": "",
 "example_pose": {
 "T": [
@@ -5996,6 +6221,7 @@
 -0.9521303144227334
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -6016,8 +6242,9 @@
 "n_sim": 0,
 "n_lift": 226,
 "n_success": 226,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 214,
+"n_tilt_ok": 226,
+"n_strict": 214,
 "example": "",
 "example_pose": null
 },
@@ -6034,6 +6261,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -6052,8 +6280,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6070,6 +6299,7 @@
 "n_success": 3,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -6121,6 +6351,7 @@
 0.11489408437295315
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -6140,8 +6371,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6158,6 +6390,7 @@
 "n_success": 36,
 "n_shake": 35,
 "n_tilt_ok": 36,
+"n_strict": 35,
 "example": "",
 "example_pose": {
 "T": [
@@ -6212,6 +6445,7 @@
 -0.8533961375329024
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -6232,8 +6466,9 @@
 "n_sim": 0,
 "n_lift": 18,
 "n_success": 18,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 18,
+"n_tilt_ok": 18,
+"n_strict": 18,
 "example": "",
 "example_pose": null
 },
@@ -6248,8 +6483,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 11,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -6266,6 +6502,7 @@
 "n_success": 8,
 "n_shake": 7,
 "n_tilt_ok": 8,
+"n_strict": 7,
 "example": "",
 "example_pose": {
 "T": [
@@ -6317,6 +6554,7 @@
 -0.11438729736645895
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -6337,8 +6575,9 @@
 "n_sim": 0,
 "n_lift": 20,
 "n_success": 20,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 17,
+"n_tilt_ok": 16,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -6355,6 +6594,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -6377,6 +6617,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -6397,6 +6638,7 @@
 "n_success": 25,
 "n_shake": 13,
 "n_tilt_ok": 25,
+"n_strict": 13,
 "example": "",
 "example_pose": {
 "T": [
@@ -6448,6 +6690,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -6468,8 +6711,9 @@
 "n_sim": 0,
 "n_lift": 60,
 "n_success": 60,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 41,
+"n_tilt_ok": 58,
+"n_strict": 40,
 "example": "",
 "example_pose": null
 },
@@ -6484,8 +6728,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6502,6 +6747,7 @@
 "n_success": 4,
 "n_shake": 4,
 "n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -6554,6 +6800,7 @@
 -0.4202423215433624
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -6573,8 +6820,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -6589,8 +6837,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -6605,8 +6854,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -6622,7 +6872,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -6637,8 +6888,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -6653,8 +6905,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6669,8 +6922,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6685,8 +6939,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -6702,7 +6957,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -6717,8 +6973,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -6733,8 +6990,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -6749,8 +7007,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -6765,8 +7024,9 @@
 "n_sim": 0,
 "n_lift": 40,
 "n_success": 40,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 40,
+"n_tilt_ok": 40,
+"n_strict": 40,
 "example": "",
 "example_pose": null
 },
@@ -6781,8 +7041,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 10,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -6797,8 +7058,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6813,8 +7075,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -6829,8 +7092,9 @@
 "n_sim": 0,
 "n_lift": 85,
 "n_success": 85,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 69,
+"n_tilt_ok": 85,
+"n_strict": 69,
 "example": "",
 "example_pose": null
 },
@@ -6845,8 +7109,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -6861,8 +7126,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 6,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -6879,6 +7145,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -6898,6 +7165,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -6917,6 +7185,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -6938,6 +7207,7 @@
 "n_success": 5,
 "n_shake": 4,
 "n_tilt_ok": 5,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -6992,6 +7262,7 @@
 -0.9163368683990302
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -7014,6 +7285,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -7065,6 +7337,7 @@
 -0.9955917160706955
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "top"
 },
 "outcomes": {
@@ -7085,8 +7358,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -7103,6 +7377,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -7154,6 +7429,7 @@
 -0.6722259468649454
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -7176,6 +7452,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -7193,6 +7470,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -7215,6 +7493,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -7237,6 +7516,7 @@
 "n_success": 4,
 "n_shake": 2,
 "n_tilt_ok": 4,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -7289,6 +7569,7 @@
 -0.23235321673308268
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -7308,8 +7589,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -7326,6 +7608,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -7347,7 +7630,8 @@
 "n_lift": 2,
 "n_success": 2,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -7364,6 +7648,7 @@
 "n_success": 17,
 "n_shake": 16,
 "n_tilt_ok": 16,
+"n_strict": 15,
 "example": "",
 "example_pose": {
 "T": [
@@ -7418,6 +7703,7 @@
 -0.932864945251912
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -7438,8 +7724,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -7456,6 +7743,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -7507,6 +7795,7 @@
 -0.7592017107812421
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -7527,8 +7816,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -7545,6 +7835,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -7596,6 +7887,7 @@
 -0.8250636803668568
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "top"
 },
 "outcomes": {
@@ -7617,6 +7909,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -7638,6 +7931,7 @@
 "n_success": 8,
 "n_shake": 6,
 "n_tilt_ok": 8,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -7690,6 +7984,7 @@
 -0.8414812259134934
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -7710,8 +8005,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -7728,6 +8024,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -7780,6 +8077,7 @@
 -0.6874966063139845
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -7802,6 +8100,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -7823,6 +8122,7 @@
 "n_success": 46,
 "n_shake": 45,
 "n_tilt_ok": 46,
+"n_strict": 45,
 "example": "",
 "example_pose": {
 "T": [
@@ -7877,6 +8177,7 @@
 -0.7831947891700056
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -7896,8 +8197,9 @@
 "n_sim": 0,
 "n_lift": 61,
 "n_success": 61,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 61,
+"n_tilt_ok": 61,
+"n_strict": 61,
 "example": "",
 "example_pose": null
 },
@@ -7914,6 +8216,7 @@
 "n_success": 14,
 "n_shake": 10,
 "n_tilt_ok": 13,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -7965,6 +8268,7 @@
 -0.9935816976384442
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -7984,8 +8288,9 @@
 "n_sim": 0,
 "n_lift": 19,
 "n_success": 19,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 18,
+"n_tilt_ok": 17,
+"n_strict": 16,
 "example": "",
 "example_pose": null
 },
@@ -8002,6 +8307,7 @@
 "n_success": 4,
 "n_shake": 2,
 "n_tilt_ok": 4,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -8053,6 +8359,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -8074,6 +8381,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -8095,6 +8403,7 @@
 "n_success": 41,
 "n_shake": 37,
 "n_tilt_ok": 41,
+"n_strict": 37,
 "example": "",
 "example_pose": {
 "T": [
@@ -8146,6 +8455,7 @@
 -0.47655491178973003
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -8165,8 +8475,9 @@
 "n_sim": 0,
 "n_lift": 99,
 "n_success": 99,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 96,
+"n_tilt_ok": 99,
+"n_strict": 96,
 "example": "",
 "example_pose": null
 },
@@ -8181,8 +8492,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -8199,6 +8511,7 @@
 "n_success": 8,
 "n_shake": 8,
 "n_tilt_ok": 7,
+"n_strict": 7,
 "example": "",
 "example_pose": {
 "T": [
@@ -8251,6 +8564,7 @@
 -0.7200360409532375
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -8270,8 +8584,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -8286,8 +8601,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -8302,8 +8618,9 @@
 "n_sim": 0,
 "n_lift": 10,
 "n_success": 10,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 9,
+"n_tilt_ok": 10,
+"n_strict": 9,
 "example": "",
 "example_pose": null
 },
@@ -8318,8 +8635,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -8334,8 +8652,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -8350,8 +8669,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -8366,8 +8686,9 @@
 "n_sim": 0,
 "n_lift": 8,
 "n_success": 8,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 8,
+"n_strict": 8,
 "example": "",
 "example_pose": null
 },
@@ -8382,8 +8703,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -8398,8 +8720,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -8414,8 +8737,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -8430,8 +8754,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -8446,8 +8771,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -8463,7 +8789,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -8478,8 +8805,9 @@
 "n_sim": 0,
 "n_lift": 14,
 "n_success": 14,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 14,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -8494,8 +8822,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 7,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -8510,8 +8839,9 @@
 "n_sim": 0,
 "n_lift": 68,
 "n_success": 68,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 47,
+"n_tilt_ok": 68,
+"n_strict": 47,
 "example": "",
 "example_pose": null
 },
@@ -8526,8 +8856,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -8543,7 +8874,8 @@
 "n_lift": 2,
 "n_success": 2,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -8558,8 +8890,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -8576,6 +8909,7 @@
 "n_success": 4,
 "n_shake": 3,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -8624,6 +8958,7 @@
 -0.07059844294949358
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -8643,8 +8978,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -8661,6 +8997,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -8679,8 +9016,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 9,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -8695,8 +9033,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -8713,6 +9052,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -8764,6 +9104,7 @@
 -0.9259100815691834
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "top"
 },
 "outcomes": {
@@ -8784,8 +9125,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
+"n_shake": 5,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -8802,6 +9144,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -8856,6 +9199,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -8876,8 +9220,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
+"n_shake": 4,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -8892,8 +9237,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -8910,6 +9256,7 @@
 "n_success": 6,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -8961,6 +9308,7 @@
 -0.9430971529314368
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -8980,8 +9328,9 @@
 "n_sim": 0,
 "n_lift": 19,
 "n_success": 19,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 15,
+"n_tilt_ok": 11,
+"n_strict": 9,
 "example": "",
 "example_pose": null
 },
@@ -8998,6 +9347,7 @@
 "n_success": 7,
 "n_shake": 3,
 "n_tilt_ok": 5,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -9049,6 +9399,7 @@
 -0.922575256362349
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -9069,8 +9420,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -9087,6 +9439,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -9107,8 +9460,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -9125,6 +9479,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -9176,6 +9531,7 @@
 -0.1272733937250916
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -9196,8 +9552,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 9,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -9214,6 +9571,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -9234,8 +9592,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
+"n_shake": 2,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -9252,26 +9611,27 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
 [
-0.21368,
--0.61379,
--0.76,
-0.19608
+-0.29433,
+0.7746,
+0.55979,
+-0.04763
 ],
 [
--0.83145,
--0.52269,
-0.18836,
--0.02252
+0.80148,
+0.51911,
+-0.29691,
+0.03866
 ],
 [
--0.51286,
-0.59166,
--0.62203,
-0.12957
+-0.52058,
+0.36127,
+-0.77362,
+0.17749
 ],
 [
 0.0,
@@ -9281,16 +9641,16 @@
 ]
 ],
 "open_cfg": {
-"thumb_cmc_roll": 0.5505578661551663,
-"thumb_cmc_yaw": 0.3039425575628804,
-"thumb_cmc_pitch": 0.12733002775687516,
+"thumb_cmc_roll": 0.7216351635179735,
+"thumb_cmc_yaw": 0.0009729202908068802,
+"thumb_cmc_pitch": 0.05535686188427215,
 "index_mcp_roll": 0.0,
-"index_mcp_pitch": 0.5292627842384571,
-"middle_mcp_pitch": 0.5292627842384571,
+"index_mcp_pitch": 0.46750604084155467,
+"middle_mcp_pitch": 0.46750604084155467,
 "ring_mcp_roll": 0.0,
-"ring_mcp_pitch": 1.3,
+"ring_mcp_pitch": 0.0,
 "pinky_mcp_roll": 0.0,
-"pinky_mcp_pitch": 1.3
+"pinky_mcp_pitch": 0.0
 },
 "flex": [
 "thumb_cmc_pitch",
@@ -9299,11 +9659,12 @@
 ],
 "hook": false,
 "approach": [
--0.7599998098949587,
-0.18836132346360945,
--0.6220291800089962
+0.5597867202126419,
+-0.2969104922566008,
+-0.7736168221164251
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -9324,8 +9685,9 @@
 "n_sim": 0,
 "n_lift": 27,
 "n_success": 27,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 26,
+"n_tilt_ok": 21,
+"n_strict": 20,
 "example": "",
 "example_pose": null
 },
@@ -9340,8 +9702,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -9357,7 +9720,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -9372,8 +9736,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -9388,8 +9753,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -9406,6 +9772,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -9428,6 +9795,7 @@
 "n_success": 12,
 "n_shake": 12,
 "n_tilt_ok": 12,
+"n_strict": 12,
 "example": "",
 "example_pose": {
 "T": [
@@ -9482,6 +9850,7 @@
 -0.9511864214009556
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -9503,7 +9872,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -9520,6 +9890,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -9571,6 +9942,7 @@
 -0.21082306430880407
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -9592,6 +9964,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -9612,8 +9985,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -9630,6 +10004,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -9684,6 +10059,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -9705,6 +10081,7 @@
 "n_success": 16,
 "n_shake": 8,
 "n_tilt_ok": 16,
+"n_strict": 8,
 "example": "",
 "example_pose": {
 "T": [
@@ -9757,6 +10134,7 @@
 0.11895854699357002
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -9777,8 +10155,9 @@
 "n_sim": 0,
 "n_lift": 22,
 "n_success": 22,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 22,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -9795,6 +10174,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -9847,6 +10227,7 @@
 -0.5110993978538716
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -9869,6 +10250,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -9920,6 +10302,7 @@
 -0.3675640064540982
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -9940,6 +10323,7 @@
 "n_success": 37,
 "n_shake": 36,
 "n_tilt_ok": 37,
+"n_strict": 36,
 "example": "",
 "example_pose": {
 "T": [
@@ -9994,6 +10378,7 @@
 -0.9819228133736247
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -10014,8 +10399,9 @@
 "n_sim": 0,
 "n_lift": 73,
 "n_success": 73,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 72,
+"n_tilt_ok": 73,
+"n_strict": 72,
 "example": "",
 "example_pose": null
 },
@@ -10032,6 +10418,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -10083,6 +10470,7 @@
 -0.9620325902408584
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -10103,8 +10491,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -10121,6 +10510,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -10139,8 +10529,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -10157,6 +10548,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -10211,6 +10603,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -10231,6 +10624,7 @@
 "n_success": 42,
 "n_shake": 37,
 "n_tilt_ok": 42,
+"n_strict": 37,
 "example": "",
 "example_pose": {
 "T": [
@@ -10282,6 +10676,7 @@
 -0.49083700910951605
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -10302,8 +10697,9 @@
 "n_sim": 0,
 "n_lift": 369,
 "n_success": 369,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 326,
+"n_tilt_ok": 369,
+"n_strict": 326,
 "example": "",
 "example_pose": null
 },
@@ -10318,8 +10714,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -10336,6 +10733,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -10388,6 +10786,7 @@
 -0.9057092210637637
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -10408,8 +10807,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -10424,8 +10824,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -10440,8 +10841,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -10456,8 +10858,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 10,
+"n_tilt_ok": 12,
+"n_strict": 10,
 "example": "",
 "example_pose": null
 },
@@ -10472,8 +10875,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -10488,8 +10892,9 @@
 "n_sim": 0,
 "n_lift": 8,
 "n_success": 8,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 8,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -10504,8 +10909,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -10520,8 +10926,9 @@
 "n_sim": 0,
 "n_lift": 8,
 "n_success": 8,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 8,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -10536,8 +10943,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -10552,8 +10960,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 12,
+"n_tilt_ok": 12,
+"n_strict": 12,
 "example": "",
 "example_pose": null
 },
@@ -10568,8 +10977,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -10584,8 +10994,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 7,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -10600,8 +11011,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -10618,6 +11030,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -10639,6 +11052,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -10659,6 +11073,7 @@
 "n_success": 3,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -10675,6 +11090,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -10694,8 +11110,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -10712,6 +11129,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -10766,6 +11184,7 @@
 -0.9834453247039364
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -10786,8 +11205,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -10802,8 +11222,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -10820,6 +11241,7 @@
 "n_success": 3,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -10871,6 +11293,7 @@
 -0.31261520950250765
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -10890,8 +11313,9 @@
 "n_sim": 0,
 "n_lift": 13,
 "n_success": 13,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 10,
+"n_strict": 9,
 "example": "",
 "example_pose": null
 },
@@ -10908,6 +11332,7 @@
 "n_success": 4,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -10959,6 +11384,7 @@
 -0.8573284576160017
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -10979,8 +11405,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -10997,6 +11424,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -11051,6 +11479,7 @@
 -0.9732099976397465
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -11073,6 +11502,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -11125,6 +11555,7 @@
 -0.9329300266405662
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -11145,8 +11576,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 9,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -11163,6 +11595,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -11184,7 +11617,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -11201,26 +11635,27 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
 [
-0.56883,
--0.81354,
--0.12075,
-0.09081
+-0.12528,
+0.99183,
+-0.02417,
+0.05765
 ],
 [
--0.81966,
--0.57284,
--0.00184,
-0.01598
+0.86898,
+0.09795,
+-0.48505,
+0.09128
 ],
 [
--0.06767,
-0.10002,
--0.99268,
-0.19275
+-0.47872,
+-0.08178,
+-0.87415,
+0.18402
 ],
 [
 0.0,
@@ -11230,16 +11665,16 @@
 ]
 ],
 "open_cfg": {
-"thumb_cmc_roll": 0.6268489624788952,
-"thumb_cmc_yaw": 0.07088599037502345,
-"thumb_cmc_pitch": 0.09979264330335569,
+"thumb_cmc_roll": 0.7285164897828461,
+"thumb_cmc_yaw": 0.0410354256507776,
+"thumb_cmc_pitch": 0.0898044728881773,
 "index_mcp_roll": 0.0,
-"index_mcp_pitch": 0.4724561079468307,
-"middle_mcp_pitch": 0.4724561079468307,
+"index_mcp_pitch": 0.4743624956735323,
+"middle_mcp_pitch": 0.4743624956735323,
 "ring_mcp_roll": 0.0,
 "ring_mcp_pitch": 0.0,
 "pinky_mcp_roll": 0.0,
-"pinky_mcp_pitch": 1.3
+"pinky_mcp_pitch": 0.0
 },
 "flex": [
 "thumb_cmc_pitch",
@@ -11248,11 +11683,12 @@
 ],
 "hook": false,
 "approach": [
--0.12074971880012626,
--0.0018405615805590907,
--0.9926812770183382
+0.0,
+0.0,
+-1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -11273,8 +11709,9 @@
 "n_sim": 0,
 "n_lift": 31,
 "n_success": 31,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 27,
+"n_tilt_ok": 29,
+"n_strict": 26,
 "example": "",
 "example_pose": null
 },
@@ -11289,8 +11726,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -11307,6 +11745,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -11327,6 +11766,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -11346,6 +11786,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -11367,6 +11808,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -11388,6 +11830,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -11405,6 +11848,7 @@
 "n_success": 6,
 "n_shake": 6,
 "n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -11456,6 +11900,7 @@
 -0.2384780322757436
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -11476,6 +11921,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -11528,6 +11974,7 @@
 -0.6389603259698664
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -11548,6 +11995,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -11599,6 +12047,7 @@
 -0.4624046221072002
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -11619,7 +12068,8 @@
 "n_lift": 2,
 "n_success": 2,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -11636,6 +12086,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -11656,8 +12107,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -11674,6 +12126,7 @@
 "n_success": 12,
 "n_shake": 11,
 "n_tilt_ok": 12,
+"n_strict": 11,
 "example": "",
 "example_pose": {
 "T": [
@@ -11725,6 +12178,7 @@
 -0.4681848467737805
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -11745,8 +12199,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 6,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -11763,6 +12218,7 @@
 "n_success": 14,
 "n_shake": 13,
 "n_tilt_ok": 13,
+"n_strict": 12,
 "example": "",
 "example_pose": {
 "T": [
@@ -11814,6 +12270,7 @@
 -0.7352354558358466
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -11834,8 +12291,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -11852,6 +12310,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -11869,6 +12328,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -11921,6 +12381,7 @@
 -0.6083334154885278
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -11941,8 +12402,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -11957,8 +12419,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 9,
+"n_strict": 8,
 "example": "",
 "example_pose": null
 },
@@ -11973,8 +12436,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 12,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -11989,8 +12453,9 @@
 "n_sim": 0,
 "n_lift": 16,
 "n_success": 16,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 16,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -12005,8 +12470,9 @@
 "n_sim": 0,
 "n_lift": 32,
 "n_success": 32,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 28,
+"n_tilt_ok": 32,
+"n_strict": 28,
 "example": "",
 "example_pose": null
 },
@@ -12021,8 +12487,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 7,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -12039,6 +12506,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -12058,8 +12526,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -12076,6 +12545,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -12098,6 +12568,7 @@
 "n_success": 18,
 "n_shake": 17,
 "n_tilt_ok": 18,
+"n_strict": 17,
 "example": "",
 "example_pose": {
 "T": [
@@ -12149,6 +12620,7 @@
 -0.516891007408248
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -12169,8 +12641,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -12187,6 +12660,7 @@
 "n_success": 17,
 "n_shake": 16,
 "n_tilt_ok": 17,
+"n_strict": 16,
 "example": "",
 "example_pose": {
 "T": [
@@ -12238,6 +12712,7 @@
 -0.7391809451459069
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -12260,6 +12735,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -12277,6 +12753,7 @@
 "n_success": 4,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -12329,6 +12806,7 @@
 -0.8696223084333866
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -12351,6 +12829,7 @@
 "n_success": 7,
 "n_shake": 1,
 "n_tilt_ok": 7,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -12402,6 +12881,7 @@
 -0.9311292288694268
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -12421,8 +12901,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -12439,6 +12920,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -12461,6 +12943,7 @@
 "n_success": 15,
 "n_shake": 13,
 "n_tilt_ok": 14,
+"n_strict": 12,
 "example": "",
 "example_pose": {
 "T": [
@@ -12512,6 +12995,7 @@
 -0.7204217909798105
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -12532,8 +13016,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 6,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -12550,6 +13035,7 @@
 "n_success": 2,
 "n_shake": 0,
 "n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -12601,6 +13087,7 @@
 -0.6597495192089946
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -12621,8 +13108,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -12639,6 +13127,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -12656,6 +13145,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -12708,6 +13198,7 @@
 -0.41858786203848036
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -12728,8 +13219,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 5,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -12744,8 +13236,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -12760,8 +13253,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 5,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -12776,8 +13270,9 @@
 "n_sim": 0,
 "n_lift": 31,
 "n_success": 31,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 19,
+"n_tilt_ok": 31,
+"n_strict": 19,
 "example": "",
 "example_pose": null
 },
@@ -12792,8 +13287,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 6,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -12808,8 +13304,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -12826,6 +13323,7 @@
 "n_success": 9,
 "n_shake": 9,
 "n_tilt_ok": 9,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -12877,6 +13375,7 @@
 -0.6222916382930578
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -12896,8 +13395,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 9,
+"n_strict": 8,
 "example": "",
 "example_pose": null
 },
@@ -12914,6 +13414,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -12934,8 +13435,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 9,
+"n_tilt_ok": 9,
+"n_strict": 9,
 "example": "",
 "example_pose": null
 },
@@ -12952,6 +13454,7 @@
 "n_success": 10,
 "n_shake": 7,
 "n_tilt_ok": 10,
+"n_strict": 7,
 "example": "",
 "example_pose": {
 "T": [
@@ -13003,6 +13506,7 @@
 -0.20589375841454297
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -13023,8 +13527,9 @@
 "n_sim": 0,
 "n_lift": 47,
 "n_success": 47,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 40,
+"n_tilt_ok": 46,
+"n_strict": 40,
 "example": "",
 "example_pose": null
 },
@@ -13041,6 +13546,7 @@
 "n_success": 9,
 "n_shake": 7,
 "n_tilt_ok": 9,
+"n_strict": 7,
 "example": "",
 "example_pose": {
 "T": [
@@ -13092,6 +13598,7 @@
 -0.8158323059808853
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -13111,8 +13618,9 @@
 "n_sim": 0,
 "n_lift": 24,
 "n_success": 24,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 18,
+"n_tilt_ok": 24,
+"n_strict": 18,
 "example": "",
 "example_pose": null
 },
@@ -13129,6 +13637,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -13183,6 +13692,7 @@
 -0.4708081029458314
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -13205,6 +13715,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -13257,6 +13768,7 @@
 -0.9057403177152765
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "top"
 },
 "outcomes": {
@@ -13277,8 +13789,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -13295,6 +13808,7 @@
 "n_success": 3,
 "n_shake": 1,
 "n_tilt_ok": 3,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -13346,6 +13860,7 @@
 -0.7773036367578625
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -13365,8 +13880,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -13383,6 +13899,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -13437,6 +13954,7 @@
 -0.9417971015287869
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -13457,8 +13975,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 7,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -13475,6 +13994,7 @@
 "n_success": 15,
 "n_shake": 14,
 "n_tilt_ok": 15,
+"n_strict": 14,
 "example": "",
 "example_pose": {
 "T": [
@@ -13526,6 +14046,7 @@
 -0.9818216289112113
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -13545,8 +14066,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 12,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -13563,6 +14085,7 @@
 "n_success": 17,
 "n_shake": 16,
 "n_tilt_ok": 17,
+"n_strict": 16,
 "example": "",
 "example_pose": {
 "T": [
@@ -13614,6 +14137,7 @@
 -0.8957188326614345
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -13634,8 +14158,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -13652,6 +14177,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -13669,6 +14195,7 @@
 "n_success": 6,
 "n_shake": 5,
 "n_tilt_ok": 6,
+"n_strict": 5,
 "example": "",
 "example_pose": {
 "T": [
@@ -13721,6 +14248,7 @@
 -0.9263624190386828
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -13741,8 +14269,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 11,
+"n_strict": 8,
 "example": "",
 "example_pose": null
 },
@@ -13759,6 +14288,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -13778,8 +14308,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -13796,6 +14327,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -13818,6 +14350,7 @@
 "n_success": 10,
 "n_shake": 7,
 "n_tilt_ok": 10,
+"n_strict": 7,
 "example": "",
 "example_pose": {
 "T": [
@@ -13869,6 +14402,7 @@
 -0.26074573645525523
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -13889,8 +14423,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 11,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -13907,6 +14442,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -13958,6 +14494,7 @@
 -0.6222282671138979
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -13978,7 +14515,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -13995,6 +14533,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -14012,6 +14551,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -14034,6 +14574,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -14085,6 +14626,7 @@
 -0.7543583868651756
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -14104,8 +14646,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 5,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -14122,6 +14665,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -14142,8 +14686,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 7,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -14160,6 +14705,7 @@
 "n_success": 18,
 "n_shake": 16,
 "n_tilt_ok": 18,
+"n_strict": 16,
 "example": "",
 "example_pose": {
 "T": [
@@ -14211,6 +14757,7 @@
 -0.6220716285758728
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -14230,8 +14777,9 @@
 "n_sim": 0,
 "n_lift": 15,
 "n_success": 15,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 15,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -14248,6 +14796,7 @@
 "n_success": 14,
 "n_shake": 13,
 "n_tilt_ok": 14,
+"n_strict": 13,
 "example": "",
 "example_pose": {
 "T": [
@@ -14299,6 +14848,7 @@
 -0.9443844036884469
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -14319,8 +14869,9 @@
 "n_sim": 0,
 "n_lift": 18,
 "n_success": 18,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 16,
+"n_tilt_ok": 18,
+"n_strict": 16,
 "example": "",
 "example_pose": null
 },
@@ -14337,6 +14888,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -14354,6 +14906,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -14374,8 +14927,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -14392,6 +14946,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -14412,6 +14967,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -14433,6 +14989,7 @@
 "n_success": 5,
 "n_shake": 5,
 "n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -14484,6 +15041,7 @@
 -0.18850895723682848
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -14503,8 +15061,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -14521,6 +15080,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -14572,6 +15132,7 @@
 -0.6242430179468774
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -14592,7 +15153,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -14609,6 +15171,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -14626,6 +15189,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -14678,6 +15242,7 @@
 -0.8165219247482911
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -14700,6 +15265,7 @@
 "n_success": 11,
 "n_shake": 9,
 "n_tilt_ok": 11,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -14751,6 +15317,7 @@
 -0.944115519536519
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -14771,8 +15338,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 11,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -14789,6 +15357,7 @@
 "n_success": 50,
 "n_shake": 50,
 "n_tilt_ok": 50,
+"n_strict": 50,
 "example": "",
 "example_pose": {
 "T": [
@@ -14843,6 +15412,7 @@
 -0.8370397593159334
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -14862,8 +15432,9 @@
 "n_sim": 0,
 "n_lift": 52,
 "n_success": 52,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 52,
+"n_tilt_ok": 52,
+"n_strict": 52,
 "example": "",
 "example_pose": null
 },
@@ -14880,6 +15451,7 @@
 "n_success": 39,
 "n_shake": 32,
 "n_tilt_ok": 39,
+"n_strict": 32,
 "example": "",
 "example_pose": {
 "T": [
@@ -14931,6 +15503,7 @@
 -0.6923557793651496
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -14951,8 +15524,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -14969,6 +15543,7 @@
 "n_success": 50,
 "n_shake": 48,
 "n_tilt_ok": 50,
+"n_strict": 48,
 "example": "",
 "example_pose": {
 "T": [
@@ -15020,6 +15595,7 @@
 -0.9917734457841731
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -15040,8 +15616,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -15058,6 +15635,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -15077,6 +15655,7 @@
 "n_success": 42,
 "n_shake": 41,
 "n_tilt_ok": 42,
+"n_strict": 41,
 "example": "",
 "example_pose": {
 "T": [
@@ -15129,6 +15708,7 @@
 -0.7333042748740335
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -15149,8 +15729,9 @@
 "n_sim": 0,
 "n_lift": 14,
 "n_success": 14,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 14,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -15165,8 +15746,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 12,
+"n_tilt_ok": 12,
+"n_strict": 12,
 "example": "",
 "example_pose": null
 },
@@ -15181,8 +15763,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -15199,6 +15782,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -15250,6 +15834,7 @@
 -0.8052598400098251
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -15270,8 +15855,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -15288,6 +15874,7 @@
 "n_success": 16,
 "n_shake": 15,
 "n_tilt_ok": 16,
+"n_strict": 15,
 "example": "",
 "example_pose": {
 "T": [
@@ -15342,6 +15929,7 @@
 -0.7476554815823578
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -15362,8 +15950,9 @@
 "n_sim": 0,
 "n_lift": 17,
 "n_success": 17,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 17,
+"n_strict": 14,
 "example": "",
 "example_pose": null
 },
@@ -15379,7 +15968,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -15396,6 +15986,7 @@
 "n_success": 17,
 "n_shake": 13,
 "n_tilt_ok": 17,
+"n_strict": 13,
 "example": "",
 "example_pose": {
 "T": [
@@ -15447,6 +16038,7 @@
 0.02622751811240947
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -15467,8 +16059,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -15485,6 +16078,7 @@
 "n_success": 15,
 "n_shake": 12,
 "n_tilt_ok": 15,
+"n_strict": 12,
 "example": "",
 "example_pose": {
 "T": [
@@ -15536,6 +16130,7 @@
 -0.9606819184073017
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -15557,7 +16152,8 @@
 "n_lift": 2,
 "n_success": 2,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 2,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -15574,6 +16170,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -15594,6 +16191,7 @@
 "n_success": 21,
 "n_shake": 20,
 "n_tilt_ok": 21,
+"n_strict": 20,
 "example": "",
 "example_pose": {
 "T": [
@@ -15646,6 +16244,7 @@
 -0.8936615641764722
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -15666,8 +16265,9 @@
 "n_sim": 0,
 "n_lift": 10,
 "n_success": 10,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 10,
+"n_tilt_ok": 10,
+"n_strict": 10,
 "example": "",
 "example_pose": null
 },
@@ -15684,6 +16284,7 @@
 "n_success": 35,
 "n_shake": 28,
 "n_tilt_ok": 35,
+"n_strict": 28,
 "example": "",
 "example_pose": {
 "T": [
@@ -15735,6 +16336,7 @@
 0.41048903700895095
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -15755,8 +16357,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 11,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -15773,6 +16376,7 @@
 "n_success": 49,
 "n_shake": 49,
 "n_tilt_ok": 49,
+"n_strict": 49,
 "example": "",
 "example_pose": {
 "T": [
@@ -15827,6 +16431,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -15845,8 +16450,9 @@
 "n_sim": 0,
 "n_lift": 59,
 "n_success": 59,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 59,
+"n_tilt_ok": 59,
+"n_strict": 59,
 "example": "",
 "example_pose": null
 },
@@ -15863,6 +16469,7 @@
 "n_success": 55,
 "n_shake": 55,
 "n_tilt_ok": 55,
+"n_strict": 55,
 "example": "",
 "example_pose": {
 "T": [
@@ -15914,6 +16521,7 @@
 0.020020360457159044
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -15932,8 +16540,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 12,
+"n_tilt_ok": 12,
+"n_strict": 12,
 "example": "",
 "example_pose": null
 },
@@ -15950,6 +16559,7 @@
 "n_success": 57,
 "n_shake": 57,
 "n_tilt_ok": 57,
+"n_strict": 57,
 "example": "",
 "example_pose": {
 "T": [
@@ -16001,6 +16611,7 @@
 0.02208727743091727
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -16019,8 +16630,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -16037,6 +16649,7 @@
 "n_success": 7,
 "n_shake": 7,
 "n_tilt_ok": 7,
+"n_strict": 7,
 "example": "",
 "example_pose": {
 "T": [
@@ -16091,6 +16704,7 @@
 -0.6061227400221411
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -16110,6 +16724,7 @@
 "n_success": 44,
 "n_shake": 44,
 "n_tilt_ok": 44,
+"n_strict": 44,
 "example": "",
 "example_pose": {
 "T": [
@@ -16162,6 +16777,7 @@
 -0.657849303610597
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -16179,8 +16795,9 @@
 "n_sim": 0,
 "n_lift": 13,
 "n_success": 13,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 13,
+"n_tilt_ok": 13,
+"n_strict": 13,
 "example": "",
 "example_pose": null
 },
@@ -16195,8 +16812,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -16211,8 +16829,9 @@
 "n_sim": 0,
 "n_lift": 12,
 "n_success": 12,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 11,
+"n_tilt_ok": 12,
+"n_strict": 11,
 "example": "",
 "example_pose": null
 },
@@ -16227,8 +16846,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -16243,8 +16863,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -16261,6 +16882,7 @@
 "n_success": 14,
 "n_shake": 9,
 "n_tilt_ok": 14,
+"n_strict": 9,
 "example": "",
 "example_pose": {
 "T": [
@@ -16312,6 +16934,7 @@
 0.005243449318568586
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -16332,8 +16955,9 @@
 "n_sim": 0,
 "n_lift": 19,
 "n_success": 19,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 19,
+"n_tilt_ok": 19,
+"n_strict": 19,
 "example": "",
 "example_pose": null
 },
@@ -16350,6 +16974,7 @@
 "n_success": 27,
 "n_shake": 26,
 "n_tilt_ok": 26,
+"n_strict": 25,
 "example": "",
 "example_pose": {
 "T": [
@@ -16404,6 +17029,7 @@
 0.510949174473196
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "below"
 },
 "outcomes": {
@@ -16424,8 +17050,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -16440,8 +17067,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 3,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -16456,8 +17084,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -16474,6 +17103,7 @@
 "n_success": 28,
 "n_shake": 25,
 "n_tilt_ok": 28,
+"n_strict": 25,
 "example": "",
 "example_pose": {
 "T": [
@@ -16525,6 +17155,7 @@
 -0.961165274777608
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -16545,8 +17176,9 @@
 "n_sim": 0,
 "n_lift": 8,
 "n_success": 8,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 8,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -16563,6 +17195,7 @@
 "n_success": 29,
 "n_shake": 26,
 "n_tilt_ok": 28,
+"n_strict": 25,
 "example": "",
 "example_pose": {
 "T": [
@@ -16614,6 +17247,7 @@
 -0.14020106905563146
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -16634,8 +17268,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 5,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -16652,6 +17287,7 @@
 "n_success": 20,
 "n_shake": 18,
 "n_tilt_ok": 20,
+"n_strict": 18,
 "example": "",
 "example_pose": {
 "T": [
@@ -16706,6 +17342,7 @@
 0.08085523767764206
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -16728,6 +17365,7 @@
 "n_success": 25,
 "n_shake": 24,
 "n_tilt_ok": 25,
+"n_strict": 24,
 "example": "",
 "example_pose": {
 "T": [
@@ -16780,6 +17418,7 @@
 -0.00042212335085395065
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -16800,8 +17439,9 @@
 "n_sim": 0,
 "n_lift": 14,
 "n_success": 14,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 13,
+"n_tilt_ok": 14,
+"n_strict": 13,
 "example": "",
 "example_pose": null
 },
@@ -16818,6 +17458,7 @@
 "n_success": 4,
 "n_shake": 4,
 "n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -16869,6 +17510,7 @@
 -0.806941227761355
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -16889,8 +17531,9 @@
 "n_sim": 0,
 "n_lift": 13,
 "n_success": 13,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 12,
+"n_tilt_ok": 13,
+"n_strict": 12,
 "example": "",
 "example_pose": null
 },
@@ -16907,6 +17550,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -16961,6 +17605,7 @@
 -0.8231824888649513
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -16981,8 +17626,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -16999,6 +17645,7 @@
 "n_success": 28,
 "n_shake": 27,
 "n_tilt_ok": 28,
+"n_strict": 27,
 "example": "",
 "example_pose": {
 "T": [
@@ -17050,6 +17697,7 @@
 -0.9779630208213752
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -17070,8 +17718,9 @@
 "n_sim": 0,
 "n_lift": 29,
 "n_success": 29,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 27,
+"n_tilt_ok": 28,
+"n_strict": 26,
 "example": "",
 "example_pose": null
 },
@@ -17088,6 +17737,7 @@
 "n_success": 29,
 "n_shake": 28,
 "n_tilt_ok": 29,
+"n_strict": 28,
 "example": "",
 "example_pose": {
 "T": [
@@ -17139,6 +17789,7 @@
 -0.9745868110234427
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -17159,8 +17810,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -17177,6 +17829,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -17194,6 +17847,7 @@
 "n_success": 7,
 "n_shake": 6,
 "n_tilt_ok": 7,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -17246,6 +17900,7 @@
 -0.8684850665042793
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -17266,8 +17921,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 9,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -17282,8 +17938,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -17300,6 +17957,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -17321,7 +17979,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -17338,6 +17997,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -17358,8 +18018,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -17376,6 +18037,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -17396,8 +18058,9 @@
 "n_sim": 0,
 "n_lift": 11,
 "n_success": 11,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 6,
+"n_strict": 4,
 "example": "",
 "example_pose": null
 },
@@ -17414,6 +18077,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -17465,6 +18129,7 @@
 -0.5934075933294376
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -17487,6 +18152,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -17504,6 +18170,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -17524,8 +18191,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
+"n_shake": 3,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -17540,8 +18208,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -17558,6 +18227,7 @@
 "n_success": 19,
 "n_shake": 17,
 "n_tilt_ok": 19,
+"n_strict": 17,
 "example": "",
 "example_pose": {
 "T": [
@@ -17609,6 +18279,7 @@
 -0.9963877536120032
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -17629,8 +18300,9 @@
 "n_sim": 0,
 "n_lift": 22,
 "n_success": 22,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 22,
+"n_tilt_ok": 22,
+"n_strict": 22,
 "example": "",
 "example_pose": null
 },
@@ -17647,6 +18319,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -17667,8 +18340,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -17683,8 +18357,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 7,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -17701,6 +18376,7 @@
 "n_success": 28,
 "n_shake": 26,
 "n_tilt_ok": 28,
+"n_strict": 26,
 "example": "",
 "example_pose": {
 "T": [
@@ -17752,6 +18428,7 @@
 -0.6122764108206491
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -17772,8 +18449,9 @@
 "n_sim": 0,
 "n_lift": 55,
 "n_success": 55,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 55,
+"n_tilt_ok": 54,
+"n_strict": 54,
 "example": "",
 "example_pose": null
 },
@@ -17790,6 +18468,7 @@
 "n_success": 36,
 "n_shake": 35,
 "n_tilt_ok": 35,
+"n_strict": 34,
 "example": "",
 "example_pose": {
 "T": [
@@ -17841,6 +18520,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -17861,8 +18541,9 @@
 "n_sim": 0,
 "n_lift": 8,
 "n_success": 8,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 8,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -17879,6 +18560,7 @@
 "n_success": 42,
 "n_shake": 42,
 "n_tilt_ok": 42,
+"n_strict": 42,
 "example": "",
 "example_pose": {
 "T": [
@@ -17933,6 +18615,7 @@
 0.09850988869309356
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -17952,8 +18635,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -17970,6 +18654,7 @@
 "n_success": 5,
 "n_shake": 4,
 "n_tilt_ok": 5,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -18022,6 +18707,7 @@
 -0.248927487726588
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -18041,8 +18727,9 @@
 "n_sim": 0,
 "n_lift": 31,
 "n_success": 31,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 31,
+"n_tilt_ok": 30,
+"n_strict": 30,
 "example": "",
 "example_pose": null
 },
@@ -18057,8 +18744,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18073,8 +18761,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 4,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -18089,8 +18778,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18105,8 +18795,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18121,8 +18812,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -18137,8 +18829,9 @@
 "n_sim": 0,
 "n_lift": 29,
 "n_success": 29,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 25,
+"n_tilt_ok": 26,
+"n_strict": 22,
 "example": "",
 "example_pose": null
 },
@@ -18153,8 +18846,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18171,6 +18865,7 @@
 "n_success": 3,
 "n_shake": 2,
 "n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -18222,6 +18917,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "below"
 },
 "outcomes": {
@@ -18241,8 +18937,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 5,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -18259,6 +18956,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18279,8 +18977,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 4,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18297,6 +18996,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -18313,6 +19013,7 @@
 "n_success": 4,
 "n_shake": 4,
 "n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -18364,6 +19065,7 @@
 -0.660236261260875
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -18384,8 +19086,9 @@
 "n_sim": 0,
 "n_lift": 45,
 "n_success": 45,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 37,
+"n_tilt_ok": 43,
+"n_strict": 36,
 "example": "",
 "example_pose": null
 },
@@ -18402,6 +19105,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -18453,6 +19157,7 @@
 -1.0
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "below"
 },
 "outcomes": {
@@ -18473,8 +19178,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 7,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -18491,6 +19197,7 @@
 "n_success": 6,
 "n_shake": 6,
 "n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -18545,6 +19252,7 @@
 0.5331136688162182
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "below"
 },
 "outcomes": {
@@ -18565,8 +19273,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18583,6 +19292,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18603,8 +19313,9 @@
 "n_sim": 0,
 "n_lift": 14,
 "n_success": 14,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 14,
+"n_tilt_ok": 12,
+"n_strict": 12,
 "example": "",
 "example_pose": null
 },
@@ -18621,6 +19332,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18643,6 +19355,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18663,8 +19376,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18681,6 +19395,7 @@
 "n_success": 3,
 "n_shake": 0,
 "n_tilt_ok": 3,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -18732,6 +19447,7 @@
 -0.8184625312079289
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -18752,8 +19468,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 6,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -18770,6 +19487,7 @@
 "n_success": 3,
 "n_shake": 1,
 "n_tilt_ok": 3,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -18821,6 +19539,7 @@
 -0.49754827436871324
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -18841,8 +19560,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 6,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -18859,6 +19579,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -18876,6 +19597,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18896,8 +19618,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 2,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18912,8 +19635,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -18930,6 +19654,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18949,8 +19674,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 3,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -18967,6 +19693,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -18989,6 +19716,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19009,8 +19737,9 @@
 "n_sim": 0,
 "n_lift": 6,
 "n_success": 6,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 6,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -19027,6 +19756,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -19078,6 +19808,7 @@
 -0.7402110709607437
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -19099,7 +19830,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -19116,6 +19848,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19133,6 +19866,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19155,6 +19889,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19172,6 +19907,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19189,6 +19925,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19208,6 +19945,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19227,6 +19965,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19244,6 +19983,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19264,6 +20004,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19281,6 +20022,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19298,6 +20040,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19317,6 +20060,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19337,6 +20081,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19354,6 +20099,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19374,6 +20120,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19391,6 +20138,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19408,6 +20156,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19428,6 +20177,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19447,6 +20197,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19464,6 +20215,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19484,6 +20236,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19502,6 +20255,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19520,6 +20274,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19538,6 +20293,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19556,6 +20312,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19574,6 +20331,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19592,6 +20350,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19610,6 +20369,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19628,6 +20388,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19646,6 +20407,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19664,6 +20426,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19682,6 +20445,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {},
@@ -19700,6 +20464,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19717,6 +20482,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19734,6 +20500,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19753,6 +20520,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19772,6 +20540,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19789,6 +20558,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19809,6 +20579,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19826,6 +20597,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19845,6 +20617,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19864,6 +20637,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19883,6 +20657,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19900,6 +20675,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19920,6 +20696,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19937,6 +20714,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -19954,6 +20732,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19973,6 +20752,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -19992,6 +20772,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -20009,6 +20790,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20030,6 +20812,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -20081,6 +20864,7 @@
 -0.40225957578218297
 ],
 "shake_ok": false,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -20100,8 +20884,9 @@
 "n_sim": 0,
 "n_lift": 16,
 "n_success": 16,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 15,
+"n_tilt_ok": 16,
+"n_strict": 15,
 "example": "",
 "example_pose": null
 },
@@ -20118,6 +20903,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20137,6 +20923,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -20188,6 +20975,7 @@
 -0.611794775068316
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -20206,8 +20994,9 @@
 "n_sim": 0,
 "n_lift": 20,
 "n_success": 20,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 18,
+"n_tilt_ok": 20,
+"n_strict": 18,
 "example": "",
 "example_pose": null
 },
@@ -20224,6 +21013,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20242,7 +21032,8 @@
 "n_lift": 1,
 "n_success": 1,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -20259,6 +21050,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -20276,6 +21068,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20298,6 +21091,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -20315,6 +21109,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -20332,6 +21127,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20351,6 +21147,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20370,6 +21167,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {}
@@ -20387,6 +21185,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20406,6 +21205,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20428,6 +21228,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20450,6 +21251,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20471,6 +21273,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20492,6 +21295,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20511,6 +21315,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20530,8 +21335,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -20546,8 +21352,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -20562,8 +21369,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -20578,8 +21386,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -20595,7 +21404,8 @@
 "n_lift": 2,
 "n_success": 2,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 1,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -20610,8 +21420,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -20626,8 +21437,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -20642,8 +21454,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -20660,6 +21473,7 @@
 "n_success": 12,
 "n_shake": 12,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -20708,6 +21522,7 @@
 0.20692680198969138
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -20727,8 +21542,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
+"n_shake": 4,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -20745,6 +21561,7 @@
 "n_success": 3,
 "n_shake": 3,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -20793,6 +21610,7 @@
 0.29970198373660156
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -20812,8 +21630,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 4,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -20828,8 +21647,9 @@
 "n_sim": 0,
 "n_lift": 4,
 "n_success": 4,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -20846,6 +21666,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -20866,8 +21687,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 7,
+"n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": null
 },
@@ -20884,6 +21706,7 @@
 "n_success": 4,
 "n_shake": 4,
 "n_tilt_ok": 4,
+"n_strict": 4,
 "example": "",
 "example_pose": {
 "T": [
@@ -20938,6 +21761,7 @@
 -0.9723804125966112
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "top"
 },
 "outcomes": {
@@ -20958,8 +21782,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 7,
+"n_strict": 7,
 "example": "",
 "example_pose": null
 },
@@ -20974,8 +21799,9 @@
 "n_sim": 0,
 "n_lift": 25,
 "n_success": 25,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 24,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -20990,8 +21816,9 @@
 "n_sim": 0,
 "n_lift": 9,
 "n_success": 9,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 8,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -21008,6 +21835,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21028,8 +21856,9 @@
 "n_sim": 0,
 "n_lift": 20,
 "n_success": 20,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 16,
+"n_tilt_ok": 12,
+"n_strict": 10,
 "example": "",
 "example_pose": null
 },
@@ -21046,6 +21875,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -21097,6 +21927,7 @@
 -0.7801861899673835
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -21117,8 +21948,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -21135,6 +21967,7 @@
 "n_success": 6,
 "n_shake": 6,
 "n_tilt_ok": 6,
+"n_strict": 6,
 "example": "",
 "example_pose": {
 "T": [
@@ -21189,6 +22022,7 @@
 0.2872065731134743
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -21209,8 +22043,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 5,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -21227,6 +22062,7 @@
 "n_success": 4,
 "n_shake": 3,
 "n_tilt_ok": 4,
+"n_strict": 3,
 "example": "",
 "example_pose": {
 "T": [
@@ -21279,6 +22115,7 @@
 0.28885474825172475
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -21299,8 +22136,9 @@
 "n_sim": 0,
 "n_lift": 7,
 "n_success": 7,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 5,
+"n_tilt_ok": 6,
+"n_strict": 5,
 "example": "",
 "example_pose": null
 },
@@ -21317,6 +22155,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -21368,6 +22207,7 @@
 -0.3694531793208691
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -21388,8 +22228,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -21406,6 +22247,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -21458,6 +22300,7 @@
 -0.6241252278856912
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "oblique"
 },
 "outcomes": {
@@ -21478,8 +22321,9 @@
 "n_sim": 0,
 "n_lift": 63,
 "n_success": 63,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 56,
+"n_tilt_ok": 37,
+"n_strict": 32,
 "example": "",
 "example_pose": null
 },
@@ -21494,8 +22338,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
+"n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -21510,8 +22355,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -21526,8 +22372,9 @@
 "n_sim": 0,
 "n_lift": 5,
 "n_success": 5,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 4,
+"n_tilt_ok": 3,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -21542,8 +22389,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -21558,8 +22406,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -21574,8 +22423,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 3,
+"n_strict": 3,
 "example": "",
 "example_pose": null
 },
@@ -21590,8 +22440,9 @@
 "n_sim": 0,
 "n_lift": 3,
 "n_success": 3,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 3,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -21606,8 +22457,9 @@
 "n_sim": 0,
 "n_lift": 15,
 "n_success": 15,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 15,
+"n_tilt_ok": 9,
+"n_strict": 9,
 "example": "",
 "example_pose": null
 },
@@ -21622,8 +22474,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -21640,6 +22493,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21662,6 +22516,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21684,6 +22539,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21704,8 +22560,9 @@
 "n_sim": 0,
 "n_lift": 2,
 "n_success": 2,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 2,
+"n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": null
 },
@@ -21722,6 +22579,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21744,6 +22602,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -21798,6 +22657,7 @@
 0.28267185453556254
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -21819,6 +22679,7 @@
 "n_success": 2,
 "n_shake": 1,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": {
 "T": [
@@ -21871,6 +22732,7 @@
 -0.20370525461391306
 ],
 "shake_ok": true,
+"strict": false,
 "approach_class": "side"
 },
 "outcomes": {
@@ -21891,8 +22753,9 @@
 "n_sim": 0,
 "n_lift": 1,
 "n_success": 1,
-"n_shake": 0,
-"n_tilt_ok": 0,
+"n_shake": 1,
+"n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": null
 },
@@ -21909,6 +22772,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21930,6 +22794,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21951,6 +22816,7 @@
 "n_success": 1,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 },
@@ -21967,6 +22833,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -21988,6 +22855,7 @@
 "n_success": 0,
 "n_shake": 0,
 "n_tilt_ok": 0,
+"n_strict": 0,
 "example": "",
 "example_pose": null,
 "outcomes": {
@@ -22009,6 +22877,7 @@
 "n_success": 2,
 "n_shake": 2,
 "n_tilt_ok": 2,
+"n_strict": 2,
 "example": "",
 "example_pose": {
 "T": [
@@ -22063,6 +22932,7 @@
 -0.4518311303019706
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -22085,6 +22955,7 @@
 "n_success": 1,
 "n_shake": 1,
 "n_tilt_ok": 1,
+"n_strict": 1,
 "example": "",
 "example_pose": {
 "T": [
@@ -22137,6 +23008,7 @@
 -0.46011340974777215
 ],
 "shake_ok": true,
+"strict": true,
 "approach_class": "side"
 },
 "outcomes": {
@@ -22158,7 +23030,8 @@
 "n_lift": 3,
 "n_success": 3,
 "n_shake": 0,
-"n_tilt_ok": 0,
+"n_tilt_ok": 3,
+"n_strict": 0,
 "example": "",
 "example_pose": null
 }
