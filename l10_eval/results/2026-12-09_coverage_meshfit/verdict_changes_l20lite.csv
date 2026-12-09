@@ -1,0 +1,88 @@
+hand,object,placement,part,type,single_part,before,after,reason,before_generated_search,after_generated_search,generated_only_before,generated_only_after
+l20lite,bottle,lying,body+cap,multi_tip,0,feasible,(no row),label_generated,0/1 = 0% [0-79]; - (+2; 1),,unconfirmed,
+l20lite,bottle,lying,body+cap,power,0,feasible,lift_only,no_example,-; - (+4; 3),-; - (+1; 0),,
+l20lite,bottle,lying,body+cap,tripod,0,lift_only,(no row),no_example,-; - (+1; 0),,,
+l20lite,bottle,lying,body+cap+neck,multi_tip,0,lift_only,(no row),no_example,-; - (+1; 0),,,
+l20lite,bottle,lying,body+neck,multi_tip,0,lift_only,feasible,label_generated,-; - (+1; 0),0/1 = 0% [0-79]; - (+3; 1),,unconfirmed
+l20lite,bottle,lying,cap,multi_tip,1,lift_only,unconfirmed,no_example,-; 0/120 = 0% [0-3] (+1; 0),-; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,bottle,lying,cap,power,1,feasible,lift_only,resampling_noise,-; 2/98 = 2% [1-7] (+0; 1),-; 2/163 = 1% [0-4] (+2; 0),unconfirmed,unconfirmed
+l20lite,bottle,lying,cap+neck,tripod,0,(no row),lift_only,no_example,,-; - (+1; 0),,
+l20lite,bottle,lying,neck,multi_tip,1,unconfirmed,feasible,label_search,-; 0/120 = 0% [0-3] (+0; 0),-; 1/60 = 2% [0-9] (+1; 2),unconfirmed,unconfirmed
+l20lite,bottle,standing,body+cap,lateral,0,feasible,lift_only,no_example,-; - (+21; 5),-; - (+1; 0),,
+l20lite,bottle,standing,body+cap,multi_tip,0,feasible,lift_only,label_generated,17/50 = 34% [22-48]; - (+13; 9),1/20 = 5% [1-24]; - (+0; 0),feasible,lift_only
+l20lite,bottle,standing,body+cap,pinch_ti,0,feasible,(no row),label_generated,0/1 = 0% [0-79]; - (+1; 1),,unconfirmed,
+l20lite,bottle,standing,body+cap,pinch_tm,0,lift_only,(no row),no_example,-; - (+1; 0),,,
+l20lite,bottle,standing,body+cap,tripod,0,lift_only,unconfirmed,label_generated,1/19 = 5% [1-25]; - (+2; 0),0/9 = 0% [0-30]; - (+0; 0),lift_only,unconfirmed
+l20lite,bottle,standing,body+cap+neck,multi_tip,0,feasible,unconfirmed,label_generated,10/17 = 59% [36-78]; - (+2; 2),0/3 = 0% [0-56]; - (+0; 0),feasible,unconfirmed
+l20lite,bottle,standing,body+cap+neck,power,0,(no row),feasible,label_generated,,3/3 = 100% [44-100]; - (+0; 0),,feasible
+l20lite,bottle,standing,body+cap+neck,tripod,0,unconfirmed,lift_only,no_example,0/2 = 0% [0-66]; - (+0; 0),0/5 = 0% [0-43]; - (+1; 0),unconfirmed,unconfirmed
+l20lite,bottle,standing,body+neck,pinch_ti,0,(no row),feasible,label_generated,,0/1 = 0% [0-79]; - (+2; 2),,unconfirmed
+l20lite,bottle,standing,body+neck,power,0,(no row),feasible,label_generated,,1/1 = 100% [21-100]; - (+0; 0),,feasible
+l20lite,bottle,standing,body+neck,tripod,0,unconfirmed,lift_only,label_generated,0/4 = 0% [0-49]; - (+0; 0),1/11 = 9% [2-38]; - (+0; 0),unconfirmed,lift_only
+l20lite,bottle,standing,cap,pinch_ti,1,feasible,lift_only,label_sampling,0/3 = 0% [0-56]; 11/60 = 18% [11-30] (+9; 1),-; 3/120 = 2% [1-7] (+3; 0),unconfirmed,unconfirmed
+l20lite,bottle,standing,cap+neck,lateral,0,(no row),lift_only,no_example,,-; - (+5; 0),,
+l20lite,bottle,standing,cap+neck,other,0,(no row),lift_only,no_example,,-; - (+1; 0),,
+l20lite,bottle,standing,cap+neck,pinch_ti,0,unconfirmed,lift_only,no_example,0/1 = 0% [0-79]; - (+0; 0),0/4 = 0% [0-49]; - (+5; 0),unconfirmed,unconfirmed
+l20lite,bottle,standing,cap+neck,pinch_tm,0,lift_only,(no row),no_example,-; - (+1; 0),,,
+l20lite,bottle,standing,neck,lateral,1,unconfirmed,feasible,label_search,-; 0/120 = 0% [0-3] (+0; 0),-; 4/60 = 7% [3-16] (+3; 2),unconfirmed,unconfirmed
+l20lite,bottle,standing,neck,pinch_ti,1,unconfirmed,feasible,label_sampling,-; 0/120 = 0% [0-3] (+0; 0),-; 27/120 = 22% [16-31] (+0; 1),unconfirmed,unconfirmed
+l20lite,bottle,standing,neck,pinch_tm,1,unconfirmed,feasible,label_sampling,-; 0/120 = 0% [0-3] (+0; 0),-; 19/120 = 16% [10-23] (+1; 1),unconfirmed,unconfirmed
+l20lite,mug,lying,body,pinch_other,1,unconfirmed,lift_only,no_example,-; - (+0; 0),-; - (+1; 0),unconfirmed,unconfirmed
+l20lite,mug,lying,body+handle,pinch_ti,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,mug,lying,body+handle,pinch_tm,0,(no row),feasible,no_example,,-; - (+1; 1),,
+l20lite,mug,lying,body+handle,tripod,0,feasible,lift_only,no_example,0/1 = 0% [0-79]; - (+5; 3),0/1 = 0% [0-79]; - (+1; 0),unconfirmed,unconfirmed
+l20lite,mug,lying,body+rim,pinch_other,0,lift_only,feasible,no_example,-; - (+1; 0),-; - (+2; 1),,
+l20lite,mug,lying,handle,lateral,1,unconfirmed,feasible,resampling_noise,-; 0/109 = 0% [0-3] (+0; 0),-; 1/58 = 2% [0-9] (+0; 1),unconfirmed,unconfirmed
+l20lite,mug,lying,handle,power,1,unconfirmed,feasible,label_search,-; 0/120 = 0% [0-3] (+0; 0),-; 1/120 = 1% [0-5] (+0; 1),unconfirmed,unconfirmed
+l20lite,mug,lying,handle+rim,through_thumb,0,feasible,(no row),no_example,-; - (+2; 2),,,
+l20lite,mug,lying,handle+rim,tripod,0,(no row),feasible,no_example,,-; - (+2; 1),,
+l20lite,mug,lying,rim,pinch_other,1,unconfirmed,feasible,no_example,-; - (+0; 0),-; - (+1; 1),unconfirmed,unconfirmed
+l20lite,mug,upright,body,power,1,unconfirmed,feasible,resampling_noise,-; 0/180 = 0% [0-2] (+0; 0),-; 5/180 = 3% [1-6] (+0; 4),unconfirmed,unconfirmed
+l20lite,mug,upright,body,through_thumb_top,1,(no row),feasible,no_example,,-; - (+1; 1),,
+l20lite,mug,upright,body+handle,finger_palm,0,(no row),feasible,no_example,,-; - (+1; 1),,
+l20lite,mug,upright,body+handle,pinch_other,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,mug,upright,body+handle,pinch_tm,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,mug,upright,body+rim,pinch_tm,0,feasible,lift_only,no_example,0/1 = 0% [0-79]; - (+5; 1),0/1 = 0% [0-79]; - (+5; 0),unconfirmed,unconfirmed
+l20lite,mug,upright,handle+rim,lateral,0,lift_only,(no row),label_generated,0/1 = 0% [0-79]; - (+2; 0),,unconfirmed,
+l20lite,mug,upright,handle+rim,through_thumb,0,feasible,lift_only,no_example,1/5 = 20% [4-62]; - (+1; 1),1/5 = 20% [4-62]; - (+0; 0),lift_only,lift_only
+l20lite,mug,upright,rim,lateral,1,lift_only,unconfirmed,resampling_noise,-; 1/120 = 1% [0-5] (+0; 0),-; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,mug,upright,rim,pinch_other,1,lift_only,unconfirmed,no_example,-; - (+1; 0),-; - (+0; 0),unconfirmed,unconfirmed
+l20lite,mug,upright,rim,pinch_tm,1,feasible,lift_only,label_search,0/1 = 0% [0-79]; 4/120 = 3% [1-8] (+1; 1),0/1 = 0% [0-79]; 2/120 = 2% [0-6] (+1; 0),unconfirmed,unconfirmed
+l20lite,mug,upside_down,body+handle,lateral,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,mug,upside_down,body+handle,pinch_tm,0,feasible,(no row),no_example,-; - (+5; 5),,,
+l20lite,mug,upside_down,body+handle,through_thumb_top,0,(no row),feasible,no_example,,-; - (+1; 1),,
+l20lite,mug,upside_down,handle,pinch_other,1,unconfirmed,lift_only,no_example,-; - (+0; 0),-; - (+1; 0),unconfirmed,unconfirmed
+l20lite,mug,upside_down,rim,rim_outside,1,feasible,lift_only,resampling_noise,-; 1/25 = 4% [1-20] (+0; 1),-; 1/89 = 1% [0-6] (+0; 0),unconfirmed,unconfirmed
+l20lite,mug,upside_down,rim,tripod,1,unconfirmed,feasible,label_search,-; 0/66 = 0% [0-6] (+0; 0),-; 1/63 = 2% [0-8] (+0; 1),unconfirmed,unconfirmed
+l20lite,teapot,upright,body,through_thumb,1,unconfirmed,(no row),label_generated,0/1 = 0% [0-79]; - (+0; 0),,unconfirmed,
+l20lite,teapot,upright,body+handle,hook2,0,feasible,lift_only,no_example,-; - (+1; 1),-; - (+2; 0),,
+l20lite,teapot,upright,body+handle,hook3p,0,(no row),lift_only,label_generated,,0/2 = 0% [0-66]; - (+1; 0),,unconfirmed
+l20lite,teapot,upright,body+handle,pinch_other,0,lift_only,unconfirmed,no_example,0/4 = 0% [0-49]; - (+1; 0),0/4 = 0% [0-49]; - (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,body+handle,power,0,feasible,lift_only,label_generated,9/9 = 100% [70-100]; - (+0; 0),3/3 = 100% [44-100]; - (+0; 0),feasible,lift_only
+l20lite,teapot,upright,body+handle,through_thumb_top,0,feasible,unconfirmed,label_generated,2/3 = 67% [21-94]; - (+0; 0),0/1 = 0% [0-79]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,body+handle,tripod,0,feasible,lift_only,no_example,0/3 = 0% [0-56]; - (+3; 2),0/4 = 0% [0-49]; - (+1; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,body+handle+lid,multi_tip,0,feasible,unconfirmed,label_generated,2/7 = 29% [8-64]; - (+0; 0),0/3 = 0% [0-56]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,body+handle+lid,power,0,feasible,(no row),label_generated,2/2 = 100% [34-100]; - (+0; 0),,feasible,
+l20lite,teapot,upright,body+handle+lid,through_thumb,0,feasible,unconfirmed,label_generated,2/3 = 67% [21-94]; - (+0; 0),0/1 = 0% [0-79]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,body+handle+lid,through_thumb_top,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,teapot,upright,body+handle+lid,tripod,0,lift_only,(no row),label_generated,1/3 = 33% [6-79]; - (+0; 0),,lift_only,
+l20lite,teapot,upright,body+lid,multi_tip,0,feasible,unconfirmed,label_generated,1/34 = 3% [1-15]; - (+0; 0),0/28 = 0% [0-12]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,body+spout,pinch_ti,0,(no row),unconfirmed,label_generated,,0/1 = 0% [0-79]; - (+0; 0),,unconfirmed
+l20lite,teapot,upright,handle,other,1,lift_only,unconfirmed,no_example,0/50 = 0% [0-7]; - (+2; 0),0/52 = 0% [0-7]; - (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,handle,pinch_other,1,unconfirmed,lift_only,no_example,0/2 = 0% [0-66]; - (+0; 0),0/2 = 0% [0-66]; - (+2; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,handle+lid,finger_palm,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,teapot,upright,handle+lid,lateral,0,feasible,(no row),no_example,-; - (+1; 1),,,
+l20lite,teapot,upright,handle+lid,multi_tip,0,feasible,unconfirmed,label_generated,35/40 = 88% [74-95]; - (+5; 5),0/1 = 0% [0-79]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,handle+lid,pinch_ti,0,feasible,(no row),label_generated,0/1 = 0% [0-79]; - (+7; 7),,unconfirmed,
+l20lite,teapot,upright,handle+lid,power,0,feasible,(no row),label_generated,37/37 = 100% [91-100]; - (+1; 1),,feasible,
+l20lite,teapot,upright,handle+lid,through_thumb,0,feasible,unconfirmed,label_generated,7/11 = 64% [35-85]; - (+5; 4),0/1 = 0% [0-79]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,handle+lid,through_thumb_top,0,feasible,(no row),label_generated,3/3 = 100% [44-100]; - (+2; 1),,feasible,
+l20lite,teapot,upright,handle+lid,tripod,0,feasible,unconfirmed,label_generated,26/41 = 63% [48-76]; - (+18; 8),0/4 = 0% [0-49]; - (+0; 0),feasible,unconfirmed
+l20lite,teapot,upright,lid,lateral,1,lift_only,unconfirmed,no_example,-; 0/120 = 0% [0-3] (+1; 0),-; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,lid,multi_tip,1,feasible,unconfirmed,label_search,0/9 = 0% [0-30]; 1/60 = 2% [0-9] (+0; 1),0/8 = 0% [0-32]; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,lid,power,1,feasible,unconfirmed,label_search,-; 4/11 = 36% [15-65] (+0; 4),-; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,lid,tripod,1,feasible,unconfirmed,label_search,0/7 = 0% [0-35]; 2/120 = 2% [0-6] (+1; 1),0/4 = 0% [0-49]; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,spout,finger_palm,1,feasible,lift_only,no_example,1/13 = 8% [1-33]; - (+1; 1),1/13 = 8% [1-33]; - (+0; 0),lift_only,lift_only
+l20lite,teapot,upright,spout,lateral,1,lift_only,unconfirmed,resampling_noise,-; 1/120 = 1% [0-5] (+1; 0),-; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,spout,pinch_ti,1,lift_only,unconfirmed,no_example,0/40 = 0% [0-9]; 0/120 = 0% [0-3] (+1; 0),0/39 = 0% [0-9]; 0/120 = 0% [0-3] (+0; 0),unconfirmed,unconfirmed
+l20lite,teapot,upright,spout,pinch_tm,1,unconfirmed,lift_only,resampling_noise,0/1 = 0% [0-79]; 0/120 = 0% [0-3] (+0; 0),0/1 = 0% [0-79]; 2/120 = 2% [0-6] (+0; 0),unconfirmed,unconfirmed

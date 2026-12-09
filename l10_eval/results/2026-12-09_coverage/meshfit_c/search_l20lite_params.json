@@ -1,0 +1,16 @@
+{
+ "N_SAMPLE": 20000,
+ "N_SIM": 60,
+ "gripper": "linkerhand_l20lite",
+ "objects_file": "objects_meshfit_c",
+ "objects": [
+  "mug",
+  "teapot",
+  "bottle",
+  "pillbottle"
+ ],
+ "seed": 0,
+ "cells": 160,
+ "seed_position": "position of the cell in the full cell list of the existing round 1",
+ "cells_done": 160
+}

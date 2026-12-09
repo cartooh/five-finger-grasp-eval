@@ -1,0 +1,74 @@
+{
+ "N_SAMPLE": 20000,
+ "N_SIM": 60,
+ "gripper": "linkerhand_l20lite",
+ "objects_file": "objects_meshfit_c",
+ "objects": [
+  "mug",
+  "teapot",
+  "bottle",
+  "pillbottle"
+ ],
+ "seed": 3,
+ "sampler": "round 3",
+ "sampler_params": {
+  "modes": [
+   "press",
+   "side"
+  ],
+  "press_nz": 0.7,
+  "side_nz_min": -0.2,
+  "p_press": 0.5,
+  "normal_jitter_deg": 10.0,
+  "p_across": 0.8,
+  "across_jitter_deg": 15.0,
+  "axis_ratio": 1.5,
+  "palm_offset_finger": [
+   0.02,
+   0.07
+  ],
+  "palm_offset_lateral": [
+   -0.02,
+   0.02
+  ],
+  "flex": [
+   0.0,
+   0.85
+  ],
+  "flex_steps": 18,
+  "thumb_pitch": [
+   0.0,
+   0.5
+  ],
+  "thumb_shapes": 300,
+  "gap": [
+   -0.001,
+   0.003
+  ],
+  "gap_iters": 4,
+  "gap_tol": 0.0015,
+  "table_pen_max": 0.004,
+  "object_pen_max": 0.003,
+  "close_test": true,
+  "close_steps": 16,
+  "close_table_pen": 0.003,
+  "min_fingers": 3,
+  "wrap_dot": -1.0,
+  "wrap_dot_thumb": -1.0,
+  "candidates": 8
+ },
+ "cells_selected": 13,
+ "cells": 11,
+ "cells_excluded_by_geometry": {
+  "teapot:upright:body+handle": "not a single labelled part (cannot be aimed at)",
+  "teapot:upright:body+spout": "not a single labelled part (cannot be aimed at)"
+ },
+ "cells_not_in_existing_round3": {
+  "mug:lying:rim:power": 40,
+  "bottle:lying:cap:power": 39,
+  "teapot:upright:body+handle:power": 41,
+  "teapot:upright:lid:power": 42
+ },
+ "seed_position": "position of the cell in the cell list of the existing round 3; new cells are appended",
+ "cells_done": 11
+}

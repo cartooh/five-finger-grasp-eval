@@ -1,0 +1,259 @@
+{
+ "hand": {
+  "three_finger_gap": 9.8,
+  "curl_depth": [
+   [
+    0.0,
+    45.8
+   ],
+   [
+    0.1,
+    45.8
+   ],
+   [
+    0.2,
+    45.8
+   ],
+   [
+    0.3,
+    45.8
+   ],
+   [
+    0.4,
+    45.8
+   ],
+   [
+    0.5,
+    45.8
+   ],
+   [
+    0.6,
+    45.8
+   ],
+   [
+    0.7,
+    41.1
+   ],
+   [
+    0.8,
+    31.2
+   ],
+   [
+    0.9,
+    21.3
+   ],
+   [
+    1.0,
+    16.1
+   ]
+  ],
+  "palm_half_width": 47.9,
+  "palm_to_wrist": 90.4,
+  "palm_to_knuckle": 76.8
+ },
+ "cells": [
+  {
+   "object": "mug",
+   "placement": "lying",
+   "part": "body",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 73.6,
+   "part_top_mm": 73.6,
+   "part_bottom_mm": -0.1,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 76.7,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "mug",
+   "placement": "lying",
+   "part": "handle",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 73.6,
+   "part_top_mm": 26.1,
+   "part_bottom_mm": 0.0,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 70.7,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": true
+  },
+  {
+   "object": "mug",
+   "placement": "lying",
+   "part": "rim",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 73.6,
+   "part_top_mm": 73.5,
+   "part_bottom_mm": 0.0,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 74.0,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "mug",
+   "placement": "upright",
+   "part": "body",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 74.8,
+   "part_top_mm": 67.4,
+   "part_bottom_mm": -0.1,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 76.7,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "mug",
+   "placement": "upright",
+   "part": "rim",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 74.8,
+   "part_top_mm": 74.8,
+   "part_bottom_mm": 67.4,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 74.0,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "mug",
+   "placement": "upside_down",
+   "part": "body",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 74.9,
+   "part_top_mm": 74.9,
+   "part_bottom_mm": 7.4,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 76.7,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "mug",
+   "placement": "upside_down",
+   "part": "rim",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 74.9,
+   "part_top_mm": 7.4,
+   "part_bottom_mm": -0.0,
+   "object_longest_mm": 116.3,
+   "object_diameter_mm": 122.4,
+   "part_longest_mm": 74.0,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": true
+  },
+  {
+   "object": "bottle",
+   "placement": "lying",
+   "part": "cap",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 71.3,
+   "part_top_mm": 53.1,
+   "part_bottom_mm": 18.6,
+   "object_longest_mm": 250.4,
+   "object_diameter_mm": 253.7,
+   "part_longest_mm": 34.9,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "bottle",
+   "placement": "lying",
+   "part": "neck",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 71.3,
+   "part_top_mm": 61.8,
+   "part_bottom_mm": 10.8,
+   "object_longest_mm": 250.4,
+   "object_diameter_mm": 253.7,
+   "part_longest_mm": 50.7,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "teapot",
+   "placement": "upright",
+   "part": "body",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 136.1,
+   "part_top_mm": 109.5,
+   "part_bottom_mm": 0.8,
+   "object_longest_mm": 251.4,
+   "object_diameter_mm": 253.3,
+   "part_longest_mm": 177.4,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  },
+  {
+   "object": "teapot",
+   "placement": "upright",
+   "part": "body+handle",
+   "type": "power",
+   "stable": true,
+   "excluded": "not a single labelled part (cannot be aimed at)"
+  },
+  {
+   "object": "teapot",
+   "placement": "upright",
+   "part": "body+spout",
+   "type": "power",
+   "stable": true,
+   "excluded": "not a single labelled part (cannot be aimed at)"
+  },
+  {
+   "object": "teapot",
+   "placement": "upright",
+   "part": "lid",
+   "type": "power",
+   "stable": true,
+   "excluded": "",
+   "object_top_mm": 136.1,
+   "part_top_mm": 136.1,
+   "part_bottom_mm": 108.1,
+   "object_longest_mm": 251.4,
+   "object_diameter_mm": 253.3,
+   "part_longest_mm": 93.1,
+   "three_finger_gap_mm": 9.8,
+   "open_curl_depth_mm": 45.8,
+   "fingers_reach_table_from_open": false
+  }
+ ]
+}

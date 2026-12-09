@@ -36,8 +36,12 @@ def main():
     ap.add_argument("--planners", nargs="+", default=["diffusion", "moe_topandside"])
     ap.add_argument("--tag", default="all")
     ap.add_argument("--search", nargs="*", default=[], help="pose search result files (rounds are pooled)")
+    ap.add_argument("--exclude-objects", nargs="*", default=[], help="objects that are skipped when reading the sources named in --exclude-in")
+    ap.add_argument("--exclude-in", nargs="*", default=[], help="run folders / record files in which --exclude-objects are skipped (they come from another source)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    H.require_label(a.hand)
+    skip = lambda src, oid: oid in a.exclude_objects and os.path.abspath(src) in {os.path.abspath(p) for p in a.exclude_in}  # noqa: E731
     kin = ik.HandKinematics(H.load_hand())
     ocfg = objects.load_config()
     S = collections.defaultdict(lambda: collections.defaultdict(set))
@@ -49,6 +53,8 @@ def main():
                 d = json.load(open(f))
                 full = d["object"]
                 oid = full.split("@")[0]
+                if skip(run, oid):
+                    continue
                 pl = full.split("@")[1] if "@" in full else DEFAULT_PLACEMENT.get(oid, "default")
                 stem = os.path.basename(f).split("__")[0]
                 g = np.load(os.path.join(run, "grasps", stem + ".npz"))
@@ -74,6 +80,8 @@ def main():
                     N[k]["appr_" + t["approach"]] += 1
     for sf in a.search:
         for r in json.load(open(sf)):
+            if skip(sf, r["object"]):
+                continue
             k = (r["object"], r["placement"])
             if r["n_success"] > 0:
                 strict = r.get("n_strict", min(r["n_shake"], r["n_tilt_ok"]) if r["n_sim"] else None)

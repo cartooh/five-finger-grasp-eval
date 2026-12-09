@@ -198,15 +198,17 @@ Success rates are given with the number of trials and the Wilson 95 % interval. 
 
 ### Results **[measured]**
 
-| | V6 | L20lite |
-|---|---|---|
-| cells | 765 | 716 |
-| feasible | 373 | 361 |
-| lift only | 68 | 39 |
-| unconfirmed | 322 | 314 |
-| impossible | 2 | 2 |
-| feasible or lift-only cells without any success among generated candidates (found only by the pose search) | 256 | 253 |
-| ... with successes among generated candidates but none in the confidence top-100 | 88 | 60 |
+The counts include three search rounds and the brace. "Mesh-fitted" is the table rebuilt with part labels of mug, teapot, bottle and pill bottle corrected against the meshes (`results/2026-12-09_coverage_meshfit/`, see "Follow-up checks"); for these four objects that table is the one to use.
+
+| | V6 | L20lite | V6 (mesh-fitted) | L20lite (mesh-fitted) |
+|---|---|---|---|---|
+| cells | 767 | 721 | 751 | 712 |
+| feasible | 384 | 371 | 356 | 350 |
+| lift only | 67 | 37 | 56 | 45 |
+| unconfirmed | 314 | 311 | 337 | 315 |
+| impossible | 2 | 2 | 2 | 2 |
+| feasible or lift-only cells without any success among generated candidates (found only by the pose search) | 266 | 260 | 263 | 256 |
+| ... with successes among generated candidates but none in the confidence top-100 | 88 | 60 | 69 | 62 |
 | top-1, confidence only (102 scenes) | 17 | 16 |
 | top-1 after geometric screening | 34 | 35 |
 | top-100 success after screening | 61 % | 71 % |
@@ -228,14 +230,19 @@ The cell counts differ between the hands because a cell also appears when a gras
 
 ### Follow-up checks **[measured unless marked]**
 
-The table above includes a second search round and the STEMFIE brace. Cells that have a second round pool 120 simulated poses from two samplers, the others 60 (`search_sources` column); the second round was aimed at cells chosen after seeing the first, so its rates are not the success rate of the improved sampler.
+The table above includes the second and third search rounds and the STEMFIE brace. Cells that have a second round pool 120 simulated poses from two samplers (more with a third round), the others 60 (`search_sources` column); the second round was aimed at cells chosen after seeing the first, so its rates are not the success rate of the improved sampler.
 
 - **Second search round** (`round2/`, cells without a strict success only; sampler changed so that the palm does not go into the table). Of the cells with no success at all in round 1, 8 of 143 (V6) and 8 of 136 (L20lite) became feasible. Power grasps on lying objects still fail: the object is lifted (e.g. V6 bottle lying 52/60) but the palm stays 3-4 cm away, so the grasp counts as a 4-5-finger precision grasp. In round 1, 93-100 % of the power poses for these cells were rejected because the hand was in the table.
 - **What the type names mean in the code** (`docs/GRASP_TYPES.ja.md`, figures `docs/figs/grasp_types_<hand>.png`): the classifier is looser than the names. `type_rule_check.md` replays the stored examples and tests name-level definitions from contact positions and normals: rim from outside on opposite sides 9/10 and 9/10 (V6 / L20lite); pinch and tripod with distal links only 90/109 and 105/116; lateral with the thumb on the radial side of the index 14/29 and 9/25 (25/29 and 21/25 with a 60 deg instead of a 45 deg threshold, so this depends on an uncalibrated threshold); handle types with a holding finger through the opening 13/13 and 9/10. The verdicts in the table still use the looser rules; read "lateral" as "thumb and index, side contact not verified".
 - **Position error** (`robustness_<hand>.md`): each stored example replayed with offsets of 1 mm and 1 deg (8 variants). Of the examples that are strict at the nominal pose (152 V6, 170 L20lite), none on V6 and 2 on L20lite hold in 2 or fewer variants. One example per cell; the width of the successful region per cell was not measured.
 - **Thin parts and fingertip reach** (`pinch_reach.md`, `docs/figs/pinch_reach_<hand>.png`): with thumb and index tips 12.5 mm apart, the higher of the two contact points could not be brought below 3.59 mm (V6) or 4.16 mm (L20lite) above the table without the hand entering the table; the nut, washer and brace are 3.13 mm high. The limiting shapes are the two distal links themselves, not other fingers or the palm. For the 5 mm screws the contact is below the top but 1.0-1.6 mm above the axis. These are the best values found by sampling, with convex collision hulls; the cells stay "unconfirmed" (DECISIONS D21). **[estimate]** For this closing pattern the 3.13 mm parts are limited by the fingertip shape rather than by the search.
 - **STEMFIE brace** (62.5 x 12.5 x 3.1 mm, `brace.md`): no lift on either hand from generated candidates, screening or the pose search (12 cells per hand, all unconfirmed).
-- **How much the L20lite numbers depend on its self-made open pose** (`l20lite_config_sensitivity.md`, 6 objects, seed 0): lift rate in the screened top-100 is 66 % at the thumb roll used here (0.0515 rad), 43 % at 0.5 rad and 28 % at 1.0 rad (V6: 61 %). On mug and flat cup, where L20lite was ahead of V6, both variants fall below V6. The difference between the hands is therefore smaller than the effect of this setting and cannot be read as a difference of the mechanisms. The open pose of V6 was not varied.
+- **Sensitivity to the open pose, both hands** (`config_sensitivity_both.md`, `l20lite_config_sensitivity.md`, 6 objects): with thumb roll at baseline +0 / +0.45 / +0.95 rad, lift rate of the screened top-100 is 61 -> 36 -> 17 % on V6 and 66 -> 43 -> 28 % on L20lite; all 36 scenes drop at +0.45 rad. The difference between the hands is about 10 points (L20lite higher in 27 of 36 scenes), smaller than the effect of the open pose (25-30 points per 0.45 rad). The baselines were chosen differently: a fixed hand-picked roll on V6 (-0.4 rad), an automatically chosen one on L20lite.
+- **Third search round (power grasps)** (`round3/`): a sampler that puts the palm on the object before closing, run only on power cells that were not feasible. Strict successes in 9 of 32 cells (V6) and 6 of 36 (L20lite); none for parts whose top is about 26 mm or lower. In 5 of the 15 successful examples the palm force is 2 N or less, so they are not wrap-around grasps.
+- **Replay under changed conditions** (`stress.md`, column `example_under_stress` of the coverage table): of the examples that pass the strict test (V6 174, L20lite 186), those still passing are 104 / 106 with twice the mass, 166 / 175 with half the mass, 63 / 54 with half the friction, 169 / 146 with finger self-collision on. Cells passing all three of mass x2, friction x0.5 and self-collision: 52 (V6), 38 (L20lite). "Feasible" therefore means feasible at friction 0.6, the configured mass and with fingers allowed to pass through each other.
+- **Thin parts on other supports** (`thin_support/`): on a pedestal narrower than the part, or overhanging the table edge, screws and the brace become feasible (e.g. long screw on L20lite 41/150 on the pedestal, 68/150 at the edge); nut and washer stay near 0. On the table there is no valid pose even when 1 mm of table penetration is allowed. The main failure is knocking the part away.
+- **Object config checked against the meshes** (`meshfit.md`, `results/2026-12-09_coverage_meshfit/`): part expressions of mug, teapot, bottle and pill bottle did not match the meshes (on the teapot 58-69 % of the points labelled handle or spout are on the belly). Simulation outcomes do not change (0 of 13,600 trials per hand). Because part labels change, the search was rerun for the four objects and the table rebuilt in a separate folder. Verdicts changed in 37 (V6) and 30 (L20lite) single-part cells of these objects: label change 14 / 12, record format 5 / 0, resampling noise 6 / 7, undetermined 12 / 11. Main changes: neck pinches on the standing bottle become feasible (thumb+index on L20lite 0/120 -> 27/120); power, tripod and 4-5-finger grasps on the teapot lid become unconfirmed (they were holding the handle). The handle-hole box keeps its original width, because narrowing it to the measured handle makes hole detection worse (D24). Stress replay and the offset check have not been redone for the new examples of the four objects.
+- **Error in building the tables, corrected**: `coverage_l20lite` and `object_summary_l20lite` had been built without selecting the hand, so types were assigned with V6 kinematics. Rebuilding changed counts in 60 rows, removed one row and added two; no verdict changed. The table scripts now stop when the hand label and the selected hand model do not match.
 
 Choices made along the way, with the alternatives and reasons, are recorded in `docs/DECISIONS.md`.
 

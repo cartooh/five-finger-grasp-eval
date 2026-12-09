@@ -12,6 +12,9 @@ Verdicts (never mixed):  feasible / unconfirmed (n poses tried, 0 held) / imposs
 
     python l10_eval/scripts/coverage.py --run <run> --hand v6 --out l10_eval/results/<date>_coverage \
         [--evidence a.json b.json] [--placements-run <run2> ...]
+
+--exclude-objects A B --exclude-in <run> <file> ...: objects A and B are skipped in the named run
+folders, evidence files and stress file (used when their records come from other sources).
 """
 from __future__ import annotations
 
@@ -56,9 +59,13 @@ def main():
     ap.add_argument("--evidence", nargs="*", default=[])
     ap.add_argument("--impossible", default=None)
     ap.add_argument("--stress", default=None, help="stress_<hand>.csv from stress_examples.py (replay of the stored examples)")
+    ap.add_argument("--exclude-objects", nargs="*", default=[], help="objects that are skipped when reading the sources named in --exclude-in")
+    ap.add_argument("--exclude-in", nargs="*", default=[], help="run folders / record files in which --exclude-objects are skipped (they come from another source)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    H.require_label(a.hand)
     os.makedirs(a.out, exist_ok=True)
+    skip = lambda src, oid: oid in a.exclude_objects and os.path.abspath(src) in {os.path.abspath(p) for p in a.exclude_in}  # noqa: E731
     hand = H.load_hand()
     kin = ik.HandKinematics(hand)
     ocfg = objects.load_config()
@@ -74,6 +81,8 @@ def main():
                 d = json.load(open(f))
                 full_id = d["object"]  # "<object>" or "<object>@<placement>"
                 oid = full_id.split("@")[0]
+                if skip(run, oid):
+                    continue
                 stem = os.path.basename(f).split("__")[0]
                 g = np.load(os.path.join(run, "grasps", stem + ".npz"))
                 sc = np.load(os.path.join(run, "scenes", f"{full_id}_seed{d['seed']}.npz"))
@@ -116,6 +125,8 @@ def main():
     evid = collections.defaultdict(list)
     for f in a.evidence:
         for r in json.load(open(f)):
+            if skip(f, r["object"]):
+                continue
             evid[(r["object"], r["placement"], r["part"], r["type"])].append(r)
     imp = {}
     if a.impossible and os.path.exists(a.impossible):
@@ -127,7 +138,7 @@ def main():
     if a.stress and os.path.exists(a.stress):
         conds = (("mass_x2", "質量×2"), ("fric_x0.5", "摩擦×0.5"), ("selfcol_b", "指の衝突"))
         for r in csv.DictReader(open(a.stress)):
-            if r["nominal_strict"] != "True":
+            if r["nominal_strict"] != "True" or skip(a.stress, r["object"]):
                 continue
             c = stress.setdefault((r["object"], r["placement"], r["part"], r["type"]), {k: False for k, _ in conds})
             for k, _ in conds:

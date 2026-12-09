@@ -8,6 +8,7 @@ re-implemented) with the seeds the cells had in
 
     results/2026-12-09_coverage/search_<hand>.json           round 1, --seed 0
     results/2026-12-09_coverage/round2/search_<hand>.json    round 2, --seed 2
+    results/2026-12-09_coverage/round3/search_<hand>.json    round 3, --seed 3 (power cells)
 
 Round 2 searches the round-1 cells of --first without a strict success.  A cell that was also
 selected in the existing round 2 keeps its seed; a cell that is selected only now gets the next
@@ -17,8 +18,15 @@ free position after the existing list (written to the params file).
     python l10_eval/scripts/meshfit_run.py meshfit_search.py --hand v6 --round 2 --objects mug teapot --first <dir>/search_v6.json --out <dir>/round2
     python l10_eval/scripts/meshfit_run.py meshfit_search.py --hand v6 --replay --objects mug teapot --out <dir>
 
---replay: every stored example pose of the two existing searches is simulated once (same trial
-parameters as grasp_search.render) and classified with the active objects file.
+Round 3 searches the power cells of --coverage (a coverage_<hand>.csv) that are not 'feasible',
+after the geometric pre-check of grasp_search.py; seeds by the position in the existing round-3
+cell list (round3/geometry_<hand>.json), new cells appended.
+
+    python l10_eval/scripts/meshfit_run.py meshfit_search.py --hand v6 --round 3 --objects mug teapot --coverage <csv> --out <dir>/round3
+
+--replay: every stored example pose of the searches in --replay-dir (default: the existing
+searches) is simulated once (same trial parameters as grasp_search.render) and classified with
+the active objects file; --replay-tag is added to the output file name.
 --only CELL ...: restrict to cells "object:placement:part:type" (used to check the driver
 against the existing records with the default objects file).
 """
@@ -41,7 +49,7 @@ import grasp_search as gs  # noqa: E402
 from l10eval import hand as H, objects, scene, taxonomy, trial  # noqa: E402
 
 COV = os.path.join(L10, "results", "2026-12-09_coverage")
-SEED1, SEED2 = 0, 2
+SEED1, SEED2, SEED3 = 0, 2, 3
 
 
 def replay_one(job):
@@ -80,7 +88,10 @@ def main():
     ap.add_argument("--hand", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--objects", nargs="+", required=True)
-    ap.add_argument("--round", type=int, default=1, choices=[1, 2])
+    ap.add_argument("--round", type=int, default=1, choices=[1, 2, 3])
+    ap.add_argument("--coverage", default=None, help="round 3: coverage_<hand>.csv whose power cells without a 'feasible' verdict are searched")
+    ap.add_argument("--replay-dir", default=COV)
+    ap.add_argument("--replay-tag", default="")
     ap.add_argument("--first", default=None, help="round 2: round-1 result whose cells without a strict success are searched")
     ap.add_argument("--replay", action="store_true")
     ap.add_argument("--only", nargs="*", default=None)
@@ -92,13 +103,15 @@ def main():
 
     if a.replay:
         jobs = []
-        for src, p in (("round1", "search_{}.json"), ("round2", "round2/search_{}.json")):
-            for r in json.load(open(os.path.join(COV, p.format(a.hand)))):
+        for src, p in (("round1", "search_{}.json"), ("round2", "round2/search_{}.json"), ("round3", "round3/search_{}.json")):
+            if not os.path.exists(os.path.join(a.replay_dir, p.format(a.hand))):
+                continue
+            for r in json.load(open(os.path.join(a.replay_dir, p.format(a.hand)))):
                 if r.get("example_pose") and r["object"] in a.objects:
                     jobs.append((src, r))
         with mp.Pool(a.workers, initializer=gs._init, initargs=(a.hand,)) as pool:
             res = pool.map(replay_one, jobs, chunksize=1)
-        json.dump(res, open(os.path.join(a.out, f"replay_{a.hand}_{cfg_name}.json"), "w"), indent=0)
+        json.dump(res, open(os.path.join(a.out, f"replay_{a.hand}_{cfg_name}{a.replay_tag}.json"), "w"), indent=0)
         print(len(res), "examples replayed;", sum(r["success"] for r in res), "lift")
         return
 
@@ -112,6 +125,27 @@ def main():
         jobs = [c + (SEED1 * 100003 + index[c],) for c in todo]
         fn, source = gs.run_cell, "pose search (by-product of other cells)"
         params.update(seed=SEED1, cells=len(jobs), seed_position="position of the cell in the full cell list of the existing round 1")
+    elif a.round == 3:
+        import csv
+
+        orig = [(g["object"], g["placement"], g["part"], "power") for g in json.load(open(os.path.join(COV, "round3", f"geometry_{a.hand}.json")))["cells"]]
+        index = {c: i for i, c in enumerate(orig)}
+        with open(a.coverage, newline="") as f:
+            todo = [(r["object"], r["placement"], r["part"], "power") for r in csv.DictReader(f)
+                    if r["type"] == "power" and r["verdict"] != "feasible" and r["object"] in a.objects]
+        todo = [c for c in todo if only is None or c in only]
+        new = [c for c in todo if c not in index]
+        for k, c in enumerate(sorted(new)):
+            index[c] = len(orig) + k
+        with mp.Pool(a.workers, initializer=gs._init, initargs=(a.hand,)) as pool:
+            geo = pool.map(gs.geometry_cell, todo, chunksize=1)
+            json.dump({"hand": pool.apply(gs.hand_geometry), "cells": geo}, open(os.path.join(a.out, f"geometry_{a.hand}.json"), "w"), indent=1)
+        excl = {(g["object"], g["placement"], g["part"]): g["excluded"] for g in geo if g["excluded"]}
+        jobs = [c + (SEED3 * 100003 + 70000 + index[c],) for c in todo if c[:3] not in excl]
+        fn, source = gs.run_cell_round3, "pose search, round 3 (by-product of other cells)"
+        params.update(seed=SEED3, sampler="round 3", sampler_params=gs.R3, cells_selected=len(todo), cells=len(jobs),
+                      cells_excluded_by_geometry={":".join(k): v for k, v in excl.items()}, cells_not_in_existing_round3={":".join(c): index[c] for c in new},
+                      seed_position="position of the cell in the cell list of the existing round 3; new cells are appended")
     else:
         orig = gs.round2_cells(json.load(open(os.path.join(COV, f"search_{a.hand}.json"))))
         index = {c: i for i, c in enumerate(orig)}

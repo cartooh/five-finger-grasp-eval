@@ -17,7 +17,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 sys.path.insert(0, os.path.dirname(__file__))
-from l10eval import objects, taxonomy  # noqa: E402
+from l10eval import hand as H, objects, taxonomy  # noqa: E402
 from collect_evidence import DEFAULT_PLACEMENT  # noqa: E402
 
 FAIL = [("table_collision", "机と衝突"), ("object_collision", "物体と衝突"), ("blocked", "接近中に衝突"),
@@ -37,8 +37,12 @@ def main():
     ap.add_argument("--planners", nargs="+", default=["diffusion", "moe_topandside"])
     ap.add_argument("--tag", default="all")
     ap.add_argument("--search", nargs="*", default=[])
+    ap.add_argument("--exclude-objects", nargs="*", default=[], help="objects that are skipped when reading the sources named in --exclude-in")
+    ap.add_argument("--exclude-in", nargs="*", default=[], help="run folders / record files in which --exclude-objects are skipped (they come from another source)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    H.require_label(a.hand)
+    skip = lambda src, oid: oid in a.exclude_objects and os.path.abspath(src) in {os.path.abspath(p) for p in a.exclude_in}  # noqa: E731
     ocfg = objects.load_config()
     N = collections.defaultdict(collections.Counter)
     A, W, P = (collections.defaultdict(collections.Counter) for _ in range(3))
@@ -47,6 +51,8 @@ def main():
             for f in sorted(glob.glob(os.path.join(run, "trials", f"*_{planner}__{a.tag}_*.json"))):
                 d = json.load(open(f))
                 oid = d["object"].split("@")[0]
+                if skip(run, oid):
+                    continue
                 pl = d["object"].split("@")[1] if "@" in d["object"] else DEFAULT_PLACEMENT.get(oid, "default")
                 k = (oid, pl)
                 for t in d["trials"]:
@@ -68,7 +74,7 @@ def main():
     S = collections.defaultdict(collections.Counter)
     for sf in a.search:
         for r in json.load(open(sf)):
-            if "by-product" in r["source"]:
+            if "by-product" in r["source"] or skip(sf, r["object"]):
                 continue
             k = (r["object"], r["placement"])
             S[k]["sim"] += r["n_sim"]
