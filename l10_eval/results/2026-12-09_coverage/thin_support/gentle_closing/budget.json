@@ -1,0 +1,116 @@
+{
+ "question": "nut and washer on the narrow block / at the table edge: does a gentler closing make them graspable?",
+ "fixed_before_running": true,
+ "hands": [
+  "l20lite",
+  "v6"
+ ],
+ "objects": [
+  "stemfie_nut",
+  "stemfie_washer"
+ ],
+ "conditions": [
+  "pedestal",
+  "edge_side",
+  "edge_topbottom"
+ ],
+ "control": {
+  "cells": {
+   "nist_nut_m16": [
+    "table"
+   ]
+  },
+  "why": "thick part that the tip pinch lifts on the table; shows what the knobs do to a working grasp and to the shake test"
+ },
+ "poses": {
+  "source": "thin_part_support.py: same library, sampler, seed, static check and stop rule",
+  "valid_poses_per_cell": 150,
+  "max_samples_per_cell": 20000,
+  "seed": 0,
+  "support_tol_mm": 1.0,
+  "lib_samples": 150000,
+  "lib_evaluate": 4000,
+  "rule": "every statically valid pose is simulated once per setting; no pose is added or dropped per setting"
+ },
+ "settings": [
+  {
+   "name": "speed1_force1",
+   "speed_factor": 1.0,
+   "force_factor": 1.0,
+   "close_time_s": 1.2,
+   "grasp_torque_Nm": 0.6
+  },
+  {
+   "name": "speed0.5_force1",
+   "speed_factor": 0.5,
+   "force_factor": 1.0,
+   "close_time_s": 2.4,
+   "grasp_torque_Nm": 0.6
+  },
+  {
+   "name": "speed0.25_force1",
+   "speed_factor": 0.25,
+   "force_factor": 1.0,
+   "close_time_s": 4.8,
+   "grasp_torque_Nm": 0.6
+  },
+  {
+   "name": "speed1_force0.5",
+   "speed_factor": 1.0,
+   "force_factor": 0.5,
+   "close_time_s": 1.2,
+   "grasp_torque_Nm": 0.3
+  },
+  {
+   "name": "speed0.5_force0.5",
+   "speed_factor": 0.5,
+   "force_factor": 0.5,
+   "close_time_s": 2.4,
+   "grasp_torque_Nm": 0.3
+  },
+  {
+   "name": "speed0.25_force0.5",
+   "speed_factor": 0.25,
+   "force_factor": 0.5,
+   "close_time_s": 4.8,
+   "grasp_torque_Nm": 0.3
+  }
+ ],
+ "unchanged": {
+  "squeeze_time_s": 0.4,
+  "close_mode": "force_limit",
+  "ratchet_backlash_rad": 0.01,
+  "lift": [
+   0.15,
+   1.5,
+   1.0
+  ],
+  "shake": [
+   0.01,
+   3.0,
+   2
+  ],
+  "tilt_limit_deg": 30.0,
+  "note": "the torque limit set for closing stays in force during lift and shake (as in the existing trial code)"
+ },
+ "baseline_check": "setting speed1_force1 must give the stored trials of thin_part_support (every field of every trial)",
+ "success_definitions": {
+  "lift": "trial success",
+  "both": "lift and exactly the two intended fingers hold (palm ignored)",
+  "shake_tilt_ok": "both, held after the shake, tilt < 30 deg after lift and after shake",
+  "pinch": "shake_tilt_ok and the weaker of the two fingers presses >= 1.0 N after the hold",
+  "planned": "pinch and the part moved <= 10.0 mm before the lift"
+ },
+ "failure_categories_first_match": {
+  "blocked": "hand could not reach the pose",
+  "never_touched": "no hand-part contact during approach and closing",
+  "dropped_in_lift": "not lifted, but the part rose > 20 mm with the hand",
+  "knocked": "touched, not lifted, part moved > 5.0 mm or sank > 5.0 mm by the end of closing",
+  "touched_not_gripped": "touched, not lifted, part stayed in place",
+  "dropped_in_shake": "lifted, lost in the shake",
+  "tilt": "lifted and kept, tilt >= 30 deg",
+  "other_fingers": "lifted and kept, but not held by exactly the two intended fingers",
+  "ok": "shake_tilt_ok"
+ },
+ "workers": "at most 4 processes"
+}

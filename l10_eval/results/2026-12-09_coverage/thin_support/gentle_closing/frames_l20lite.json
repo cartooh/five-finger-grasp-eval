@@ -1,0 +1,73 @@
+{
+ "fail": {
+  "pick": "pedestal:stemfie_nut:1:1:7:fail",
+  "category": "knocked",
+  "replay_equals_stored_trial": true,
+  "weak_finger_N": null,
+  "grasp_obj_shift_mm": 24.39,
+  "touched_before_lift": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.01,
+    "part_z_mm": 15.0
+   },
+   "close": {
+    "finger_forces_N": {},
+    "support_force_N": 0.01,
+    "part_z_mm": 5.6
+   }
+  },
+  "file": "gentle_closing_l20lite_fail.jpg",
+  "bytes": 26696
+ },
+ "success": {
+  "pick": "pedestal:stemfie_nut:1:0.5:7:success",
+  "category": "ok",
+  "replay_equals_stored_trial": true,
+  "weak_finger_N": 2.26,
+  "grasp_obj_shift_mm": 1.22,
+  "touched_before_lift": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.01,
+    "part_z_mm": 15.0
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 1.71,
+     "index": 1.71
+    },
+    "support_force_N": 0,
+    "part_z_mm": 15.6
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 2.21,
+     "index": 2.18
+    },
+    "support_force_N": 0,
+    "part_z_mm": 165.8
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 2.27,
+     "index": 2.26
+    },
+    "support_force_N": 0,
+    "part_z_mm": 165.9
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 2.17,
+     "index": 2.16
+    },
+    "support_force_N": 0,
+    "part_z_mm": 165.6
+   }
+  },
+  "file": "gentle_closing_l20lite_success.jpg",
+  "bytes": 67392
+ }
+}
