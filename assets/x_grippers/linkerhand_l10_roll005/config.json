@@ -1,0 +1,121 @@
+{
+    "open": {
+        "thumb_cmc_roll": 0.05,
+        "thumb_cmc_yaw": 1.57,
+        "thumb_cmc_pitch": 0.0,
+        "index_mcp_roll": 0.0,
+        "index_mcp_pitch": 0.0,
+        "middle_mcp_pitch": 0.0,
+        "ring_mcp_roll": 0.0,
+        "ring_mcp_pitch": 0.0,
+        "pinky_mcp_roll": 0.0,
+        "pinky_mcp_pitch": 0.0
+    },
+    "close": {
+        "thumb_cmc_roll": 0.05,
+        "thumb_cmc_yaw": 1.57,
+        "thumb_cmc_pitch": 0.5286,
+        "index_mcp_roll": 0.0,
+        "index_mcp_pitch": 1.325,
+        "middle_mcp_pitch": 1.325,
+        "ring_mcp_roll": 0.0,
+        "ring_mcp_pitch": 1.325,
+        "pinky_mcp_roll": 0.0,
+        "pinky_mcp_pitch": 1.325
+    },
+    "fingertip": [
+        0.0,
+        0.0,
+        0.165
+    ],
+    "sweep_volume": {
+        "extents": [
+            0.15,
+            0.035,
+            0.04
+        ],
+        "offset": [
+            0.0,
+            -0.0,
+            0.15
+        ],
+        "extents2": [
+            0.02,
+            0.035,
+            0.04
+        ],
+        "offset2": [
+            0.009,
+            -0.0,
+            0.156
+        ]
+    },
+    "links": [
+        "world",
+        "hand_base_link",
+        "thumb_metacarpals_base1",
+        "thumb_metacarpals_base2",
+        "thumb_metacarpals",
+        "thumb_proximal",
+        "thumb_distal",
+        "index_metacarpals",
+        "index_proximal",
+        "index_middle",
+        "index_distal",
+        "middle_proximal",
+        "middle_middle",
+        "middle_distal",
+        "ring_metacarpals",
+        "ring_proximal",
+        "ring_middle",
+        "ring_distal",
+        "pinky_metacarpals",
+        "pinky_proximal",
+        "pinky_middle",
+        "pinky_distal"
+    ],
+    "standoff": [
+        0.0,
+        0.005
+    ],
+    "symmetric": false,
+    "type": "revolute_3f",
+    "bbox": [
+        [
+            -0.10377783628647903,
+            -0.07155291678579867,
+            -0.022793184988831622
+        ],
+        [
+            0.10199645425257103,
+            0.03125558712029457,
+            0.15842205547228283
+        ]
+    ],
+    "base_rotation": [
+        [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+        ],
+        [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ]
+    ]
+}
