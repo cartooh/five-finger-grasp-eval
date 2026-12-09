@@ -27,6 +27,8 @@ PARTS = {
                "8493c36e732163a87ee25e83a11303cefe63fa42807ab2cac7f455715cdd4b33"),
     "beam_1x5": ("Beams - Straight - Standard - Square Ends", "Beam STR STD ESS BU05x01x01", "SPN-BEM-0042",
                  "4c73c63d7477ac33f7562f0c1d7ae69a1152ae368da2706f9bb96849b19ce716"),
+    "brace_1x5": ("Braces - Straight - Standard - Round Ends", "Brace STR STD ERR BU05x01x00.25", "SPN-BRC-0004",
+                  "bd20068e6922ad07ec9bf0f1800a19af29aee3088b5f36d598a1e4e5d7f59ea7"),
 }
 
 

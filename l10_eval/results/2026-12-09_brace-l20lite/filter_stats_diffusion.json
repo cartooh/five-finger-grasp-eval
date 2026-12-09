@@ -1,0 +1,145 @@
+{
+ "params": {
+  "run": "l10_eval/results/2026-12-09_brace-l20lite",
+  "planner": "diffusion",
+  "table_tol": 0.005,
+  "inside_margin": 0.003,
+  "max_inside": 5,
+  "max_retreat": 0.03,
+  "cloud_points": 1500
+ },
+ "stats": [
+  {
+   "object": "stemfie_brace",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 400,
+   "rejected_points": 7,
+   "kept": 0,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 379,
+   "rejected_points": 7,
+   "kept": 21,
+   "retreated": 21
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 400,
+   "rejected_points": 6,
+   "kept": 0,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 376,
+   "rejected_points": 6,
+   "kept": 24,
+   "retreated": 24
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 1,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 400,
+   "rejected_points": 1,
+   "kept": 0,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 1,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 388,
+   "rejected_points": 1,
+   "kept": 12,
+   "retreated": 12
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 1,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 400,
+   "rejected_points": 0,
+   "kept": 0,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 1,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 383,
+   "rejected_points": 0,
+   "kept": 17,
+   "retreated": 17
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 2,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 400,
+   "rejected_points": 3,
+   "kept": 0,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 2,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 382,
+   "rejected_points": 3,
+   "kept": 18,
+   "retreated": 18
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 2,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 400,
+   "rejected_points": 4,
+   "kept": 0,
+   "retreated": 0
+  },
+  {
+   "object": "stemfie_brace",
+   "seed": 2,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 377,
+   "rejected_points": 4,
+   "kept": 23,
+   "retreated": 23
+  }
+ ]
+}

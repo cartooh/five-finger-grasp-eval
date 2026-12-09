@@ -183,3 +183,16 @@ objects:
     default_part: handle
     parts:
       - {label: shaft, expr: "x > 0.05"}
+  # Appended at the end (not next to the beam) so that the scene yaw of the objects above,
+  # which is drawn from the position in this list, stays as in the existing runs.
+  stemfie_brace:
+    category: assembly
+    stemfie: {id: brace_1x5, center: true}
+    fetch: fetch_stemfie_parts.py
+    redistribute: true
+    license: CERN-OHL-W-2.0
+    # same assumed density as the beam (0.008 kg for 4.90 cm^3); the brace has 1.66 cm^3
+    mass: 0.003
+    default_part: middle
+    parts:
+      - {label: end, expr: "abs(x) > 0.019"}

@@ -1,0 +1,1932 @@
+[
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "cap",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 5,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "bottle",
+"placement": "standing",
+"part": "neck",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "top",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "top",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "top",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "lying",
+"part": "top",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "body",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "top",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "top",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "top",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "top",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "top",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "can",
+"placement": "standing",
+"part": "top",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "rim",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "rim",
+"type": "pinch_ti",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 7
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "rim",
+"type": "pinch_tm",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 4,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "rim",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "rim",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 2,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "lateral",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 5
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 5,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "power",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 1,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upright",
+"part": "wall",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "flat_cup",
+"placement": "upside_down",
+"part": "rim",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "flat_cup",
+"placement": "upside_down",
+"part": "wall",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "flat_cup",
+"placement": "upside_down",
+"part": "wall",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 7
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 3,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "handle",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "pinch_ti",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 4,
+"n_success": 7
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "lying",
+"part": "rim",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 7
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_tm",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb_top",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "handle",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "lateral",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 7
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "pinch_tm",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 1,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 5,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upright",
+"part": "rim",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 6
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_ti",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 7
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "through_thumb_top",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 1,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "handle",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "mug",
+"placement": "upside_down",
+"part": "rim",
+"type": "rim_outside",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "head",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "head",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "head",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "head",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "shaft",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 4,
+"n_success": 6
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "shaft",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "shaft",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "lying",
+"part": "shaft",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "head",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "head",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "head",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "shaft",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "shaft",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "shaft",
+"type": "power",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "nist_bolt_m16",
+"placement": "standing",
+"part": "shaft",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_gear_medium",
+"placement": "flat",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "nist_gear_medium",
+"placement": "flat",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_gear_medium",
+"placement": "flat",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_gear_medium",
+"placement": "flat",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_gear_medium",
+"placement": "flat",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_nut_m16",
+"placement": "flat",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "nist_nut_m16",
+"placement": "flat",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_nut_m16",
+"placement": "flat",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "nist_peg_round",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 5,
+"n_success": 8
+},
+{
+"object": "nist_peg_round",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_peg_round",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 7
+},
+{
+"object": "nist_peg_square",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "nist_peg_square",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 7
+},
+{
+"object": "nist_peg_square",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "lying",
+"part": "cap",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "body",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "pillbottle",
+"placement": "standing",
+"part": "cap",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "handle",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "handle",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "handle",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "handle",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "shaft",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "shaft",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "shaft",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "lying",
+"part": "shaft",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 5,
+"n_success": 7
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "handle",
+"type": "lateral",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "handle",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "handle",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "handle",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "handle",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "handle",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "shaft",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "shaft",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "shaft",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "shaft",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "screwdriver",
+"placement": "standing",
+"part": "shaft",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "stemfie_beam",
+"placement": "lying",
+"part": "end",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "stemfie_beam",
+"placement": "lying",
+"part": "end",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "stemfie_beam",
+"placement": "lying",
+"part": "end",
+"type": "tripod",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 4,
+"n_success": 8
+},
+{
+"object": "stemfie_beam",
+"placement": "lying",
+"part": "middle",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "stemfie_beam",
+"placement": "lying",
+"part": "middle",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "stemfie_beam",
+"placement": "lying",
+"part": "middle",
+"type": "tripod",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 7
+},
+{
+"object": "stemfie_screw_short",
+"placement": "standing",
+"part": "shaft",
+"type": "pinch_ti",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "stemfie_screw_short",
+"placement": "standing",
+"part": "shaft",
+"type": "pinch_tm",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 1,
+"n_success": 3
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook1",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "hook2",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 6,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "lateral",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 2,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_ti",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 6
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "pinch_tm",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 5
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "through_thumb_top",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "handle",
+"type": "tripod",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "multi_tip",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 7,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "lid",
+"type": "tripod",
+"nominal_ok": false,
+"nominal_success": true,
+"n_ok": 0,
+"n_success": 8
+},
+{
+"object": "teapot",
+"placement": "upright",
+"part": "spout",
+"type": "power",
+"nominal_ok": true,
+"nominal_success": true,
+"n_ok": 8,
+"n_success": 8
+}
+]
