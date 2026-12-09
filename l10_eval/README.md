@@ -175,6 +175,59 @@ Ranking rules compared offline on the same simulated candidates (`scripts/rerank
 
 Friction has the largest effect (flat cup top-50: 16% / 52% / 76%).
 
+## Coverage of grasp variations (`results/2026-12-09_coverage/`)
+
+Question: for every object, placement and part, which ways of holding it does the hand achieve, and which are missing for what reason?
+
+**Axes.** Object x part (labels in `configs/objects.yaml`), placement (`configs/placements.yaml`: standing / lying / upside down), approach (top / oblique / side / below), wrist (palm direction, thumb side) and grasp type (`src/l10eval/taxonomy.py`, after the GRASP taxonomy of Feix et al.): power, 4-5-finger precision, tripod, thumb+index, thumb+middle, thumb+ring/little, lateral, rim from outside, hook with 1 / 2 / 3+ fingers (no thumb), fingers+palm (no thumb), finger(s) through the handle with the thumb on the body, the same with the thumb on top of the handle. The type of a successful grasp is decided from the fingers that carry the object after the lift.
+
+**Verdict per cell** (`coverage_<hand>.md`, `.csv`):
+
+| verdict | meaning |
+|---|---|
+| feasible | at least one grasp of this type on this part lifted the object, survived the shake and kept it within 30 deg |
+| lift only | lifted, but every example fell in the shake or tilted 30 deg or more |
+| unconfirmed | no success; the number of poses tried is given |
+| impossible | shown by a computation (`configs/impossible_<hand>.yaml`); only the four-finger grip through the mug and teapot handles |
+
+Success rates are given with the number of trials and the Wilson 95 % interval. "Unconfirmed" is never reported as "impossible".
+
+**Evidence.** (1) all generated candidates of the base run and of nine extra placements (not only the top-ranked); (2) the earlier targeted finger placements; (3) a pose search (`scripts/grasp_search.py`) that samples hand poses and finger pre-shapes per cell, without the generator and without prescribing contact points. Budget per cell, fixed before running: 20,000 sampled poses, of which the first 60 that pass the static checks (table <= 5 mm, object <= 3 mm, collision-free straight approach) are simulated. A success counts for the cell only if the realised type and part match; other successes are listed as by-products of the cell they belong to and do not enter its rate. With 0 of 60, the upper end of the 95 % interval is about 6 %.
+
+**Second hand revision.** `assets/x_grippers/linkerhand_l20lite/` holds a config for the current L20lite URDF (the revision that replaced the archived V6; see "Which L10 revision is used"). The open pose is self-made: thumb roll is chosen automatically as the value at which the closing thumb and index tips come closest (0.0515 rad), thumb yaw at its limit (1.4 rad). It has not been checked against a real hand.
+
+### Results **[measured]**
+
+| | V6 | L20lite |
+|---|---|---|
+| cells | 743 | 688 |
+| feasible | 348 | 333 |
+| lift only | 64 | 34 |
+| unconfirmed | 329 | 319 |
+| impossible | 2 | 2 |
+| feasible or lift-only cells without any success among generated candidates (found only by the pose search) | 227 | 219 |
+| ... with successes among generated candidates but none in the confidence top-100 | 88 | 61 |
+| top-1, confidence only (102 scenes) | 17 | 16 |
+| top-1 after geometric screening | 34 | 35 |
+| top-100 success after screening | 61 % | 71 % |
+
+The cell counts differ between the hands because a cell also appears when a grasp on a combination of parts was observed.
+
+- **No stable grasp by any method** (generated candidates, pose search, tip pinch): STEMFIE short and long screw lying, STEMFIE nut, STEMFIE washer (3-5 mm high), on both hands.
+- **Only by the pose search**: round peg, square peg, M16 nut, STEMFIE beam, standing short screw. The generator's candidates for these objects are in the table in 98.7-99.8 % of cases.
+- **Hook without thumb on a handle**: two fingers hold mug and teapot on both hands; one finger lifts them but they hang tilted by 64-68 deg ("lift only").
+- **Thumb on top of the handle**: feasible on the teapot (both hands) and on the mug handle only with L20lite.
+- **Teapot body alone**: V6 4-5-finger precision only; L20lite none in 53-60 simulated poses per type.
+- Per-object counts of types, approaches, wrist classes and patterns: `object_summary_<hand>.md`. Differences between the hands with the kinematic quantities behind them: `compare_v6_l20lite.md`.
+
+**Tip pinch of small parts on the table** (`scripts/tip_pinch_search.py`, `tip_pinch/`): thumb and index tips placed 0.5-1.5 mm above the table on either side of the part. Thumb+index only: M16 nut (13 mm high) 84/188 on V6 and 43/128 on L20lite; round peg (16 mm) 60/150 and 48/66. Parts of 5 mm or less: 0 of 53-122 on both hands. In the best poses found, another part of the hand reaches 3.3 mm (V6) or 2.9 mm (L20lite) below the tips; this is the best value found, not a proven bound. A variant in which the wrist follows the table with 2 N while closing (`TrialParams.press_force`, off by default, results kept apart in `*_press.json`) did not help.
+
+**Ranking, with separate data for choosing and for reporting** (`rerank_split_<hand>.md`). The weight of a bonus for approaching from above was chosen on half of the objects with seed 0 and reported on the other objects and seeds. On the held-out data the bonus lowers top-1 (V6 15/32 -> 8/32, L20lite 11/32 -> 8/32) and raises the number of distinct successful grasp patterns (114 -> 142, 111 -> 130). Recommended ranking therefore stays "geometric screening, then confidence".
+
+**How failures look**: `docs/figs/failures_no_success_v6.png`; videos are regenerated by `scripts/render_videos.py` and `scripts/render_failure_cases.py` (no contact / not lifted / slipped / fell in the shake / tilted), whose manifests record that every re-rendered video shows the recorded category. One image per cell found by the search is in `results/2026-12-09_coverage/examples/` (videos are regenerated by `grasp_search.py --render`). When re-rendered, 179 of 181 V6 examples and 193 of 193 L20lite examples reproduce the success.
+
+Choices made along the way, with the alternatives and reasons, are recorded in `docs/DECISIONS.md`.
+
 ## Limits
 - No arm: reachability and collisions of the arm on the way are not checked.
 - Simulation only; nothing was validated on hardware.
