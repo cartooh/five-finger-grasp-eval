@@ -1,0 +1,277 @@
+{
+ "params": {
+  "run": "l10_eval/results/2026-12-09_l20lite-roll05",
+  "planner": "diffusion",
+  "table_tol": 0.005,
+  "inside_margin": 0.003,
+  "max_inside": 5,
+  "max_retreat": 0.03,
+  "cloud_points": 1500
+ },
+ "stats": [
+  {
+   "object": "bottle",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 135,
+   "rejected_points": 178,
+   "kept": 157,
+   "retreated": 0
+  },
+  {
+   "object": "bottle",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 134,
+   "rejected_points": 178,
+   "kept": 158,
+   "retreated": 2
+  },
+  {
+   "object": "bottle",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 114,
+   "rejected_points": 126,
+   "kept": 204,
+   "retreated": 0
+  },
+  {
+   "object": "bottle",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 114,
+   "rejected_points": 126,
+   "kept": 204,
+   "retreated": 0
+  },
+  {
+   "object": "can",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 280,
+   "rejected_points": 113,
+   "kept": 99,
+   "retreated": 0
+  },
+  {
+   "object": "can",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 279,
+   "rejected_points": 112,
+   "kept": 101,
+   "retreated": 4
+  },
+  {
+   "object": "can",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 225,
+   "rejected_points": 64,
+   "kept": 152,
+   "retreated": 0
+  },
+  {
+   "object": "can",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 221,
+   "rejected_points": 63,
+   "kept": 156,
+   "retreated": 6
+  },
+  {
+   "object": "flat_cup",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 377,
+   "rejected_points": 93,
+   "kept": 8,
+   "retreated": 0
+  },
+  {
+   "object": "flat_cup",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 344,
+   "rejected_points": 80,
+   "kept": 36,
+   "retreated": 30
+  },
+  {
+   "object": "flat_cup",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 361,
+   "rejected_points": 96,
+   "kept": 14,
+   "retreated": 0
+  },
+  {
+   "object": "flat_cup",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 335,
+   "rejected_points": 84,
+   "kept": 35,
+   "retreated": 25
+  },
+  {
+   "object": "mug",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 287,
+   "rejected_points": 148,
+   "kept": 76,
+   "retreated": 0
+  },
+  {
+   "object": "mug",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 278,
+   "rejected_points": 144,
+   "kept": 84,
+   "retreated": 12
+  },
+  {
+   "object": "mug",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 289,
+   "rejected_points": 100,
+   "kept": 79,
+   "retreated": 0
+  },
+  {
+   "object": "mug",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 283,
+   "rejected_points": 99,
+   "kept": 85,
+   "retreated": 7
+  },
+  {
+   "object": "nist_bolt_m16",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 353,
+   "rejected_points": 4,
+   "kept": 47,
+   "retreated": 0
+  },
+  {
+   "object": "nist_bolt_m16",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 319,
+   "rejected_points": 4,
+   "kept": 81,
+   "retreated": 46
+  },
+  {
+   "object": "nist_bolt_m16",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 347,
+   "rejected_points": 6,
+   "kept": 53,
+   "retreated": 0
+  },
+  {
+   "object": "nist_bolt_m16",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 319,
+   "rejected_points": 6,
+   "kept": 81,
+   "retreated": 40
+  },
+  {
+   "object": "teapot",
+   "seed": 0,
+   "condition": "full",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 209,
+   "rejected_points": 96,
+   "kept": 167,
+   "retreated": 0
+  },
+  {
+   "object": "teapot",
+   "seed": 0,
+   "condition": "full",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 208,
+   "rejected_points": 96,
+   "kept": 168,
+   "retreated": 2
+  },
+  {
+   "object": "teapot",
+   "seed": 0,
+   "condition": "single",
+   "variant": "filter",
+   "generated": 400,
+   "rejected_table": 151,
+   "rejected_points": 69,
+   "kept": 216,
+   "retreated": 0
+  },
+  {
+   "object": "teapot",
+   "seed": 0,
+   "condition": "single",
+   "variant": "retreat-filter",
+   "generated": 400,
+   "rejected_table": 148,
+   "rejected_points": 67,
+   "kept": 219,
+   "retreated": 5
+  }
+ ]
+}

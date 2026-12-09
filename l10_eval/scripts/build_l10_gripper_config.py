@@ -159,9 +159,17 @@ def main():
     ap.add_argument("--figure", default=None, help="write a 3-view review figure (PNG)")
     ap.add_argument("--hand", default="l10v6", choices=["l10v6", "l20lite"],
                     help="l10v6: archived V6 model (default). l20lite: the model the upstream README lists as L10 today")
+    ap.add_argument("--thumb-roll", type=float, default=None,
+                    help="open-pose thumb_cmc_roll [rad] instead of the built-in choice (config sensitivity studies)")
+    ap.add_argument("--name", default=None,
+                    help="gripper name: URDF robot name and folder assets/x_grippers/<name> (default: by --hand)")
     args = a = ap.parse_args()
     global OPEN, THUMB_PITCH_LIMIT, FINGER_PITCH_LIMIT
     robot_name = "linkerhand_l10"
+    if a.name and a.out_dir == os.path.join(REPO_ROOT, OUT_DIR):
+        a.out_dir = os.path.join(REPO_ROOT, "assets/x_grippers", a.name)
+    if a.thumb_roll is not None and a.hand == "l10v6":
+        OPEN = dict(OPEN, thumb_cmc_roll=float(a.thumb_roll))
     if a.hand == "l20lite":
         robot_name = "linkerhand_l20lite"
         if a.src_urdf == os.path.join(REPO_ROOT, SRC_URDF):
@@ -184,14 +192,20 @@ def main():
         # value for which the closing thumb tip comes closest to the index/middle tips (same rule as for V6)
         src0 = load(a.src_urdf)
         best = None
-        for roll in np.linspace(lim["thumb_cmc_roll"][0], lim["thumb_cmc_roll"][1], 21):
+        if a.thumb_roll is not None and not lim["thumb_cmc_roll"][0] <= a.thumb_roll <= lim["thumb_cmc_roll"][1]:
+            ap.error(f"--thumb-roll outside the joint range {lim['thumb_cmc_roll']}")
+        rolls = np.linspace(lim["thumb_cmc_roll"][0], lim["thumb_cmc_roll"][1], 21) if a.thumb_roll is None else [a.thumb_roll]
+        for roll in rolls:
             OPEN = dict(OPEN, thumb_cmc_roll=float(roll), thumb_cmc_yaw=lim["thumb_cmc_yaw"][1])
             d = find_close_pose(src0, canonical_frame(src0))[0]
             if best is None or d < best[0]:
                 best = (d, float(roll))
         OPEN = dict(OPEN, thumb_cmc_roll=round(best[1], 4), thumb_cmc_yaw=lim["thumb_cmc_yaw"][1])
-        print(f"l20lite open pose: thumb roll {best[1]:.3f} rad (tip distance at closing {best[0] * 1000:.1f} mm), "
+        print(f"l20lite open pose: thumb roll {best[1]:.3f} rad{' (given)' if a.thumb_roll is not None else ''} (tip distance at closing {best[0] * 1000:.1f} mm), "
               f"flex limits thumb {THUMB_PITCH_LIMIT:.3f} fingers {FINGER_PITCH_LIMIT:.3f}")
+
+    if a.name:
+        robot_name = a.name
 
     from gripper_config_wizard import compute_gripper_bbox, export_merged_mesh
 
