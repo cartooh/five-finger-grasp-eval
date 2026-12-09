@@ -1,0 +1,200 @@
+{
+ "table_tol5": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {
+     "thumb": 0.06
+    },
+    "support_force_N": 0.09,
+    "part_z_mm": -0.0
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 4.53,
+     "index": 4.45
+    },
+    "support_force_N": 0,
+    "part_z_mm": 0.6
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 5.03,
+     "index": 4.7
+    },
+    "support_force_N": 0,
+    "part_z_mm": 150.7
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 5.03,
+     "index": 4.7
+    },
+    "support_force_N": 0,
+    "part_z_mm": 150.8
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 5.09,
+     "index": 5.2
+    },
+    "support_force_N": 0,
+    "part_z_mm": 150.5
+   }
+  },
+  "file": "thin_support_v6_table_tol5.jpg",
+  "bytes": 105158
+ },
+ "pedestal": {
+  "object": "stemfie_screw_short",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.02,
+    "part_z_mm": 15.0
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 6.41,
+     "index": 4.89
+    },
+    "support_force_N": 0,
+    "part_z_mm": 19.1
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 4.65,
+     "index": 5.62
+    },
+    "support_force_N": 0,
+    "part_z_mm": 170.8
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 5.42,
+     "index": 6.58
+    },
+    "support_force_N": 0,
+    "part_z_mm": 172.4
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 6.56,
+     "index": 6.98
+    },
+    "support_force_N": 0,
+    "part_z_mm": 176.4
+   }
+  },
+  "file": "thin_support_v6_pedestal.jpg",
+  "bytes": 94393
+ },
+ "edge_side": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.04,
+    "part_z_mm": 0.1
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 6.87,
+     "index": 5.42
+    },
+    "support_force_N": 0,
+    "part_z_mm": 1.9
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 8.93,
+     "index": 6.67
+    },
+    "support_force_N": 0,
+    "part_z_mm": 153.1
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 9.33,
+     "index": 7.45
+    },
+    "support_force_N": 0,
+    "part_z_mm": 154.4
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 8.26,
+     "index": 13.92
+    },
+    "support_force_N": 0,
+    "part_z_mm": 155.1
+   }
+  },
+  "file": "thin_support_v6_edge_side.jpg",
+  "bytes": 90984
+ },
+ "edge_topbottom": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.04,
+    "part_z_mm": 0.1
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 0.19,
+     "index": 0.16
+    },
+    "support_force_N": 0,
+    "part_z_mm": 10.3
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 0.19,
+     "index": 0.16
+    },
+    "support_force_N": 0,
+    "part_z_mm": 160.5
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 0.19,
+     "index": 0.16
+    },
+    "support_force_N": 0,
+    "part_z_mm": 160.4
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 0.18,
+     "index": 0.15
+    },
+    "support_force_N": 0,
+    "part_z_mm": 158.8
+   }
+  },
+  "file": "thin_support_v6_edge_topbottom.jpg",
+  "bytes": 90160
+ }
+}

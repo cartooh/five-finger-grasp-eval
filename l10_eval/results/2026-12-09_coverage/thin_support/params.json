@@ -1,0 +1,138 @@
+{
+ "budget": {
+  "valid_poses_per_cell": 150,
+  "max_samples_per_cell": 20000,
+  "rule": "stop at whichever comes first; every statically valid pose is simulated"
+ },
+ "static_check": {
+  "support_tolerance_mm": 1.0,
+  "support_tolerance_override_mm": {
+   "table_tol5": 5.0
+  },
+  "object_tolerance_mm": 3.0,
+  "support_means": "table and block (collision geoms of the scene)"
+ },
+ "library": {
+  "samples": 150000,
+  "evaluated": 4000,
+  "open_tip_distance_mm": [
+   4,
+   35
+  ],
+  "top_k_per_width": 40,
+  "gap_minus_part_mm": [
+   2.0,
+   10.0
+  ],
+  "seed": 0
+ },
+ "pose_sampling": {
+  "seed": 0,
+  "pinch_point_height_above_support_mm": [
+   0.3,
+   "part height + 0.5"
+  ],
+  "edge_topbottom_pinch_height_from_part_mid_mm": [
+   -1.5,
+   1.5
+  ],
+  "contact_clearance_mm": 0.5,
+  "yaw_jitter_deg": 10.0,
+  "side_offset_mm": 1.5,
+  "along_part": "long parts: 25-75 % quantile of the surface points along x; round parts: centre +-1 mm; edge: from the table edge to 1.5 mm before the end"
+ },
+ "supports": {
+  "pedestal": {
+   "height_mm": 15.0,
+   "width": "narrowest part width in the pinch range - 6 mm, at least 2 mm",
+   "length": "part length"
+  },
+  "edge": {
+   "overhang_fractions_tried_in_order": [
+    0.5,
+    0.4,
+    0.3
+   ],
+   "overhanging_end": "+x of the part (shank end of the screws)"
+  }
+ },
+ "settle": {
+  "seconds": 2.0,
+  "stable_if": "height error < 1 mm, tilt < 3 deg, drift in the last second < 0.2 mm"
+ },
+ "conditions": {
+  "table": "thumb+index",
+  "table_tol5": "thumb+index",
+  "table_middle": "thumb+middle",
+  "pedestal": "thumb+index",
+  "edge_side": "thumb+index",
+  "edge_topbottom": "thumb+index"
+ },
+ "objects": [
+  "stemfie_nut",
+  "stemfie_washer",
+  "stemfie_brace",
+  "stemfie_screw_short",
+  "stemfie_screw_long"
+ ],
+ "control_objects": {
+  "objects": [
+   "nist_nut_m16"
+  ],
+  "conditions": [
+   "table",
+   "table_tol5"
+  ]
+ },
+ "trial_params": {
+  "pregrasp_dist": 0.05,
+  "approach_time": 1.0,
+  "close_time": 1.2,
+  "squeeze_time": 0.4,
+  "close_mode": "force_limit",
+  "ratchet_backlash": 0.01,
+  "stop_force": 0.3,
+  "grasp_torque": 0.6,
+  "lift_height": 0.15,
+  "lift_time": 1.5,
+  "hold_time": 1.0,
+  "success_height": 0.1,
+  "shake_amp": 0.01,
+  "shake_freq": 3.0,
+  "shake_cycles": 2,
+  "tilt_limit_deg": 30.0,
+  "table_pen_tol": 0.001,
+  "object_pen_tol": 0.01,
+  "close_targets": null,
+  "flex_joints": [
+   "thumb_cmc_pitch",
+   "index_mcp_pitch"
+  ],
+  "hook": false,
+  "torque_axis": null,
+  "torque_max": 1.0,
+  "torque_time": 4.0,
+  "torque_slip_deg": 15.0,
+  "approach_dir": [
+   0,
+   0,
+   -1.0
+  ],
+  "press_force": 0.0,
+  "press_speed": 0.02,
+  "press_depth": 0.008
+ },
+ "sim_params": {
+  "timestep": 0.002,
+  "friction": 0.6,
+  "torsional": 0.02,
+  "impratio": 10.0,
+  "noslip_iterations": 2,
+  "mass_scale": 1.0
+ },
+ "success_definitions": {
+  "lift": "trial success (rose >= 100 mm and still touched)",
+  "lift_both_fingers": "lift and the holding fingers (palm ignored) are exactly the two intended ones",
+  "shake_tilt_ok": "lift_both_fingers and still held after the shake and tilt < 30 deg after lift and after shake"
+ }
+}

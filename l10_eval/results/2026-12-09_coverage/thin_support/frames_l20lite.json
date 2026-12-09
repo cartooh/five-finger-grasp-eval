@@ -1,0 +1,198 @@
+{
+ "table_tol5": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.04,
+    "part_z_mm": -0.0
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 5.09,
+     "index": 4.37
+    },
+    "support_force_N": 0,
+    "part_z_mm": 0.4
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 4.81,
+     "index": 4.41
+    },
+    "support_force_N": 0,
+    "part_z_mm": 150.3
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 4.82,
+     "index": 4.4
+    },
+    "support_force_N": 0,
+    "part_z_mm": 150.4
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 4.97,
+     "index": 4.47
+    },
+    "support_force_N": 0,
+    "part_z_mm": 150.5
+   }
+  },
+  "file": "thin_support_l20lite_table_tol5.jpg",
+  "bytes": 97482
+ },
+ "pedestal": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.04,
+    "part_z_mm": 15.0
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 6.01,
+     "index": 5.85
+    },
+    "support_force_N": 0,
+    "part_z_mm": 15.9
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 7.54,
+     "index": 7.88
+    },
+    "support_force_N": 0,
+    "part_z_mm": 166.0
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 7.77,
+     "index": 8.25
+    },
+    "support_force_N": 0,
+    "part_z_mm": 166.1
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 11.06,
+     "index": 7.58
+    },
+    "support_force_N": 0,
+    "part_z_mm": 167.0
+   }
+  },
+  "file": "thin_support_l20lite_pedestal.jpg",
+  "bytes": 111096
+ },
+ "edge_side": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.04,
+    "part_z_mm": 0.1
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 3.83,
+     "index": 3.85
+    },
+    "support_force_N": 0,
+    "part_z_mm": 1.9
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 5.97,
+     "index": 7.19
+    },
+    "support_force_N": 0,
+    "part_z_mm": 155.0
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 5.98,
+     "index": 6.79
+    },
+    "support_force_N": 0,
+    "part_z_mm": 155.5
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 6.25,
+     "index": 7.21
+    },
+    "support_force_N": 0,
+    "part_z_mm": 159.3
+   }
+  },
+  "file": "thin_support_l20lite_edge_side.jpg",
+  "bytes": 91306
+ },
+ "edge_topbottom": {
+  "object": "stemfie_screw_long",
+  "replay_outcome": "success",
+  "lift": true,
+  "both": true,
+  "shake_tilt_ok": true,
+  "holding": "index+thumb",
+  "phases": {
+   "approach": {
+    "finger_forces_N": {},
+    "support_force_N": 0.04,
+    "part_z_mm": 0.1
+   },
+   "close": {
+    "finger_forces_N": {
+     "thumb": 4.02,
+     "index": 4.5
+    },
+    "support_force_N": 0.81,
+    "part_z_mm": 1.0
+   },
+   "lift": {
+    "finger_forces_N": {
+     "thumb": 4.29,
+     "index": 4.44
+    },
+    "support_force_N": 0,
+    "part_z_mm": 149.6
+   },
+   "hold": {
+    "finger_forces_N": {
+     "thumb": 4.34,
+     "index": 4.17
+    },
+    "support_force_N": 0,
+    "part_z_mm": 149.7
+   },
+   "shake": {
+    "finger_forces_N": {
+     "thumb": 5.03,
+     "index": 4.95
+    },
+    "support_force_N": 0,
+    "part_z_mm": 148.7
+   }
+  },
+  "file": "thin_support_l20lite_edge_topbottom.jpg",
+  "bytes": 78194
+ }
+}
