@@ -1,0 +1,29 @@
+hand,object,placement,candidates,lifted,stable,table_collision,object_collision,blocked,no_contact,not_lifted,dropped,other_failure,lifted_then_shake_fail,lifted_then_tilt_fail,approach_of_stable,wrist_of_stable,part_of_stable,search_simulated,search_lifted,search_stable
+v6,mug,lying,400,48,43,338,6,0,0,0,8,0,2,3,上:23 斜め上:14 横:6,掌横/親指level:21 掌下/親指level:20 掌下/親指down:2,body+rim:32 body:11,1875,129,101
+v6,mug,upright,3000,586,519,2102,96,0,16,0,200,0,48,19,上:255 横:172 斜め上:92,掌下/親指level:265 掌横/親指level:244 掌下/親指down:4,body:248 body+rim:129 body+handle:69 rim:29,2128,183,134
+v6,mug,upside_down,400,67,64,290,11,0,3,0,29,0,2,1,上:31 横:19 斜め上:14,掌横/親指level:34 掌下/親指level:30,body:58 body+handle:5 handle:1,1915,122,103
+v6,bottle,lying,400,23,22,367,1,0,0,0,9,0,1,0,上:17 斜め上:5,掌横/親指level:11 掌下/親指level:8 掌下/親指down:3,body:22,2090,67,45
+v6,bottle,standing,3000,1760,1678,715,321,0,40,0,164,0,81,1,横:1516 斜め上:111 上:38 下:13,掌横/親指level:1520 掌下/親指level:58 掌横/親指down:48,body:1550 body+cap:45 body+neck:39 cap:22,1380,207,138
+v6,pillbottle,lying,400,34,34,356,6,0,0,0,4,0,0,0,上:26 斜め上:7 横:1,掌下/親指level:14 掌横/親指level:13 掌下/親指down:5,body:30 cap:2 body+cap:2,881,268,246
+v6,pillbottle,standing,3000,1475,1454,970,366,0,82,0,107,0,21,0,横:1167 上:180 斜め上:107,掌横/親指level:1198 掌下/親指level:191 掌横/親指down:37,body:1141 body+cap:293 cap:20,720,390,366
+v6,can,lying,400,20,19,365,4,0,2,0,9,0,0,1,上:16 斜め上:2 横:1,掌下/親指level:16 掌横/親指level:2 掌下/親指down:1,body:10 body+top:9,774,224,175
+v6,can,standing,3000,940,910,1763,50,0,108,0,139,0,27,3,横:555 上:264 斜め上:91,掌横/親指level:589 掌下/親指level:278 掌横/親指down:22,body:822 body+top:87 top:1,780,241,209
+v6,flat_cup,upright,3000,118,106,2694,66,0,24,0,98,0,5,7,上:78 横:15 斜め上:13,掌下/親指level:83 掌横/親指level:21 掌下/親指down:2,rim:67 rim+wall:34 wall:5,1353,91,76
+v6,flat_cup,upside_down,400,21,21,350,9,0,13,0,7,0,0,0,上:16 横:3 斜め上:2,掌下/親指level:16 掌横/親指level:4 掌下/親指down:1,wall:20 rim+wall:1,1325,111,108
+v6,teapot,upright,3000,463,250,1332,246,0,94,0,865,0,64,149,横:105 上:89 斜め上:48 下:8,掌横/親指level:100 掌下/親指level:81 掌下/親指down:32,handle:123 body+handle:59 handle+lid:25 spout:19,2802,61,26
+v6,stemfie_screw_short,lying,3000,0,0,2986,0,0,14,0,0,0,0,0,,,,958,0,0
+v6,stemfie_screw_short,standing,400,0,0,391,0,0,9,0,0,0,0,0,,,,1029,2,1
+v6,stemfie_screw_long,lying,3000,0,0,2990,0,0,10,0,0,0,0,0,,,,883,0,0
+v6,stemfie_screw_long,standing,0,0,0,0,0,0,0,0,0,0,0,0,,,,0,0,0
+v6,stemfie_nut,flat,3000,0,0,2981,0,0,19,0,0,0,0,0,,,,484,0,0
+v6,stemfie_washer,flat,3000,0,0,2981,0,0,19,0,0,0,0,0,,,,411,0,0
+v6,stemfie_beam,lying,3000,0,0,2961,0,0,37,0,2,0,0,0,,,,1218,10,2
+v6,nist_peg_round,lying,3000,0,0,2960,0,0,37,0,3,0,0,0,,,,449,35,32
+v6,nist_peg_square,lying,3000,0,0,2957,0,0,42,0,1,0,0,0,,,,496,7,5
+v6,nist_bolt_m16,lying,400,1,1,383,0,0,11,0,5,0,0,0,横:1,掌横/親指level:1,head+shaft:1,900,71,64
+v6,nist_bolt_m16,standing,3000,117,109,2559,0,0,270,0,54,0,8,0,横:96 上:12 斜め上:1,掌横/親指level:96 掌下/親指level:12 掌横/親指down:1,shaft:91 head+shaft:18,1084,67,48
+v6,nist_nut_m16,flat,3000,0,0,2954,0,0,46,0,0,0,0,0,,,,535,15,12
+v6,nist_gear_medium,flat,3000,2,2,2920,0,0,72,0,6,0,0,0,横:2,掌横/親指level:2,body:2,361,43,37
+v6,screwdriver,lying,3000,9,8,2873,0,0,110,0,8,0,0,1,斜め上:5 横:3,掌横/親指level:6 掌下/親指level:2,handle:7 shaft:1,1040,77,72
+v6,screwdriver,standing,400,138,131,193,13,0,23,0,33,0,5,2,横:107 上:12 斜め上:11 下:1,掌横/親指level:100 掌下/親指level:13 掌横/親指down:8,handle:103 shaft:15 handle+shaft:13,900,147,138
+v6,stemfie_brace,lying,2400,0,0,2393,0,0,7,0,0,0,0,0,,,,248,0,0
